@@ -2,166 +2,253 @@
  "ui.click": {
   "file": "sfx/impact-button-press-click-01.ogg",
   "source": "IMPACTS - HITS - (50)/IMPACT Button Press Click 01.ogg",
-  "note": "Generic button press"
+  "note": "Generic button press",
+  "vol": 1
  },
  "ui.hover": {
   "file": "sfx/pop-brust-03.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 03.ogg",
-  "note": "Very quiet (~0.25 vol) on hover"
+  "note": "Very quiet (~0.25 vol) on hover",
+  "vol": 1
  },
  "ui.panelOpen": {
   "file": "sfx/swipe-slider-zip-movement-03.ogg",
   "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 03.ogg",
-  "note": "Shop tray slides up"
+  "note": "Shop tray slides up",
+  "vol": 1
  },
  "ui.panelClose": {
   "file": "sfx/swipe-slider-zip-movement-05.ogg",
   "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 05.ogg",
-  "note": "Shop tray slides down"
+  "note": "Shop tray slides down",
+  "vol": 1
  },
  "ui.buy": {
   "file": "sfx/coins-collect-chime-02.ogg",
   "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Chime 02.ogg",
-  "note": "Purchase confirmed"
+  "note": "Purchase confirmed",
+  "vol": 1
  },
  "ui.denied": {
   "file": "sfx/negative-failure-beeps-02.ogg",
   "source": "NEGATIVE - FAILURE - TENSION - (73)/NEGATIVE Failure Beeps 02.ogg",
-  "note": "Not enough sap"
+  "note": "Not enough sap",
+  "vol": 1
  },
  "ui.unlock": {
   "file": "sfx/success-chime-bells-sparkle-tune-short-03.ogg",
   "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Bells Sparkle Tune Short 03.ogg",
-  "note": "New species unlocked"
+  "note": "New species unlocked",
+  "vol": 1
  },
  "plant.seedDrop": {
   "file": "sfx/shaker-pieces-drop-scatter-02.ogg",
   "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Drop Scatter 02.ogg",
-  "note": "Seed lands in soil"
+  "note": "Seed lands in soil",
+  "vol": 1
  },
  "plant.stageUp": {
   "file": "sfx/pop-brust-07.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 07.ogg",
-  "note": "Sprout -> sapling"
+  "note": "Sprout -> sapling",
+  "vol": 1
  },
  "plant.mature": {
   "file": "sfx/success-chime-ascending-sparkle-03.ogg",
   "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Ascending Sparkle 03.ogg",
-  "note": "Sapling -> mature"
+  "note": "Sapling -> mature",
+  "vol": 1
  },
  "drop.spawn": {
   "file": "sfx/pop-sucker-02.ogg",
   "source": "POPS - BURSTS - (26)/POP Sucker 02.ogg",
-  "note": "Currency pops off a tree"
+  "note": "Currency pops off a tree",
+  "vol": 1
  },
  "drop.collectSap": {
   "file": "sfx/success-pickup-collect-chime-04.ogg",
   "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Chime 04.ogg",
-  "note": "Randomise pitch +/-8%"
+  "note": "Randomise pitch +/-8%",
+  "vol": 1
  },
  "drop.collectCoin": {
   "file": "sfx/coins-collect-chime-01.ogg",
   "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Chime 01.ogg",
-  "note": "Resin coin"
+  "note": "Resin coin",
+  "vol": 1
  },
  "drop.collectAcorn": {
   "file": "sfx/success-pickup-collect-impact-hit-03.ogg",
   "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Impact Hit 03.ogg",
-  "note": "Golden acorn"
+  "note": "Golden acorn",
+  "vol": 1
  },
  "drop.sweepCombo": {
   "file": "sfx/coins-collect-treasure-rattle-01.ogg",
   "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Treasure Rattle 01.ogg",
-  "note": "5+ items in one sweep"
+  "note": "5+ items in one sweep",
+  "vol": 1
  },
  "drop.rot": {
   "file": "sfx/splat-short-03.ogg",
   "source": "SPLATS - SQUELCHES - (36)/SPLAT Short 03.ogg",
-  "note": "Missed drop rots on the soil"
+  "note": "Missed drop rots on the soil",
+  "vol": 1
  },
  "tree.water": {
   "file": "sfx/water-splash-short-02.ogg",
   "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Splash Short 02.ogg",
-  "note": "Watering can"
+  "note": "Watering can",
+  "vol": 1
  },
  "tree.drink": {
   "file": "sfx/water-bubbles-up-01.ogg",
   "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Bubbles Up 01.ogg",
-  "note": "Soil absorbs water"
+  "note": "Soil absorbs water",
+  "vol": 1
  },
  "tree.happy": {
   "file": "sfx/vocal-cute-call-happy-02.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Happy 02.ogg",
-  "note": "Face -> happy"
+  "note": "Face -> happy",
+  "vol": 1
  },
  "tree.blush": {
   "file": "sfx/vocal-cute-call-affection-03.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Affection 03.ogg",
-  "note": "Face -> blush (fertiliser / pet)"
+  "note": "Face -> blush (fertiliser / pet)",
+  "vol": 1
  },
  "tree.thirsty": {
   "file": "sfx/vocal-cute-call-attention-02.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Attention 02.ogg",
-  "note": "Needs water"
+  "note": "Needs water",
+  "vol": 1
  },
  "tree.hurt": {
   "file": "sfx/vocal-cute-distress-pain-short-04.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Distress Pain Short 04.ogg",
-  "note": "Pest bite"
+  "note": "Pest bite",
+  "vol": 1
  },
  "tree.die": {
   "file": "sfx/negative-failure-descending-chime-03.ogg",
   "source": "NEGATIVE - FAILURE - TENSION - (73)/NEGATIVE Failure Descending Chime 03.ogg",
-  "note": "Face -> x_x"
+  "note": "Face -> x_x",
+  "vol": 1
  },
  "tree.creak": {
   "file": "sfx/squeak-creaking-01.ogg",
   "source": "SQUEAKS - CREAKS - (28)/SQUEAK Creaking 01.ogg",
-  "note": "Rare idle ambience / wind"
+  "note": "Rare idle ambience / wind",
+  "vol": 1
  },
  "pest.warning": {
   "file": "sfx/negative-tension-builder-hover-02.ogg",
   "source": "NEGATIVE - FAILURE - TENSION - (73)/NEGATIVE Tension Builder Hover 02.ogg",
-  "note": "Pest wave incoming"
+  "note": "Pest wave incoming",
+  "vol": 1
  },
  "pest.bonk": {
   "file": "sfx/swipe-whoosh-impact-smack-punch-02.ogg",
   "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh Impact Smack Punch 02.ogg",
-  "note": "Mallet hit"
+  "note": "Mallet hit",
+  "vol": 1
  },
  "pest.boing": {
   "file": "sfx/bounce-twang-spring-short-03.ogg",
   "source": "BOUNCES - SPRINGS - TWANGS - (47)/BOUNCE Twang Spring Short 03.ogg",
-  "note": "Layer with bonk for comedy"
+  "note": "Layer with bonk for comedy",
+  "vol": 1
  },
  "pest.squish": {
   "file": "sfx/splat-squelch-05.ogg",
   "source": "SPLATS - SQUELCHES - (36)/SPLAT Squelch 05.ogg",
-  "note": "Pest defeated"
+  "note": "Pest defeated",
+  "vol": 1
  },
  "pest.spray": {
   "file": "sfx/water-bubbles-02.ogg",
   "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Bubbles 02.ogg",
-  "note": "Spray bottle (no hiss in pack)"
+  "note": "Spray bottle (no hiss in pack)",
+  "vol": 1
  },
  "helper.hire": {
   "file": "sfx/vocal-cute-call-excited-yeha-02.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Excited YeHa 02.ogg",
-  "note": "Critter helper joins"
+  "note": "Critter helper joins",
+  "vol": 1
  },
  "meta.canopyFull": {
   "file": "sfx/success-tune-win-complete-happy-flute-01.ogg",
   "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete Happy Flute 01.ogg",
-  "note": "Canopy meter full"
+  "note": "Canopy meter full",
+  "vol": 1
  },
  "meta.biomeShift": {
   "file": "sfx/success-chime-mystery-magic-mana-swell-02.ogg",
   "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Mystery Magic Mana Swell 02.ogg",
-  "note": "Prestige / new plot"
+  "note": "Prestige / new plot",
+  "vol": 1
  },
  "meta.milestone": {
   "file": "sfx/success-cheers-win-claps-cute-vocal-chime-01.ogg",
   "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS CHEERS Win Claps Cute Vocal Chime 01.ogg",
-  "note": "Species index milestone"
+  "note": "Species index milestone",
+  "vol": 1
+ },
+ "seed.buy": {
+  "file": "sfx/coins-collect-chime-03.ogg",
+  "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Chime 03.ogg",
+  "note": "Mystery seed bought",
+  "vol": 1
+ },
+ "tool.switch": {
+  "file": "sfx/impact-button-press-click-02.ogg",
+  "source": "IMPACTS - HITS - (50)/IMPACT Button Press Click 02.ogg",
+  "note": "Switch watering can / axe",
+  "vol": 1
+ },
+ "tool.chop": {
+  "file": "sfx/swipe-whoosh-impact-chop-thud-01.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh Impact Chop Thud 01.ogg",
+  "note": "Axe hits a tree",
+  "vol": 1
+ },
+ "tree.fell": {
+  "file": "sfx/impact-thump-thud-02.ogg",
+  "source": "IMPACTS - HITS - (50)/IMPACT Thump Thud 02.ogg",
+  "note": "Tree falls",
+  "vol": 1
+ },
+ "tree.grow": {
+  "file": "sfx/pop-brust-05.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 05.ogg",
+  "note": "Tree grows a size step",
+  "vol": 1
+ },
+ "tree.ancient": {
+  "file": "sfx/success-chime-mystery-magic-spell-sparkle-02.ogg",
+  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Mystery Magic Spell Sparkle 02.ogg",
+  "note": "Oak becomes Ancient Oak",
+  "vol": 1
+ },
+ "discover.new": {
+  "file": "sfx/success-chime-bells-sparkle-tune-completion-01.ogg",
+  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Bells Sparkle Tune Completion 01.ogg",
+  "note": "New species discovered",
+  "vol": 1
+ },
+ "lexicon.open": {
+  "file": "sfx/swipe-slider-zip-movement-07.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 07.ogg",
+  "note": "Lexicon opens",
+  "vol": 1
+ },
+ "lexicon.close": {
+  "file": "sfx/swipe-slider-zip-movement-08.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 08.ogg",
+  "note": "Lexicon closes",
+  "vol": 1
  }
 }

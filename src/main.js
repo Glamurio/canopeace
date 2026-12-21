@@ -13,7 +13,7 @@ const originals = import.meta.glob('/assets/*.png', { eager: true, query: '?url'
 const origUrl = (e) => originals[`/assets/${e.src}.png`]
 
 const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty', dead: 'tree.die', sleepy: 'ui.click' }
-const ROLE_ORDER = ['entity', 'sapling', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'season-variant', 'biome-icon', 'ui-icon']
+const ROLE_ORDER = ['entity', 'shrub', 'wanted', 'wanted-shrub', 'seedling', 'sapling', 'unassigned', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'biome-icon', 'ui-icon']
 
 // ---------- filter bar ----------
 const filt = { biomes: new Set(), role: 'entity', season: 'summer', night: false, idle: true, orig: false, q: '' }
@@ -50,26 +50,31 @@ const grid = document.getElementById('grid')
 const trees = []
 const ordered = [...catalog].sort((a, z) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(z.role) || BIOME_IDS.indexOf(a.biome) - BIOME_IDS.indexOf(z.biome) || a.size - z.size)
 for (const e of ordered) {
-  const card = document.createElement('div'); card.className = 'card'; card._e = e
-  const t = makeTree(e, { season: filt.season })
+  const card = document.createElement('div'); card.className = 'card' + (e.art ? '' : ' noart'); card._e = e
   const wrap = document.createElement('div'); wrap.className = 'stage'
-  // scale each sprite to its world size so relative sizes are visible (oak = 1.0)
-  t.el.style.width = Math.min(100, e.size * 80) + '%'
-  t.el.style.transform = `translateY(${((e.idle.frame - e.bbox[3] - e.idle.pad) / e.idle.frame) * 100}%)`
-  const orig = document.createElement('img'); orig.className = 'orig'; orig.src = origUrl(e) ?? ''; orig.alt = ''
-  orig.style.width = Math.min(100, e.size * 80) + '%'
-  orig.style.transform = `translateY(${((512 - e.bbox[3]) / 512) * 100}%)`
-  wrap.append(t.el, orig)
+  let t = null
+  if (e.art) {
+    t = makeTree(e, { season: filt.season, phase: trees.length % 2 })
+    // scale each sprite to its world size so relative sizes are visible (oak = 1.0)
+    t.el.style.width = Math.min(100, e.size * 80) + '%'
+    t.el.style.transform = `translateY(${((e.idle.frame - e.bbox[3] - e.idle.pad) / e.idle.frame) * 100}%)`
+    const orig = document.createElement('img'); orig.className = 'orig'; orig.src = origUrl(e) ?? ''; orig.alt = ''
+    orig.style.width = Math.min(100, e.size * 80) + '%'
+    orig.style.transform = `translateY(${((512 - e.bbox[3]) / 512) * 100}%)`
+    wrap.append(t.el, orig)
+  } else wrap.innerHTML = '<div class="needart">needs art</div>'
   card.append(wrap)
+  const cert = e.certainty == null ? (e.role === 'entity' || e.role === 'shrub' ? '<span class="tag named">named</span>' : '') : `<span class="tag cert c${e.certainty <= 3 ? 'low' : e.certainty <= 6 ? 'mid' : 'high'}" title="${e.certaintyWhy ?? ''}">ID ${e.certainty}/10</span>`
   card.insertAdjacentHTML('beforeend', `<h3>${e.name}</h3>${e.sci ? `<div class="sci">${e.sci}</div>` : ''}
-    <div class="meta"><span class="tag ${e.role}">${e.role}</span><span class="tag">${BIOMES[e.biome]?.label ?? e.biome}</span><span class="tag">size ${e.size}</span>${e.price ? `<span class="tag">${e.price} sap</span>` : ''}</div>
-    ${e.native ? `<p class="blurb"><b>${e.native}.</b> ${e.blurb}</p>` : e.blurb ? `<p class="blurb">${e.blurb}</p>` : ''}<div class="id">${e.id}</div>`)
+    <div class="meta"><span class="tag ${e.role}">${e.role}</span><span class="tag">${BIOMES[e.biome]?.label ?? e.biome}</span>${cert}${e.size ? `<span class="tag">size ${e.size}</span>` : ''}${e.eco ? `<span class="tag">${e.eco.replace('near:', 'near ').replace('age:', 'old ')}</span>` : ''}</div>
+    ${e.certaintyWhy && e.certainty != null ? `<p class="why">${e.certaintyWhy}</p>` : ''}
+    ${e.native ? `<p class="blurb"><b>${e.native}.</b> ${e.blurb}</p>` : e.blurb ? `<p class="blurb">${e.blurb}</p>` : ''}<div class="id">${e.art ? e.id : ''}</div>`)
   card.onclick = () => {
-    if (!t.faces.length) return play('ui.denied')
+    if (!t || !t.faces.length) return play('ui.denied')
     const next = EXPRESSIONS[(EXPRESSIONS.indexOf(t.expr) + 1) % EXPRESSIONS.length]
     t.setExpr(next); t.setSleeping(next === 'sleepy'); play(EXPR_SFX[next] ?? 'ui.click')
   }
-  grid.append(card); trees.push(t)
+  grid.append(card); if (t) trees.push(t)
 }
 function apply() {
   for (const c of grid.children) {

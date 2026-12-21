@@ -1,68 +1,210 @@
-# Insanigrove: design notes (draft 2)
+# Insanigrove: design notes (draft 3)
 
-An Insaniquarium-style idle/clicker about trees, set in a terrarium. The mechanics are still open (upgrades? hunger vs. health? what seasons and biomes change); this doc records what is decided and what the mock does today.
+**Pitch:** a cosy Insaniquarium-style garden where every crisis is a real problem trees face, and every fix is the real-world fix, made simple. Each event ends with a one-line lesson card.
 
-## Decided
+Design rule: **one new verb per event at most.** All events are built from a handful of tools:
 
-- **Biomes (6):** Forest, Orchard, Desert, Zen Garden, Alpine, Tropical. Each has its own species list, shop and backdrop palette. "Zen Garden" is the working name for the East-Asian biome ("Palearctic" would be wrong: it covers all of Europe and North Africa too). Alternatives: *Far East*, *Bamboo Valley*, *Temple Garden*.
-- **Expressions (6):** neutral, happy (closed ^ ^ eyes, same smile as neutral), blush, sad (also used for thirsty), sleepy, dead. Sad replaces the separate thirsty face. Dead freezes the idle bop. Dizzy is parked for later.
-- **Zz:** a separate 3-frame icon at the top right of the sprite, advancing one frame per beat. It isn't part of the face.
-- **Idle:** 2 frames, hard swap, vertical squash only (no sway).
-- **Sapling:** every purchase drops the Sapling Root-ball, which grows into the bought species. The sprout and sapling art in `assets/mine` is postponed.
-- **Sizes matter:** each species has a `size` (English Oak = 1.0, Sapling = 0.32, Boxwood Hedge = 0.35, Giant Baobab = 1.2). Trees nearer the bottom of the screen draw up to 20 % larger for depth.
-- **Effects stripped:** falling leaves, snow and birds are removed from the sprites for now.
-- **Educational cards:** the first time a species grows up, a card shows its name, Latin name, native range and one fact.
-- **Event icons:** Forest Fire = `tree_1662766` (Fire Aura Tree); Drought = `desertification`.
+| Tool | Verb | Real counterpart |
+|---|---|---|
+| Watering can | click tree | irrigating young trees |
+| Axe | click tree | felling: thinning, fire breaks, sanitation felling |
+| Hands | click weed / log / snow | weeding, debarking, shaking off snow |
+| Mulch (made from wood chips) | click tree base | mulching to keep soil moist |
+| Placeables (cost wood) | drop on ground | pheromone trap, fence, bee hive, frost fleece |
+
+Wood is the second resource. It comes from chopping, so chopping is both a tool and a way to **cash out** a tree that is doomed (infested, burning nearby, dying of thirst).
+
+---
+
+## Core loop (now implemented in the mock)
+
+1. **Buy a seed** (cheap). It lands as a *Mystery Sprout*; nobody knows what it will be.
+2. It grows into a species picked by **chance + ecology** (see Discovery).
+3. A new species unlocks a **lexicon** card with a real fact and *why* it sprouted where it did.
+4. Discovered species can be **bred** (bought directly as a root-ball sapling), at a higher price than a random seed.
+5. Trees **grow over time**: they start small, step up in size, and drop more sap as they mature.
+6. Crises interrupt (below). Solve them the real way, read the lesson, keep growing.
+
+### Discovery = real ecology
+
+Each species has an ecology tag. Where you plant decides what can sprout.
+
+| Tag | Rule in game | Real idea it teaches |
+|---|---|---|
+| `pioneer` | ×2.5 chance on open ground (no tree nearby), ×0.4 under trees | Birch, alder, larch and willow colonise open, sunny ground first. |
+| `shade` | ×2.5 under a big tree, ×0.4 in the open | Beech, hornbeam and hazel grow up under an existing canopy (succession). |
+| `near:X` | ×6 next to species X, otherwise very rare | Golden Apple near Apple (pollination); Sakura near Cherry; Giant Baobab near Baobab. |
+| `host` | needs a big tree right next to it | Strangler figs and wisteria climb a host. |
+| `alone` | needs lots of room | Walnut releases juglone and dislikes close neighbours. |
+| `age:X` | not from seed: an X that lives long enough *becomes* it | English Oak → Ancient Oak. |
+| `rare` / `common` | base weight | |
+
+Desert later: **saguaro only survives as a seedling under a nurse tree** (palo verde, mesquite, ironwood). That rule exists in real life, see Desert below.
+
+The lexicon shows locked species as black silhouettes with a hint ("Grows near Apple trees"), so collecting is a puzzle, not a lottery.
+
+---
+
+## Crises (research-based)
+
+### 1. Drought (any biome; constant pressure in Desert)
+**Real:**
+- Young trees are the most at risk.
+- Remove vegetation that competes with their roots.
+- Firm cracked soil back around roots.
+- Mulch to cut evaporation.
+- Prefer thinning to clear-felling.
+
+**Game:**
+- A warning turns the sky orange and cracks the soil. Water drains ×2, and the watering can has a **limited tank** that refills slowly. That forces triage.
+- **Weeds** pop up and each one drains its nearest tree. Pulling weeds (Hands) is the cheapest fix.
+- **Mulch** a tree's base (costs wood chips) to halve its water loss for the rest of the drought.
+- **Small trees drain fastest.** Saving them first is the intended play.
+- **Chopping during a drought exposes soil**: neighbours of the gap drain faster. The lesson is not to clear-fell in a drought.
+
+**Lesson card:** *"In a drought, protect the young trees first: pull weeds that steal water, mulch the soil, and don't cut."*
+
+### 2. Forest Fire (icon: Fire Aura Tree; Forest, Savannah, Alpine)
+**Real:**
+- Two methods: *direct attack* (water on the flames, for small fires) and *indirect attack* (separate the fuel from the fire's path with a fire line or fuel break).
+- Lines start from a safe **anchor point**.
+- **Backburning** removes fuel ahead of the front.
+- Embers can still jump a break.
+
+**Game:**
+- One tree ignites at an edge, and a wind arrow shows the spread direction. Every few seconds fire jumps to trees within reach.
+- **Axe a break:** fell trees in the fire's path. Once the gap is wider than the jump distance, the front stops. Felled trees still give wood, so cutting a break is also cashing out.
+- **Water** puts out a burning tree in 3 splashes. That works for one or two trees, not for a front.
+- **Embers** sometimes land beyond the break as small spot fires, which need a quick splash.
+- Burnt trees become **Charred Stumps**. Clear them, and the open ground favours pioneer species (real post-fire succession).
+
+**Lesson card:** *"Firefighters stop big fires by removing fuel in front of them (a fire break), then put out what they can reach."*
+
+### 3. Bark Beetle outbreak (Alpine and Forest conifers)
+**Real:**
+- Outbreaks follow drought or windstorms. Beetles breed in weakened and wind-felled trees.
+- Signs are reddish-brown boring dust at the base and resin "pitch tubes".
+- **Sanitation felling** (removing infested trees) is the most effective control.
+- Felled logs must be **debarked or removed** before the brood flies out, or they become breeding sites themselves.
+- Pheromone traps are useful for **monitoring**, but cannot stop an outbreak alone.
+- Healthy trees push beetles out with resin.
+
+**Game:**
+- **Pheromone trap** (placeable, costs wood) counts beetles. It is an early-warning meter, and it doesn't kill much.
+- Infested trees show small **brown dust at the base** (hover to inspect). A brood timer runs; when it ends, beetles fly to the nearest *thirsty* conifers.
+- **Fell** the infested tree (Axe). It leaves a **log with bark**: click it twice to debark (Hands) before the timer ends, or it releases beetles too.
+- **Well-watered trees resist**: an attack on a healthy tree "pitches out" (a resin splash) and fails. So drought sets up beetles, as it does in reality.
+
+**Lesson card:** *"Beetles go for weak trees. Find infested ones early (look for brown dust), fell them and strip the bark before the beetles fly."*
+
+### 4. Frost and snow (Alpine)
+**Real:**
+- Late spring frost kills fresh shoots, especially on young trees in low frost pockets.
+- Heavy snow bends and breaks branches. Multi-stem evergreens (yew, arborvitae, juniper) are especially at risk.
+- In winter, conifers can dry out while the ground is frozen and they can't take up water.
+
+**Game:**
+- **Late frost warning** at dusk: small trees in the front (lowest) rows get *frost-bitten* (they lose a growth step) unless you drop **frost fleece** on them overnight.
+- **Snow load:** in winter snow piles up on evergreens in visible stages. **Shake it off** (Hands) before the third stage snaps a branch (lose size).
+- A watering in autumn before the freeze prevents winter browning.
+
+**Lesson card:** *"Cover young trees on frosty spring nights, and knock heavy snow off branches before they snap."*
+
+### 5. Tropics: too much water
+**Real:**
+- Waterlogged soil causes root rot.
+- Humid, crowded canopies breed fungus. Fixes are pruning for airflow, weed control and drainage.
+- Storms topple trees with decayed roots.
+
+**Game:**
+- It **rains often**, so you hardly water. **Over-watering** causes root rot (sad face, then decline).
+- **Crowded trees** (too close together) grow fungus spots. **Prune** them, or thin by felling one; spacing matters.
+- **Storms** can snap the biggest tree. Clear the debris quickly, or it starts fungus.
+
+**Lesson card:** *"In the rainforest, trees need air more than water: give them space and prune for airflow."*
+
+### 6. Orchard: fruit
+**Real:**
+- Apple, pear and sweet cherry need **cross-pollination** from a *different* variety planted nearby, carried by bees. Cold weather at bloom cuts fruit set.
+- Growers **thin** surplus fruit for better size and quality.
+
+**Game:**
+- In spring the orchard blooms. A fruit tree only sets fruit if a **compatible partner is nearby**; a **bee hive** (wood) boosts it.
+- Fruit hangs on the tree. **Thin it** (flick off a few) so the rest ripens bigger and is worth more.
+- Ripe fruit drops as currency.
+
+**Lesson card:** *"Most apples need a different apple tree nearby, plus bees to carry the pollen."*
+
+### 7. Zen Garden: harmony
+"Feng shui" is Chinese; Japanese gardens follow their own principles:
+- asymmetry
+- odd-numbered groupings
+- open space (*ma*)
+- layered heights
+- carefully pruned "cloud" trees (*niwaki*)
+
+**Game:** a **Harmony** meter multiplies sap. It rises for:
+- groups of 3 or 5
+- mixed heights
+- leaving open space
+- clipping trees with **shears**
+
+**Lesson card:** *"Japanese gardens use odd numbers, empty space and careful pruning to feel natural."*
+
+### 8. Savannah: fire and browsers
+**Real:**
+- Savanna fires burn the grass and are hottest near the ground, so short trees suffer most.
+- Small browsers keep saplings short; elephants and giraffes target tall trees. Saplings can stay stuck in this "fire trap / browsing trap".
+
+**Game:**
+- **Grass fires** sweep the ground. Big trees survive; saplings get burnt back a growth step.
+- **Antelope** nibble saplings. A **thorn fence** (wood) protects one until it grows tall enough to escape the trap.
+- Occasionally a **giraffe** browses a tall tree. That is harmless: a fun visitor, not a threat.
+
+**Lesson card:** *"Savanna trees must grow tall fast to escape fire and hungry animals."*
+
+### 9. Desert: water is the currency
+**Real:**
+- Saguaro seedlings almost always survive only in the shade of a **nurse tree** (palo verde, mesquite, ironwood). The nurse gives shade, moister soil and protection from animals.
+- Saguaro roots stay in the top ~15 cm of soil and grab rain quickly.
+
+**Game:**
+- No free watering. Water comes from **rain events**: catch the rain by having cacti (they store it).
+- Seeds planted **under a nurse tree** survive. In the open, most seedlings die.
+- **Saguaro is only discoverable under a nurse tree**: a perfect lexicon hint.
+
+**Lesson card:** *"Baby cacti grow up in the shade of a nurse tree."*
+
+---
+
+## Shrubs and ground cover
+- **Weeds** (dandelion, nettle, bramble) are the drought antagonist: they steal water. Pull them.
+- **Ferns and moss** are the opposite: ground cover that keeps soil moist and cool. Planting them near trees slows water loss (a living mulch).
+- Shrubs are cheap seeds with short growth. They fill the front rows and soften the look.
+
+## Clicking in a crowded 2.5D garden
+Implemented in the mock:
+1. **Pixel-accurate picking:** a click hits the frontmost tree whose *painted pixels* are under the pointer, not its transparent box.
+2. **Hover outline** on the tree that will receive the click.
+3. **Click again to cycle:** clicking the same spot within half a second picks the next tree behind.
+
+Options for later:
+- **Area tools:** the watering can splashes a small radius, so tools need less precision.
+- **Fade the front:** trees in front of the pointer go half-transparent when it reaches their trunk.
+- **Base targets:** a small ring at each trunk base is a big, never-overlapping click target.
+
+## Growth and size
+- Trees start at **~30 % of full size** and step up through 6 growth stages over a few minutes (bigger species take longer). Steps are instant jumps, never tweened.
+- Drops start at stage 3, and their value scales with size.
+- Fully grown English Oaks become **Ancient Oaks** after a while (a discovery).
 
 ## Music sync
+Blippy Trance (Kevin MacLeod, CC BY 4.0) runs at 100 BPM, with its first beat at 0.035 s.
+- Trees bop in **two alternating groups**: when one is down the other is up. In the shop, cards alternate left to right.
+- In the garden, a new tree takes the **opposite** phase of its nearest neighbour, so neighbours always counter-bop.
+- For other tracks, store `{bpm, offset}` per track.
 
-Blippy Trance by Kevin MacLeod (CC BY 4.0, credited in the menu and README) was analysed offline: **100 BPM on an exact grid, first beat at 0.035 s**. The 120-second file is exactly 200 beats, so it loops on the beat.
-
-- `engine/beat.js` turns the music element's `currentTime` into a beat position. When the music is muted or paused, it falls back to a free-running 100 BPM clock, so trees never stop moving.
-- Each tree has a **groove**. `beat` squashes on the first half of every beat. `off` squashes on the off-beat, so neighbours alternate. `two` squashes every other beat, for heavy trees with `size ≥ 1.05`. All three are 2-frame hard swaps; nothing is tweened.
-- **Plan for more tracks:** store `{bpm, offset}` per track in a `tracks.json`, using the same librosa script (`tools/` README). Swapping tracks only swaps that pair. Ideas worth testing:
-  - The Zz cycles on the beat (already done).
-  - Drops pop on a downbeat.
-  - Pests arrive on bar 1.
-  - A "perfect sweep" bonus when you collect on the beat.
-
-## The mock (play.html)
-
-- **Full-screen.** The backdrop is generated at the real window size, so line weights stay constant on any aspect ratio.
-- **The shop is at the top:** a biome switcher plus the species cards (live mini trees with prices). Buying a tree drops a sapling from above the screen.
-- **Placement** samples 40 random spots in the plot band. Each spot scores `min(distance / (r₁ + r₂))` against the trees already planted, with the depth axis weighted ×2.2 because it is visually compressed. The game picks randomly among spots scoring ≥ 1.15 ("mildly apart"). If none qualifies, it takes the best spot available, so planting always succeeds.
-- **Growth** takes 5 s + 5 s × size. On maturity the tree turns happy, plays a chime, and shows the codex card if the species is new.
-- **Drops:** grown trees pop sap every 7–12 s during the day. Click a drop, or drag across drops, to collect. Drops rot after 9 s and blink first.
-- **Mood:**
-  - Water drains over ~70 s, half as fast at night. Below 30 % the tree turns `sad`.
-  - At 0 % for 20 s the tree dies (`dead`, no movement). Click a dead tree to clear it.
-  - Clicking a living tree waters it, which makes it `happy`.
-  - Hovering on a tree for 1 s pets it, which makes it `blush` (6 s cooldown).
-- **Day and night:** a 3-minute cycle with dawn and dusk colours, sun and moon, stars and a night tint. At night trees are `sleepy` with Zz and stop dropping.
-- **Seasons:** in Auto mode the season changes every 2 days. Desert and Tropical stay in summer. The menu can force a season.
-- **Menu (Esc):** music and sound sliders (saved locally), season, time of day, clear garden, credits.
-
-## Seasons (colour shift)
-
-`engine/seasons.js` shifts only foliage hues (yellow-green to teal), so trunks, outlines, fruit and flowers keep their drawn colours.
-
-| Season | Deciduous | Evergreen |
-|---|---|---|
-| Spring | Fresher, lighter, slightly yellower | Same |
-| Summer | As drawn | As drawn |
-| Autumn | Gold to red, following the original shading | Slightly darker |
-| Winter | Frosted pale blue | Cooler and darker |
-
-Each species carries `leaf: deciduous | evergreen | none`; `none` covers cactus, states and icons. The hand-drawn autumn and winter versions of the Sycamore Maple are kept as references for tuning the shift.
-
-## Open questions (to hash out)
-
-- Upgrades vs. none: does Oak → Ancient Oak exist as an upgrade, or are they just separate shop entries?
-- Hunger vs. health: today only water exists. Do we add nutrients or fertiliser (blush as the reward), or keep it to one need?
-- What should seasons and biomes change mechanically? Some candidates:
-  - Winter: no drops from deciduous trees, but evergreens drop double.
-  - Desert: fast water drain, but drops are worth ×2.
-  - Zen Garden: petting matters more.
-  - Tropical: frequent rain that waters trees for free, but also storms.
-- Events: Forest Fire (trees ignite in sequence; drench them in time or they become Charred Stumps) and Drought (faster drain). These may overlap with the Desert biome's identity, so Drought could be Desert-only or replace the faster drain there.
-- What does night *do* besides look nice? Options: a sap pause plus rarer "moon sap" drops, or the window when pests come.
+## Open questions
+- Hunger vs. health: water is the only need so far. Does fertiliser come in, or does mulch and soil quality cover it?
+- What does night do beyond visuals? Candidates: beetle flights happen at dusk, frost checks at night, and moon sap.
+- Upgrade paths: "age" transformations (Oak → Ancient Oak) could replace buying upgrades entirely.

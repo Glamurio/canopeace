@@ -1,4 +1,4 @@
-import sfx from '../data/sfx.json'
+import sfxDefault from '../data/sfx.json'
 import { attachMusic } from './beat.js'
 
 const store = {
@@ -32,10 +32,13 @@ export function setMusicVolume(v) {
 }
 export function setSoundVolume(v) { settings.sound = v; settings.save() }
 
+let sfx = sfxDefault
+/** the sound editor swaps the map live */
+export function setSfxMap(m) { sfx = m; for (const k in pool) delete pool[k] }
 const pool = {}
 export function play(event, vol = 1) {
   const s = sfx[event]; if (!s || settings.sound <= 0) return
-  const a = (pool[event] ??= new Audio('/' + s.file)).cloneNode()
-  a.volume = Math.min(1, vol * settings.sound); a.playbackRate = 0.94 + Math.random() * 0.12
+  const a = (pool[event] ??= new Audio('/' + s.file + (s.rev ? '?v=' + s.rev : ''))).cloneNode()
+  a.volume = Math.min(1, vol * (s.vol ?? 1) * settings.sound); a.playbackRate = 0.94 + Math.random() * 0.12
   a.play().catch(() => {})
 }

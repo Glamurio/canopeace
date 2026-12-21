@@ -15,20 +15,34 @@
       <div id="night"></div>
       <div id="fx"></div>
       <header id="hud">
-        <div class="pill" id="sap"><img src="/art/ui/sap.svg" alt="" /><span>0</span></div>
+        <div class="stack">
+          <div class="pill" id="sap"><img src="/art/ui/sap.svg" alt="" /><span>0</span></div>
+          <div class="pill small" id="wood"><img src="/art/ui/log.svg" alt="" /><span>0</span></div>
+        </div>
         <div id="shopwrap">
           <div id="biomes"></div>
           <div id="shop"></div>
         </div>
-        <div class="pill" id="clock"><span id="season">Summer</span> · <span id="tod">Day 1</span></div>
-        <button id="menubtn" aria-label="Menu">☰</button>
+        <div class="stack right">
+          <div class="row">
+            <div class="pill" id="clock"><span id="season">Summer</span> · <span id="tod">Day 1</span></div>
+            <button id="menubtn" aria-label="Menu">☰</button>
+          </div>
+          <button id="lexbtn" title="Lexicon"><img src="/art/bodies/leaf_1447904.png" alt="" /><span>0/0</span></button>
+        </div>
       </header>
+      <div id="tools">
+        <button data-tool="water" title="Watering can (1)"><img src="/art/ui/can.svg" alt="Water" /></button>
+        <button data-tool="axe" title="Axe (2)"><img src="/art/ui/axe.svg" alt="Axe" /></button>
+      </div>
+      <div id="lexicon" class="modal hidden"></div>
       <div id="codex" class="modal hidden"></div>
       <div id="menu" class="modal hidden"></div>
       <div id="title" class="modal">
         <div class="card">
           <h1>Insanigrove</h1>
-          <p>Buy a tree from the shop. Click trees to water them, hover to pet them, and click or sweep falling sap to collect it.</p>
+          <p>Buy a <b>Mystery Seed</b>. What sprouts depends on luck and on where you plant it, just like in a real forest. Discovered trees go into your <b>Lexicon</b> and can be bred directly.</p>
+          <p>Watering can (1): click a tree to water it, or hover to pet it. Axe (2): fell a tree for wood. Click or sweep falling sap to collect it.</p>
           <button id="start">Click to start</button>
         </div>
       </div>

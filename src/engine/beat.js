@@ -6,21 +6,18 @@ const SPB = 60 / TRACK.bpm
 let audioEl = null
 export function attachMusic(el) { audioEl = el }
 
-/** Current position in beats (float). Uses the music clock when it is playing, else a free-running clock at the same tempo. */
+/** Current position in beats (float). Music clock when playing, else a free-running clock at the same tempo. */
 export function beatNow() {
   if (audioEl && !audioEl.paused) return (audioEl.currentTime - TRACK.offset) / SPB
   return (performance.now() / 1000) / SPB
 }
 
 /**
- * Two-frame groove: returns 0 (rest) or 1 (squash). No tweening: a hard swap.
- * 'beat'  - bop on every beat (down for the first half of the beat)
- * 'two'   - bop on every other beat (big, heavy trees)
- * 'off'   - bop on the off-beat (alternating neighbours look livelier)
+ * Two strictly complementary phases (hard swap, no tween):
+ * phase 0 is squashed during the first half of every beat, phase 1 during the second half.
+ * So whenever a phase-0 tree is down, every phase-1 tree is up, and vice versa.
  */
-export function grooveFrame(beat, groove) {
-  const b = Math.floor(beat), half = beat - b < 0.5
-  if (groove === 'two') return b % 2 === 0 && half ? 1 : 0
-  if (groove === 'off') return half ? 0 : 1
-  return half ? 1 : 0
+export function grooveFrame(beat, phase) {
+  const firstHalf = beat - Math.floor(beat) < 0.5
+  return (firstHalf ? 1 : 0) ^ (phase & 1)
 }

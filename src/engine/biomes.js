@@ -1,12 +1,13 @@
 // Biomes: palette + backdrop shape. The backdrop is generated at the real screen size (no stretching),
 // so outline weight stays constant on any aspect ratio.
 export const BIOMES = {
-  forest:   { label: 'Forest',     icon: 'forest_789442',    hills: ['#c4e9b0', '#a9df92'], grass: '#9cda82', soil: ['#b37764', '#a16b5a'], pebble: '#d7aa8b', shape: 'rolling' },
-  orchard:  { label: 'Orchard',    icon: 'forest_11145567',  hills: ['#dcefb0', '#c3e39a'], grass: '#b5dd7a', soil: ['#c08a62', '#ad7a55'], pebble: '#e2bb93', shape: 'rows' },
-  desert:   { label: 'Desert',     icon: 'cactus_7160075',   hills: ['#f6dfa6', '#efcd86'], grass: '#e8c06e', soil: ['#e0a96a', '#d39a5c'], pebble: '#f3cf95', shape: 'dunes' },
-  zen:      { label: 'Zen Garden', icon: 'cherry-blossom_7160065', hills: ['#d4e8c8', '#bcdcb0'], grass: '#a8d49a', soil: ['#e8e1d0', '#dcd3bf'], pebble: '#c9bfa8', shape: 'zen' },
-  alpine:   { label: 'Alpine',     icon: 'forest_3105535',   hills: ['#e9eefc', '#c9d6f2'], grass: '#8fcf93', soil: ['#9a7b6b', '#8a6c5d'], pebble: '#c7b3a6', shape: 'peaks' },
-  tropical: { label: 'Tropical',   icon: 'palm-tree_1861749', hills: ['#9fe3c4', '#6fd3a8'], grass: '#4fc98e', soil: ['#8f5f4b', '#7d5242'], pebble: '#b98a70', shape: 'rolling' },
+  forest:   { label: 'Forest',     icon: 'forest_789442',    hills: ['#c4e9b0', '#a9df92'], grass: '#9cda82', soil: ['#b37764', '#a16b5a'], pebble: '#d7aa8b', shape: 'rolling', seed: 40 },
+  orchard:  { label: 'Orchard',    icon: 'forest_11145567',  hills: ['#dcefb0', '#c3e39a'], grass: '#b5dd7a', soil: ['#c08a62', '#ad7a55'], pebble: '#e2bb93', shape: 'rows', seed: 65 },
+  desert:   { label: 'Desert',     icon: 'cactus_7160075',   hills: ['#f6dfa6', '#efcd86'], grass: '#e8c06e', soil: ['#e0a96a', '#d39a5c'], pebble: '#f3cf95', shape: 'dunes', seed: 90 },
+  savannah: { label: 'Savannah',   icon: 'savannah_5855077', hills: ['#f3e3a8', '#e6cf86'], grass: '#e2c25e', soil: ['#c9825a', '#b8724d'], pebble: '#e3b48f', shape: 'savanna', seed: 105 },
+  zen:      { label: 'Zen Garden', icon: 'cherry-blossom_7160065', hills: ['#d4e8c8', '#bcdcb0'], grass: '#a8d49a', soil: ['#e8e1d0', '#dcd3bf'], pebble: '#c9bfa8', shape: 'zen', seed: 130 },
+  alpine:   { label: 'Alpine',     icon: 'forest_3105535',   hills: ['#e9eefc', '#c9d6f2'], grass: '#8fcf93', soil: ['#9a7b6b', '#8a6c5d'], pebble: '#c7b3a6', shape: 'peaks', seed: 160 },
+  tropical: { label: 'Tropical',   icon: 'palm-tree_1861749', hills: ['#9fe3c4', '#6fd3a8'], grass: '#4fc98e', soil: ['#8f5f4b', '#7d5242'], pebble: '#b98a70', shape: 'rolling', seed: 200 },
 }
 export const BIOME_IDS = Object.keys(BIOMES)
 
@@ -39,6 +40,9 @@ export function backdropSVG(id, W, H) {
       return `<path d="M${p.x} ${p.y} L${p.x + w} ${p.y + h} Q${p.x + w * 0.5} ${p.y + h * 0.7} ${p.x + w * 0.15} ${p.y + h * 1.05} Q${p.x - w * 0.3} ${p.y + h * 0.7} ${p.x - w} ${p.y + h}Z" fill="#ffffff" ${OL}/>`
     }).join('')
     mid = wave(gy - 10 * s, 70 * s, Math.max(4, Math.round(W / (260 * s))))
+  } else if (P.shape === 'savanna') {
+    far = wave(gy - 45 * s, 40 * s, Math.max(2, Math.round(W / (600 * s))))
+    mid = wave(gy - 15 * s, 25 * s, Math.max(3, Math.round(W / (420 * s))))
   } else if (P.shape === 'dunes') {
     far = wave(gy - 70 * s, 70 * s, Math.max(2, Math.round(W / (700 * s))))
     mid = wave(gy - 20 * s, 50 * s, Math.max(3, Math.round(W / (480 * s))))

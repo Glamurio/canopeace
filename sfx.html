@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insanigrove · Sound editor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <h1>Insanigrove <span>sound editor</span></h1>
+      <nav>
+        <span id="status"></span>
+        <button id="save" disabled>Save</button>
+        <a class="btn" href="/">Asset lab</a>
+        <a class="btn play" href="/play.html">▶ Play</a>
+      </nav>
+    </header>
+    <main>
+      <section id="events">
+        <div class="head"><h2>Game events</h2><input id="evq" type="search" placeholder="filter events" /></div>
+        <p class="hint">Pick an event, then assign a sound from the library on the right (double-click, or Enter on the selected row).</p>
+        <div id="evlist"></div>
+        <form id="addev"><input id="newev" placeholder="new.event name" /><button>Add</button></form>
+      </section>
+      <section id="library">
+        <div class="head"><h2>Library</h2><input id="q" type="search" placeholder="search 2000 sounds… e.g. chop, splash, chime" autofocus /><select id="cat"><option value="">all categories</option></select></div>
+        <p class="hint" id="libinfo"></p>
+        <div id="liblist"></div>
+      </section>
+    </main>
+    <script type="module" src="/src/sfx-editor.js"></script>
+  </body>
+</html>

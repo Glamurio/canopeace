@@ -83,7 +83,7 @@ for f in fs:
       nb=blur/np.maximum(wt[:,:,None],1e-3)
       t=np.clip(lum/ max(lum[hole].max() if hole.any() else 255,1),0,1)[:,:,None]
       body[E,:3]=np.clip(nb[E]*t[E],0,255).astype(np.uint8)
-  if '/mine/' in f:
+  if f.endswith('.webp'):
     body[:,:,3]=np.where(body[:,:,3]<16,0,body[:,:,3]); body[body[:,:,3]==0]=0
   cv2.imwrite(f'out/bodies/{stem}.png',body)
   anchors[stem]=faces

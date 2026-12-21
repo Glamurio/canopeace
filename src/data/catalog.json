@@ -33,8 +33,14 @@
    475,
    512
   ],
+  "baseX": 255.5,
   "src": "oak_8340432",
-  "price": 1145
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 330,
+  "rank": 12
  },
  {
   "id": "oak_7160149",
@@ -70,8 +76,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "oak_7160149",
-  "price": 1930
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "age:oak_8340432",
+  "price": 495,
+  "rank": 19
  },
  {
   "id": "bitternut-hickory_7160227",
@@ -107,8 +119,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "bitternut-hickory_7160227",
-  "price": 800
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 255,
+  "rank": 9
  },
  {
   "id": "sassafras_7160239",
@@ -144,8 +162,14 @@
    439,
    512
   ],
+  "baseX": 255.5,
   "src": "sassafras_7160239",
-  "price": 485
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "pioneer",
+  "price": 185,
+  "rank": 6
  },
  {
   "id": "honey-locust_7160090",
@@ -181,8 +205,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "honey-locust_7160090",
-  "price": 635
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "pioneer",
+  "price": 230,
+  "rank": 8
  },
  {
   "id": "tree_2880298",
@@ -218,8 +248,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_2880298",
-  "price": 560
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "generic round crown",
+  "eco": "shade",
+  "price": 210,
+  "rank": 7
  },
  {
   "id": "forest_9507676",
@@ -255,8 +291,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "forest_9507676",
-  "price": 1625
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "generic broadleaf",
+  "eco": "shade",
+  "price": 425,
+  "rank": 16
  },
  {
   "id": "tree_7239884",
@@ -292,8 +334,14 @@
    491,
    512
   ],
+  "baseX": 250.0,
   "src": "tree_7239884",
-  "price": 1240
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "generic broadleaf with knot-hole",
+  "eco": "shade",
+  "price": 350,
+  "rank": 13
  },
  {
   "id": "tree_3195842",
@@ -329,8 +377,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_3195842",
-  "price": 220
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "multi-stem habit fits hazel",
+  "eco": "shade",
+  "price": 110,
+  "rank": 3
  },
  {
   "id": "tree_1662746",
@@ -366,8 +420,14 @@
    511,
    512
   ],
+  "baseX": 254.5,
   "src": "tree_1662746",
-  "price": 1725
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "patchy, flaking bark is the plane tree hallmark",
+  "eco": "common",
+  "price": 450,
+  "rank": 17
  },
  {
   "id": "tree_7803795",
@@ -403,8 +463,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_7803795",
-  "price": 880
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "generic",
+  "eco": "pioneer",
+  "price": 280,
+  "rank": 10
  },
  {
   "id": "tree_1662738",
@@ -440,8 +506,14 @@
    496,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_1662738",
-  "price": 1330
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "hand-like branches suggested palmate leaves",
+  "eco": "common",
+  "price": 375,
+  "rank": 14
  },
  {
   "id": "tree_1662720",
@@ -477,45 +549,14 @@
    447,
    511
   ],
+  "baseX": 256.5,
   "src": "tree_1662720",
-  "price": 970
- },
- {
-  "id": "tree_1662737",
-  "role": "entity",
-  "name": "Sweetgum",
-  "sci": "Liquidambar styraciflua",
-  "biome": "forest",
-  "size": 0.95,
-  "leaf": "deciduous",
-  "native": "Southeastern USA and Central America",
-  "blurb": "In autumn one tree can show yellow, orange, red and purple leaves at the same time.",
-  "faces": [
-   {
-    "cx": 256.6,
-    "cy": 444.3,
-    "eyeSpan": 111.1
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     1.87
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   31,
-   0,
-   484,
-   512
-  ],
-  "src": "tree_1662737",
-  "price": 715
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "red-purple crown",
+  "eco": "rare",
+  "price": 305,
+  "rank": 11
  },
  {
   "id": "tree_1628740",
@@ -551,8 +592,14 @@
    477,
    512
   ],
+  "baseX": 256.0,
   "src": "tree_1628740",
-  "price": 415
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "conical broadleaf",
+  "eco": "pioneer",
+  "price": 160,
+  "rank": 5
  },
  {
   "id": "tree_1662764",
@@ -588,8 +635,14 @@
    417,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_1662764",
-  "price": 1825
+  "art": true,
+  "certainty": 7,
+  "certaintyWhy": "narrow column is the Lombardy poplar shape",
+  "eco": "pioneer",
+  "price": 470,
+  "rank": 18
  },
  {
   "id": "tree_2036009",
@@ -625,197 +678,18 @@
    481,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_2036009",
-  "price": 280
- },
- {
-  "id": "tree_2880702",
-  "role": "entity",
-  "name": "Sycamore Maple",
-  "sci": "Acer pseudoplatanus",
-  "biome": "forest",
-  "size": 1.0,
-  "leaf": "deciduous",
-  "native": "Central Europe and western Asia",
-  "blurb": "Its winged seeds spin like helicopters; sturdy low branches make it a classic swing tree.",
-  "faces": [
-   {
-    "cx": 255.5,
-    "cy": 422.4,
-    "eyeSpan": 128.0
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     2.48
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   0,
-   512,
-   512
-  ],
-  "src": "tree_2880702",
-  "price": 1425
- },
- {
-  "id": "tree_1662726",
-  "role": "entity",
-  "name": "English Elm",
-  "sci": "Ulmus minor var. vulgaris",
-  "biome": "forest",
-  "size": 1.0,
-  "leaf": "deciduous",
-  "native": "Europe",
-  "blurb": "Once a landmark of the English countryside, most were lost to Dutch elm disease in the 1970s.",
-  "faces": [
-   {
-    "cx": 299.0,
-    "cy": 153.9,
-    "eyeSpan": 154.1
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     10.0
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   18,
-   0,
-   495,
-   512
-  ],
-  "src": "tree_1662726",
-  "price": 1055
- },
- {
-  "id": "willow_7160207",
-  "role": "entity",
-  "name": "Weeping Willow",
-  "sci": "Salix babylonica",
-  "biome": "forest",
-  "size": 1.0,
-  "leaf": "deciduous",
-  "native": "Northern China",
-  "blurb": "Its bark contains salicin, the natural compound that inspired aspirin.",
-  "faces": [
-   {
-    "cx": 255.5,
-    "cy": 120.9,
-    "eyeSpan": 125.4
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     10.92
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   0,
-   512,
-   512
-  ],
-  "src": "willow_7160207",
-  "price": 1525
- },
- {
-  "id": "pine_5415075_b",
-  "role": "entity",
-  "name": "English Yew",
-  "sci": "Taxus baccata",
-  "biome": "forest",
-  "size": 0.8,
-  "leaf": "evergreen",
-  "native": "Europe, North Africa, western Asia",
-  "blurb": "Can live for thousands of years. Almost all of it is poisonous, except the red flesh of its berries.",
-  "faces": [
-   {
-    "cx": 256.6,
-    "cy": 174.2,
-    "eyeSpan": 122.9
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     8.31
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   86,
-   10,
-   428,
-   472
-  ],
-  "src": "pine_5415075",
-  "price": 345
- },
- {
-  "id": "pine_5415075_a",
-  "role": "entity",
-  "name": "Golden Yew",
-  "sci": "Taxus baccata 'Aurea'",
-  "biome": "forest",
-  "size": 0.55,
-  "leaf": "evergreen",
-  "native": "Garden cultivar",
-  "blurb": "A golden-needled garden form of the yew, grown for colour in dark winter gardens.",
-  "faces": [
-   {
-    "cx": 255.6,
-    "cy": 343.3,
-    "eyeSpan": 122.9
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     4.42
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   125,
-   131,
-   388,
-   502
-  ],
-  "src": "pine_5415075",
-  "price": 160
+  "art": true,
+  "certainty": 1,
+  "certaintyWhy": "generic young tree",
+  "eco": "pioneer",
+  "price": 135,
+  "rank": 4
  },
  {
   "id": "bush_3974451",
-  "role": "entity",
+  "role": "shrub",
   "name": "Cherry Laurel",
   "sci": "Prunus laurocerasus",
   "biome": "forest",
@@ -847,12 +721,18 @@
    512,
    465
   ],
+  "baseX": 252.0,
   "src": "bush_3974451",
-  "price": 65
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "glossy dark shrub",
+  "eco": "shade",
+  "price": 65,
+  "rank": 1
  },
  {
   "id": "bush_5892560",
-  "role": "entity",
+  "role": "shrub",
   "name": "Hawthorn",
   "sci": "Crataegus monogyna",
   "biome": "forest",
@@ -884,12 +764,18 @@
    512,
    485
   ],
+  "baseX": 247.0,
   "src": "bush_5892560",
-  "price": 110
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "shrub with red berries",
+  "eco": "pioneer",
+  "price": 90,
+  "rank": 2
  },
  {
   "id": "bush_7239985",
-  "role": "entity",
+  "role": "shrub",
   "name": "Boxwood Hedge",
   "sci": "Buxus sempervirens",
   "biome": "forest",
@@ -921,8 +807,14 @@
    512,
    389
   ],
+  "baseX": 247.5,
   "src": "bush_7239985",
-  "price": 25
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "low clipped hedge",
+  "eco": "common",
+  "price": 40,
+  "rank": 0
  },
  {
   "id": "apple-tree_8709776",
@@ -958,8 +850,14 @@
    471,
    512
   ],
+  "baseX": 255.5,
   "src": "apple-tree_8709776",
-  "price": 175
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 140,
+  "rank": 2
  },
  {
   "id": "apple-tree_9466852",
@@ -995,8 +893,14 @@
    497,
    512
   ],
+  "baseX": 256.5,
   "src": "apple-tree_9466852",
-  "price": 450
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "apple file name; yellow fruit could also be quince or lemon",
+  "eco": "near:apple-tree_8709776",
+  "price": 255,
+  "rank": 5
  },
  {
   "id": "apple_7160198",
@@ -1032,8 +936,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "apple_7160198",
-  "price": 260
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "apple for sure; \"crab\" is my pick to tell it apart",
+  "eco": "pioneer",
+  "price": 180,
+  "rank": 3
  },
  {
   "id": "fruit-tree_5892753",
@@ -1069,8 +979,14 @@
    494,
    512
   ],
+  "baseX": 255.5,
   "src": "fruit-tree_5892753",
-  "price": 555
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "generic red-fruited tree",
+  "eco": "common",
+  "price": 295,
+  "rank": 6
  },
  {
   "id": "olive_7160078",
@@ -1115,8 +1031,14 @@
    512,
    512
   ],
+  "baseX": 235.5,
   "src": "olive_7160078",
-  "price": 350
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 220,
+  "rank": 4
  },
  {
   "id": "tree_7650988",
@@ -1152,8 +1074,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_7650988",
-  "price": 1020
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "no walnut-specific features",
+  "eco": "alone",
+  "price": 410,
+  "rank": 9
  },
  {
   "id": "tree_3974447",
@@ -1189,8 +1117,14 @@
    512,
    512
   ],
+  "baseX": 255.0,
   "src": "tree_3974447",
-  "price": 665
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "flat umbrella crown fits stone pine (or an acacia)",
+  "eco": "common",
+  "price": 335,
+  "rank": 7
  },
  {
   "id": "cypress_7160172_a",
@@ -1226,49 +1160,18 @@
    379,
    512
   ],
+  "baseX": 256.0,
   "src": "cypress_7160172",
-  "price": 895
- },
- {
-  "id": "cypress_7160172_b",
-  "role": "entity",
-  "name": "Italian Cypress",
-  "sci": "Cupressus sempervirens",
-  "biome": "orchard",
-  "size": 1.0,
-  "leaf": "evergreen",
-  "native": "Eastern Mediterranean",
-  "blurb": "Tall dark columns that line Tuscan roads; the wood is so durable it was used for temple doors.",
-  "faces": [
-   {
-    "cx": 255.0,
-    "cy": 366.4,
-    "eyeSpan": 98.4
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     4.05
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   134,
-   0,
-   379,
-   512
-  ],
-  "src": "cypress_7160172",
-  "price": 775
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 370,
+  "rank": 8
  },
  {
   "id": "tree_1662760",
-  "role": "entity",
+  "role": "shrub",
   "name": "Box Topiary",
   "sci": "Buxus sempervirens",
   "biome": "orchard",
@@ -1300,12 +1203,18 @@
    457,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_1662760",
-  "price": 40
+  "art": true,
+  "certainty": 7,
+  "certaintyWhy": "clearly a clipped box shape",
+  "eco": "near:pine-tree_5892747",
+  "price": 65,
+  "rank": 0
  },
  {
   "id": "pine-tree_5892747",
-  "role": "entity",
+  "role": "shrub",
   "name": "Cone Topiary",
   "sci": "Taxus baccata",
   "biome": "orchard",
@@ -1337,8 +1246,14 @@
    425,
    512
   ],
+  "baseX": 256.0,
   "src": "pine-tree_5892747",
-  "price": 100
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "conical clipped conifer; yew is the usual topiary plant",
+  "eco": "common",
+  "price": 100,
+  "rank": 1
  },
  {
   "id": "cactus_7160075",
@@ -1374,8 +1289,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "cactus_7160075",
-  "price": 155
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "shade",
+  "price": 90,
+  "rank": 0
  },
  {
   "id": "palm-tree_874939",
@@ -1411,15 +1332,21 @@
    512,
    494
   ],
+  "baseX": 255.5,
   "src": "palm-tree_874939",
-  "price": 265
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "pineapple-like trunk fits Canary Island date palm",
+  "eco": "common",
+  "price": 140,
+  "rank": 1
  },
  {
   "id": "bottle_2424259",
   "role": "entity",
   "name": "Bottle Tree",
   "sci": "Brachychiton rupestris",
-  "biome": "desert",
+  "biome": "savannah",
   "size": 0.85,
   "leaf": "deciduous",
   "native": "Queensland, Australia",
@@ -1448,15 +1375,21 @@
    474,
    512
   ],
+  "baseX": 255.5,
   "src": "bottle_2424259",
-  "price": 60
+  "art": true,
+  "certainty": 7,
+  "certaintyWhy": "file name + swollen trunk",
+  "eco": "common",
+  "price": 105,
+  "rank": 0
  },
  {
   "id": "baobab_3974443",
   "role": "entity",
   "name": "Baobab",
   "sci": "Adansonia digitata",
-  "biome": "desert",
+  "biome": "savannah",
   "size": 1.0,
   "leaf": "deciduous",
   "native": "African savanna",
@@ -1485,15 +1418,21 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "baobab_3974443",
-  "price": 830
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "rare",
+  "price": 290,
+  "rank": 3
  },
  {
   "id": "baobab_7160131",
   "role": "entity",
   "name": "Giant Baobab",
   "sci": "Adansonia grandidieri",
-  "biome": "desert",
+  "biome": "savannah",
   "size": 1.2,
   "leaf": "deciduous",
   "native": "Madagascar",
@@ -1522,15 +1461,21 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "baobab_7160131",
-  "price": 1165
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "baobab for sure; species is a guess",
+  "eco": "near:baobab_3974443",
+  "price": 480,
+  "rank": 6
  },
  {
   "id": "boab-tree_3519698",
   "role": "entity",
   "name": "Boab",
   "sci": "Adansonia gregorii",
-  "biome": "desert",
+  "biome": "savannah",
   "size": 0.95,
   "leaf": "deciduous",
   "native": "Kimberley, northwest Australia",
@@ -1559,15 +1504,21 @@
    487,
    512
   ],
+  "baseX": 255.5,
   "src": "boab-tree_3519698",
-  "price": 675
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "rare",
+  "price": 230,
+  "rank": 2
  },
  {
   "id": "savannah_5855077",
   "role": "entity",
   "name": "Umbrella Thorn Acacia",
   "sci": "Vachellia tortilis",
-  "biome": "desert",
+  "biome": "savannah",
   "size": 1.0,
   "leaf": "deciduous",
   "native": "African savanna and Middle East",
@@ -1596,15 +1547,21 @@
    512,
    383
   ],
+  "baseX": 366.0,
   "src": "savannah_5855077",
-  "price": 995
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "flat-topped savanna acacia silhouette",
+  "eco": "common",
+  "price": 415,
+  "rank": 5
  },
  {
   "id": "flower_2595920",
   "role": "entity",
   "name": "Mimosa (Silver Wattle)",
   "sci": "Acacia dealbata",
-  "biome": "desert",
+  "biome": "savannah",
   "size": 0.9,
   "leaf": "evergreen",
   "native": "Southeastern Australia",
@@ -1633,45 +1590,14 @@
    512,
    508
   ],
+  "baseX": 256.5,
   "src": "flower_2595920",
-  "price": 525
- },
- {
-  "id": "tree_1662743",
-  "role": "entity",
-  "name": "Dragon's Blood Tree",
-  "sci": "Dracaena cinnabari",
-  "biome": "desert",
-  "size": 0.9,
-  "leaf": "evergreen",
-  "native": "Socotra island, Yemen",
-  "blurb": "Its umbrella canopy shades its own roots. Cut bark bleeds a deep-red resin once traded as \"dragon's blood\".",
-  "faces": [
-   {
-    "cx": 255.5,
-    "cy": 87.7,
-    "eyeSpan": 124.8
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     11.74
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   5,
-   512,
-   508
-  ],
-  "src": "tree_1662743",
-  "price": 390
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "yellow pom-pom clusters suggest wattle",
+  "eco": "pioneer",
+  "price": 165,
+  "rank": 1
  },
  {
   "id": "cherry-blossom_7160065",
@@ -1707,8 +1633,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "cherry-blossom_7160065",
-  "price": 1105
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 590,
+  "rank": 6
  },
  {
   "id": "sakura_14950958",
@@ -1744,8 +1676,14 @@
    512,
    512
   ],
+  "baseX": 273.5,
   "src": "sakura_14950958",
-  "price": 1555
+  "art": true,
+  "certainty": 5,
+  "certaintyWhy": "sakura for sure; \"weeping\" is a guess",
+  "eco": "near:cherry-blossom_7160065",
+  "price": 740,
+  "rank": 8
  },
  {
   "id": "tree_1662742",
@@ -1781,8 +1719,14 @@
    512,
    511
   ],
+  "baseX": 219.5,
   "src": "tree_1662742",
-  "price": 705
+  "art": true,
+  "certainty": 5,
+  "certaintyWhy": "windswept bonsai-style pine",
+  "eco": "pioneer",
+  "price": 435,
+  "rank": 4
  },
  {
   "id": "tree_1662753",
@@ -1818,8 +1762,14 @@
    512,
    511
   ],
+  "baseX": 266.5,
   "src": "tree_1662753",
-  "price": 205
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "small red bonsai-style maple",
+  "eco": "shade",
+  "price": 205,
+  "rank": 1
  },
  {
   "id": "tree_2676978",
@@ -1855,8 +1805,14 @@
    502,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_2676978",
-  "price": 520
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "cloud-pad pruning",
+  "eco": "near:tree_1662742",
+  "price": 360,
+  "rank": 3
  },
  {
   "id": "wisteria_7160176",
@@ -1892,8 +1848,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "wisteria_7160176",
-  "price": 900
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "host",
+  "price": 510,
+  "rank": 5
  },
  {
   "id": "weeping-fig_6609039",
@@ -1929,8 +1891,14 @@
    449,
    512
   ],
+  "baseX": 255.5,
   "src": "weeping-fig_6609039",
-  "price": 80
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "file says weeping fig; it sits in a bonsai tray",
+  "eco": "rare",
+  "price": 130,
+  "rank": 0
  },
  {
   "id": "tree_877700",
@@ -1966,8 +1934,14 @@
    477,
    512
   ],
+  "baseX": 254.0,
   "src": "tree_877700",
-  "price": 355
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "pom-pom pruning",
+  "eco": "shade",
+  "price": 280,
+  "rank": 2
  },
  {
   "id": "tree_5415090",
@@ -2003,8 +1977,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_5415090",
-  "price": 1325
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "orange crown and fruit",
+  "eco": "common",
+  "price": 665,
+  "rank": 7
  },
  {
   "id": "balsam-fir_7160072",
@@ -2040,8 +2020,14 @@
    428,
    512
   ],
+  "baseX": 255.5,
   "src": "balsam-fir_7160072",
-  "price": 1655
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "shade",
+  "price": 830,
+  "rank": 7
  },
  {
   "id": "cedar_7160241",
@@ -2077,8 +2063,14 @@
    454,
    512
   ],
+  "baseX": 255.5,
   "src": "cedar_7160241",
-  "price": 3190
+  "art": true,
+  "certainty": 5,
+  "certaintyWhy": "cedar for sure; Lebanon is a pick",
+  "eco": "rare",
+  "price": 1310,
+  "rank": 12
  },
  {
   "id": "christmas-tree_1301856",
@@ -2114,8 +2106,14 @@
    453,
    512
   ],
+  "baseX": 254.5,
   "src": "christmas-tree_1301856",
-  "price": 1125
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "decorated fir; species unknown",
+  "eco": "common",
+  "price": 640,
+  "rank": 5
  },
  {
   "id": "christmas-tree_2387196",
@@ -2151,8 +2149,14 @@
    458,
    512
   ],
+  "baseX": 248.5,
   "src": "christmas-tree_2387196",
-  "price": 1940
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "snowy spruce; blue spruce is a pick",
+  "eco": "rare",
+  "price": 930,
+  "rank": 8
  },
  {
   "id": "pine-tree_1447903",
@@ -2188,8 +2192,14 @@
    433,
    512
   ],
+  "baseX": 256.0,
   "src": "pine-tree_1447903",
-  "price": 650
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "generic pine",
+  "eco": "pioneer",
+  "price": 450,
+  "rank": 3
  },
  {
   "id": "pine-tree_3632765",
@@ -2225,8 +2235,14 @@
    470,
    512
   ],
+  "baseX": 256.5,
   "src": "pine-tree_3632765",
-  "price": 2545
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "generic snowy pine",
+  "eco": "pioneer",
+  "price": 1120,
+  "rank": 10
  },
  {
   "id": "pine_2069275",
@@ -2262,8 +2278,14 @@
    481,
    512
   ],
+  "baseX": 255.5,
   "src": "pine_2069275",
-  "price": 2240
+  "art": true,
+  "certainty": 5,
+  "certaintyWhy": "golden conifer = larch in autumn",
+  "eco": "pioneer",
+  "price": 1025,
+  "rank": 9
  },
  {
   "id": "pine_6248093",
@@ -2299,8 +2321,14 @@
    441,
    512
   ],
+  "baseX": 255.5,
   "src": "pine_6248093",
-  "price": 255
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "rounded small conifer",
+  "eco": "pioneer",
+  "price": 255,
+  "rank": 1
  },
  {
   "id": "tree_1208508",
@@ -2336,8 +2364,14 @@
    450,
    512
   ],
+  "baseX": 256.0,
   "src": "tree_1208508",
-  "price": 2865
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "generic spruce shape",
+  "eco": "common",
+  "price": 1215,
+  "rank": 11
  },
  {
   "id": "tree_4881633",
@@ -2373,8 +2407,14 @@
    450,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_4881633",
-  "price": 3525
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "generic fir shape",
+  "eco": "common",
+  "price": 1410,
+  "rank": 13
  },
  {
   "id": "tree_9113200",
@@ -2410,8 +2450,14 @@
    467,
    512
   ],
+  "baseX": 255.0,
   "src": "tree_9113200",
-  "price": 1385
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "narrow snowy spire",
+  "eco": "common",
+  "price": 735,
+  "rank": 6
  },
  {
   "id": "tree_9113212",
@@ -2447,8 +2493,14 @@
    498,
    512
   ],
+  "baseX": 256.0,
   "src": "tree_9113212",
-  "price": 440
+  "art": true,
+  "certainty": 2,
+  "certaintyWhy": "snowy broadleaf",
+  "eco": "pioneer",
+  "price": 350,
+  "rank": 2
  },
  {
   "id": "tree_6248040",
@@ -2484,12 +2536,18 @@
    490,
    512
   ],
+  "baseX": 233.5,
   "src": "tree_6248040",
-  "price": 880
+  "art": true,
+  "certainty": 1,
+  "certaintyWhy": "pure guess",
+  "eco": "common",
+  "price": 545,
+  "rank": 4
  },
  {
   "id": "bush_9113299",
-  "role": "entity",
+  "role": "shrub",
   "name": "Snowberry",
   "sci": "Symphoricarpos albus",
   "biome": "alpine",
@@ -2521,8 +2579,14 @@
    512,
    448
   ],
+  "baseX": 255.5,
   "src": "bush_9113299",
-  "price": 100
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "snowy shrub",
+  "eco": "shade",
+  "price": 160,
+  "rank": 0
  },
  {
   "id": "banyan_7160245",
@@ -2558,8 +2622,14 @@
    512,
    492
   ],
+  "baseX": 255.5,
   "src": "banyan_7160245",
-  "price": 2800
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "rare",
+  "price": 1160,
+  "rank": 8
  },
  {
   "id": "mango_7160095",
@@ -2595,8 +2665,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "mango_7160095",
-  "price": 1730
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 920,
+  "rank": 6
  },
  {
   "id": "palm-tree_1861749",
@@ -2632,8 +2708,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "palm-tree_1861749",
-  "price": 1100
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "brown nuts at the crown",
+  "eco": "common",
+  "price": 680,
+  "rank": 4
  },
  {
   "id": "tree_1662722",
@@ -2669,8 +2751,14 @@
    506,
    512
   ],
+  "baseX": 256.0,
   "src": "tree_1662722",
-  "price": 125
+  "art": true,
+  "certainty": 9,
+  "certaintyWhy": "bananas are drawn",
+  "eco": "pioneer",
+  "price": 200,
+  "rank": 0
  },
  {
   "id": "jacaranda_7160062",
@@ -2706,8 +2794,14 @@
    489,
    512
   ],
+  "baseX": 255.5,
   "src": "jacaranda_7160062",
-  "price": 550
+  "art": true,
+  "certainty": null,
+  "certaintyWhy": "named by the file",
+  "eco": "common",
+  "price": 440,
+  "rank": 2
  },
  {
   "id": "peacock_7160193",
@@ -2743,8 +2837,14 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "peacock_7160193",
-  "price": 1405
+  "art": true,
+  "certainty": 6,
+  "certaintyWhy": "\"peacock flower\" is a name used for both Delonix regia and Caesalpinia pulcherrima",
+  "eco": "common",
+  "price": 800,
+  "rank": 5
  },
  {
   "id": "tree_3195838",
@@ -2780,15 +2880,21 @@
    512,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_3195838",
-  "price": 2425
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "hanging aerial roots",
+  "eco": "host",
+  "price": 1040,
+  "rank": 7
  },
  {
   "id": "tree_9702660",
   "role": "entity",
   "name": "Sausage Tree",
   "sci": "Kigelia africana",
-  "biome": "tropical",
+  "biome": "savannah",
   "size": 1.0,
   "leaf": "deciduous",
   "native": "Tropical Africa",
@@ -2817,8 +2923,14 @@
    512,
    491
   ],
+  "baseX": 255.5,
   "src": "tree_9702660",
-  "price": 2070
+  "art": true,
+  "certainty": 4,
+  "certaintyWhy": "hanging fruit on long stalks",
+  "eco": "common",
+  "price": 355,
+  "rank": 4
  },
  {
   "id": "tree_7284239",
@@ -2854,8 +2966,14 @@
    510,
    512
   ],
+  "baseX": 255.5,
   "src": "tree_7284239",
-  "price": 320
+  "art": true,
+  "certainty": 5,
+  "certaintyWhy": "5-petal flowers with yellow centres",
+  "eco": "common",
+  "price": 320,
+  "rank": 1
  },
  {
   "id": "tree_1662762",
@@ -2891,8 +3009,57 @@
    452,
    512
   ],
+  "baseX": 255.0,
   "src": "tree_1662762",
-  "price": 810
+  "art": true,
+  "certainty": 3,
+  "certaintyWhy": "pagoda-like tiers",
+  "eco": "pioneer",
+  "price": 560,
+  "rank": 3
+ },
+ {
+  "id": "willow",
+  "role": "entity",
+  "name": "Weeping Willow",
+  "sci": "Salix babylonica",
+  "biome": "forest",
+  "size": 1.0,
+  "leaf": "deciduous",
+  "native": "Northern China",
+  "blurb": "Its bark contains salicin, the natural compound that inspired aspirin. Willows love wet ground and grow fast along rivers.",
+  "faces": [
+   {
+    "cx": 255.4,
+    "cy": 324.5,
+    "eyeSpan": 87.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     5.22
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   28,
+   0,
+   484,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "willow",
+  "art": true,
+  "certainty": 9,
+  "certaintyWhy": "unmistakable weeping willow",
+  "eco": "pioneer",
+  "price": 400,
+  "rank": 15
  },
  {
   "id": "reforestation_6968217",
@@ -2928,7 +3095,9 @@
    421,
    512
   ],
-  "src": "reforestation_6968217"
+  "baseX": 255.5,
+  "src": "reforestation_6968217",
+  "art": true
  },
  {
   "id": "tree_1662766",
@@ -2964,7 +3133,9 @@
    469,
    512
   ],
-  "src": "tree_1662766"
+  "baseX": 256.0,
+  "src": "tree_1662766",
+  "art": true
  },
  {
   "id": "desertification_10735414",
@@ -3000,7 +3171,9 @@
    512,
    512
   ],
-  "src": "desertification_10735414"
+  "baseX": 255.5,
+  "src": "desertification_10735414",
+  "art": true
  },
  {
   "id": "burning-tree_8016279",
@@ -3036,7 +3209,9 @@
    493,
    512
   ],
-  "src": "burning-tree_8016279"
+  "baseX": 266.0,
+  "src": "burning-tree_8016279",
+  "art": true
  },
  {
   "id": "deforestation_7219216",
@@ -3072,7 +3247,9 @@
    512,
    512
   ],
-  "src": "deforestation_7219216"
+  "baseX": 255.5,
+  "src": "deforestation_7219216",
+  "art": true
  },
  {
   "id": "dry-tree_2119241",
@@ -3108,7 +3285,9 @@
    512,
    491
   ],
-  "src": "dry-tree_2119241"
+  "baseX": 269.0,
+  "src": "dry-tree_2119241",
+  "art": true
  },
  {
   "id": "tree_9113311",
@@ -3144,7 +3323,9 @@
    512,
    512
   ],
-  "src": "tree_9113311"
+  "baseX": 255.5,
+  "src": "tree_9113311",
+  "art": true
  },
  {
   "id": "tree_6248630",
@@ -3180,7 +3361,9 @@
    512,
    512
   ],
-  "src": "tree_6248630"
+  "baseX": 255.5,
+  "src": "tree_6248630",
+  "art": true
  },
  {
   "id": "tree_1662758",
@@ -3205,7 +3388,9 @@
    512,
    507
   ],
-  "src": "tree_1662758"
+  "baseX": 255.5,
+  "src": "tree_1662758",
+  "art": true
  },
  {
   "id": "tree-house_4828244",
@@ -3241,7 +3426,9 @@
    498,
    512
   ],
-  "src": "tree-house_4828244"
+  "baseX": 255.5,
+  "src": "tree-house_4828244",
+  "art": true
  },
  {
   "id": "tree-house_8229606",
@@ -3277,7 +3464,9 @@
    512,
    512
   ],
-  "src": "tree-house_8229606"
+  "baseX": 255.5,
+  "src": "tree-house_8229606",
+  "art": true
  },
  {
   "id": "spring_3750695",
@@ -3313,7 +3502,9 @@
    494,
    512
   ],
-  "src": "spring_3750695"
+  "baseX": 255.5,
+  "src": "spring_3750695",
+  "art": true
  },
  {
   "id": "autumn_3750724",
@@ -3349,7 +3540,9 @@
    494,
    512
   ],
-  "src": "autumn_3750724"
+  "baseX": 255.5,
+  "src": "autumn_3750724",
+  "art": true
  },
  {
   "id": "winter_3750747",
@@ -3385,115 +3578,9 @@
    494,
    512
   ],
-  "src": "winter_3750747"
- },
- {
-  "id": "tree_2204385",
-  "role": "season-variant",
-  "name": "Sycamore Maple (autumn art)",
-  "sci": "",
-  "biome": "forest",
-  "size": 1.0,
-  "leaf": "none",
-  "native": "",
-  "blurb": "Hand-drawn autumn version of tree_2880702; reference for the colour shift.",
-  "faces": [
-   {
-    "cx": 255.6,
-    "cy": 422.4,
-    "eyeSpan": 127.7
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     2.48
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   0,
-   512,
-   512
-  ],
-  "src": "tree_2204385"
- },
- {
-  "id": "tree_2204397",
-  "role": "season-variant",
-  "name": "Sycamore Maple (winter art)",
-  "sci": "",
-  "biome": "forest",
-  "size": 1.0,
-  "leaf": "none",
-  "native": "",
-  "blurb": "Hand-drawn winter version; reference.",
-  "faces": [
-   {
-    "cx": 255.5,
-    "cy": 433.0,
-    "eyeSpan": 108.0
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     2.18
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   0,
-   512,
-   512
-  ],
-  "src": "tree_2204397"
- },
- {
-  "id": "tree_4051426",
-  "role": "season-variant",
-  "name": "Sycamore Maple (frost art)",
-  "sci": "",
-  "biome": "forest",
-  "size": 1.0,
-  "leaf": "none",
-  "native": "",
-  "blurb": "Hand-drawn winter version; reference.",
-  "faces": [
-   {
-    "cx": 255.5,
-    "cy": 428.5,
-    "eyeSpan": 105.0
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     2.31
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   0,
-   512,
-   512
-  ],
-  "src": "tree_4051426"
+  "baseX": 255.5,
+  "src": "winter_3750747",
+  "art": true
  },
  {
   "id": "forest_789442",
@@ -3538,7 +3625,9 @@
    512,
    446
   ],
-  "src": "forest_789442"
+  "baseX": 255.5,
+  "src": "forest_789442",
+  "art": true
  },
  {
   "id": "forest_11145567",
@@ -3574,7 +3663,9 @@
    512,
    481
   ],
-  "src": "forest_11145567"
+  "baseX": 255.5,
+  "src": "forest_11145567",
+  "art": true
  },
  {
   "id": "forest_3105535",
@@ -3610,7 +3701,9 @@
    512,
    432
   ],
-  "src": "forest_3105535"
+  "baseX": 256.5,
+  "src": "forest_3105535",
+  "art": true
  },
  {
   "id": "forest_614714",
@@ -3655,7 +3748,9 @@
    512,
    432
   ],
-  "src": "forest_614714"
+  "baseX": 253.0,
+  "src": "forest_614714",
+  "art": true
  },
  {
   "id": "forest_5892685",
@@ -3691,7 +3786,9 @@
    509,
    512
   ],
-  "src": "forest_5892685"
+  "baseX": 210.0,
+  "src": "forest_5892685",
+  "art": true
  },
  {
   "id": "trees_6418637",
@@ -3727,7 +3824,9 @@
    512,
    512
   ],
-  "src": "trees_6418637"
+  "baseX": 255.5,
+  "src": "trees_6418637",
+  "art": true
  },
  {
   "id": "leaf_1447904",
@@ -3763,6 +3862,476 @@
    459,
    511
   ],
-  "src": "leaf_1447904"
+  "baseX": 256.0,
+  "src": "leaf_1447904",
+  "art": true
+ },
+ {
+  "id": "willow_7160207",
+  "role": "unassigned",
+  "name": "Unknown (old \"willow\")",
+  "sci": "",
+  "biome": "-",
+  "size": 0.9,
+  "leaf": "deciduous",
+  "native": "",
+  "blurb": "Not a weeping willow. Tiered drooping canopy, grumpy face. Needs an identity or a cut.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 120.9,
+    "eyeSpan": 125.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.92
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "willow_7160207",
+  "art": true
+ },
+ {
+  "id": "sprout_1662728",
+  "role": "seedling",
+  "name": "Mystery Sprout",
+  "sci": "",
+  "biome": "any",
+  "size": 0.3,
+  "leaf": "none",
+  "native": "",
+  "blurb": "What a bought seed becomes. Nobody knows what it will grow into.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 437.8,
+    "eyeSpan": 155.3
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     1.88
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   6,
+   512,
+   506
+  ],
+  "baseX": 255.5,
+  "src": "sprout_1662728",
+  "art": true
+ },
+ {
+  "id": "want:silver-birch",
+  "role": "wanted",
+  "name": "Silver Birch",
+  "sci": "Betula pendula",
+  "biome": "forest",
+  "art": false
+ },
+ {
+  "id": "want:sycamore-maple",
+  "role": "wanted",
+  "name": "Sycamore Maple",
+  "sci": "Acer pseudoplatanus",
+  "biome": "forest",
+  "art": false
+ },
+ {
+  "id": "want:english-elm",
+  "role": "wanted",
+  "name": "English Elm",
+  "sci": "Ulmus minor",
+  "biome": "forest",
+  "art": false
+ },
+ {
+  "id": "want:sweetgum",
+  "role": "wanted",
+  "name": "Sweetgum",
+  "sci": "Liquidambar styraciflua",
+  "biome": "forest",
+  "art": false
+ },
+ {
+  "id": "want:pear",
+  "role": "wanted",
+  "name": "Pear",
+  "sci": "Pyrus communis",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:plum",
+  "role": "wanted",
+  "name": "Plum",
+  "sci": "Prunus domestica",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:peach",
+  "role": "wanted",
+  "name": "Peach",
+  "sci": "Prunus persica",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:apricot",
+  "role": "wanted",
+  "name": "Apricot",
+  "sci": "Prunus armeniaca",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:lemon",
+  "role": "wanted",
+  "name": "Lemon",
+  "sci": "Citrus \u00d7 limon",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:fig",
+  "role": "wanted",
+  "name": "Fig",
+  "sci": "Ficus carica",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:almond",
+  "role": "wanted",
+  "name": "Almond",
+  "sci": "Prunus dulcis",
+  "biome": "orchard",
+  "art": false
+ },
+ {
+  "id": "want:joshua-tree",
+  "role": "wanted",
+  "name": "Joshua Tree",
+  "sci": "Yucca brevifolia",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:foothill-palo-verde",
+  "role": "wanted",
+  "name": "Foothill Palo Verde",
+  "sci": "Parkinsonia microphylla",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:velvet-mesquite",
+  "role": "wanted",
+  "name": "Velvet Mesquite",
+  "sci": "Prosopis velutina",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:desert-ironwood",
+  "role": "wanted",
+  "name": "Desert Ironwood",
+  "sci": "Olneya tesota",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:organ-pipe-cactus",
+  "role": "wanted",
+  "name": "Organ Pipe Cactus",
+  "sci": "Stenocereus thurberi",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:quiver-tree",
+  "role": "wanted",
+  "name": "Quiver Tree",
+  "sci": "Aloidendron dichotomum",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:dragons-blood-tree",
+  "role": "wanted",
+  "name": "Dragon's Blood Tree",
+  "sci": "Dracaena cinnabari",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:boojum-tree",
+  "role": "wanted",
+  "name": "Boojum Tree",
+  "sci": "Fouquieria columnaris",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:desert-willow",
+  "role": "wanted",
+  "name": "Desert Willow",
+  "sci": "Chilopsis linearis",
+  "biome": "desert",
+  "art": false
+ },
+ {
+  "id": "want:marula",
+  "role": "wanted",
+  "name": "Marula",
+  "sci": "Sclerocarya birrea",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:fever-tree",
+  "role": "wanted",
+  "name": "Fever Tree",
+  "sci": "Vachellia xanthophloea",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:mopane",
+  "role": "wanted",
+  "name": "Mopane",
+  "sci": "Colophospermum mopane",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:whistling-thorn",
+  "role": "wanted",
+  "name": "Whistling Thorn",
+  "sci": "Vachellia drepanolobium",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:candelabra-tree",
+  "role": "wanted",
+  "name": "Candelabra Tree",
+  "sci": "Euphorbia candelabrum",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:shea-tree",
+  "role": "wanted",
+  "name": "Shea Tree",
+  "sci": "Vitellaria paradoxa",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:jackalberry",
+  "role": "wanted",
+  "name": "Jackalberry",
+  "sci": "Diospyros mespiliformis",
+  "biome": "savannah",
+  "art": false
+ },
+ {
+  "id": "want:ginkgo",
+  "role": "wanted",
+  "name": "Ginkgo",
+  "sci": "Ginkgo biloba",
+  "biome": "zen",
+  "art": false
+ },
+ {
+  "id": "want:japanese-cedar-sugi",
+  "role": "wanted",
+  "name": "Japanese Cedar (Sugi)",
+  "sci": "Cryptomeria japonica",
+  "biome": "zen",
+  "art": false
+ },
+ {
+  "id": "want:moso-bamboo",
+  "role": "wanted",
+  "name": "Moso Bamboo",
+  "sci": "Phyllostachys edulis",
+  "biome": "zen",
+  "art": false
+ },
+ {
+  "id": "want:japanese-apricot-ume",
+  "role": "wanted",
+  "name": "Japanese Apricot (Ume)",
+  "sci": "Prunus mume",
+  "biome": "zen",
+  "art": false
+ },
+ {
+  "id": "want:camellia",
+  "role": "wanted",
+  "name": "Camellia",
+  "sci": "Camellia japonica",
+  "biome": "zen",
+  "art": false
+ },
+ {
+  "id": "want:hinoki-cypress",
+  "role": "wanted",
+  "name": "Hinoki Cypress",
+  "sci": "Chamaecyparis obtusa",
+  "biome": "zen",
+  "art": false
+ },
+ {
+  "id": "want:swiss-stone-pine",
+  "role": "wanted",
+  "name": "Swiss Stone Pine",
+  "sci": "Pinus cembra",
+  "biome": "alpine",
+  "art": false
+ },
+ {
+  "id": "want:great-basin-bristlecone-pine",
+  "role": "wanted",
+  "name": "Great Basin Bristlecone Pine",
+  "sci": "Pinus longaeva",
+  "biome": "alpine",
+  "art": false
+ },
+ {
+  "id": "want:kapok",
+  "role": "wanted",
+  "name": "Kapok",
+  "sci": "Ceiba pentandra",
+  "biome": "tropical",
+  "art": false
+ },
+ {
+  "id": "want:cacao",
+  "role": "wanted",
+  "name": "Cacao",
+  "sci": "Theobroma cacao",
+  "biome": "tropical",
+  "art": false
+ },
+ {
+  "id": "want:rainbow-eucalyptus",
+  "role": "wanted",
+  "name": "Rainbow Eucalyptus",
+  "sci": "Eucalyptus deglupta",
+  "biome": "tropical",
+  "art": false
+ },
+ {
+  "id": "want:rubber-tree",
+  "role": "wanted",
+  "name": "Rubber Tree",
+  "sci": "Hevea brasiliensis",
+  "biome": "tropical",
+  "art": false
+ },
+ {
+  "id": "want:big-leaf-mahogany",
+  "role": "wanted",
+  "name": "Big-leaf Mahogany",
+  "sci": "Swietenia macrophylla",
+  "biome": "tropical",
+  "art": false
+ },
+ {
+  "id": "want:brazil-nut",
+  "role": "wanted",
+  "name": "Brazil Nut",
+  "sci": "Bertholletia excelsa",
+  "biome": "tropical",
+  "art": false
+ },
+ {
+  "id": "want:bracken-fern",
+  "role": "wanted-shrub",
+  "name": "Bracken Fern",
+  "sci": "Pteridium aquilinum",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:dandelion-weed",
+  "role": "wanted-shrub",
+  "name": "Dandelion (weed)",
+  "sci": "Taraxacum officinale",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:stinging-nettle-weed",
+  "role": "wanted-shrub",
+  "name": "Stinging Nettle (weed)",
+  "sci": "Urtica dioica",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:bramble",
+  "role": "wanted-shrub",
+  "name": "Bramble",
+  "sci": "Rubus fruticosus",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:heather",
+  "role": "wanted-shrub",
+  "name": "Heather",
+  "sci": "Calluna vulgaris",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:prickly-pear",
+  "role": "wanted-shrub",
+  "name": "Prickly Pear",
+  "sci": "Opuntia ficus-indica",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:barrel-cactus",
+  "role": "wanted-shrub",
+  "name": "Barrel Cactus",
+  "sci": "Ferocactus wislizeni",
+  "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:moss",
+  "role": "wanted-shrub",
+  "name": "Moss",
+  "sci": "Bryophyta",
+  "biome": "any",
+  "art": false
  }
 ]

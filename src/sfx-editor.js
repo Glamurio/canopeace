@@ -1,0 +1,84 @@
+import './sfx-editor.css'
+
+const $ = (s) => document.querySelector(s)
+let map = {}, lib = [], used = [], sel = null, dirty = false, cur = -1, shown = []
+const audio = new Audio()
+function preview(url, vol = 1) { audio.pause(); audio.src = url; audio.currentTime = 0; audio.volume = Math.min(1, vol); audio.play().catch(() => {}) }
+const libUrl = (p) => '/__sfx/lib/' + p.split('/').map(encodeURIComponent).join('/')
+const label = (src) => src ? src.split('/').pop().replace(/\.[^.]+$/, '') : '— none —'
+function setDirty(v) { dirty = v; $('#save').disabled = !v; $('#status').textContent = v ? 'Unsaved changes' : '' }
+addEventListener('beforeunload', (e) => { if (dirty) e.preventDefault() })
+
+async function load() {
+  const [m, l, ev] = await Promise.all([fetch('/__sfx/map').then((r) => r.json()), fetch('/__sfx/library').then((r) => r.json()), fetch('/__sfx/events').then((r) => r.json())])
+  map = m; lib = l.items; used = ev
+  for (const e of used) map[e] ??= { note: '', vol: 1 }        // events the code plays but nobody mapped yet
+  if (!l.ok) $('#libinfo').innerHTML = `<div class="warn">Sound library not found at <code>${l.lib}</code>. Start the dev server with <code>INSANIGROVE_SFX=&lt;path to the OGG folder&gt;</code>, or keep the collection next to this project.</div>`
+  else $('#libinfo').textContent = `${lib.length} sounds in ${new Set(lib.map((x) => x.cat)).size} categories`
+  const cats = [...new Set(lib.map((x) => x.cat))].sort()
+  cats.forEach((c) => $('#cat').append(new Option(c, c)))
+  renderEvents(); renderLib()
+}
+
+function renderEvents() {
+  const q = $('#evq').value.toLowerCase(), box = $('#evlist'); box.innerHTML = ''
+  const names = Object.keys(map).filter((k) => !q || k.toLowerCase().includes(q) || (map[k].note ?? '').toLowerCase().includes(q)).sort()
+  let group = null
+  for (const ev of names) {
+    const g = ev.split('.')[0]
+    if (g !== group) { group = g; box.insertAdjacentHTML('beforeend', `<div class="group">${g}</div>`) }
+    const v = map[ev], row = document.createElement('div')
+    row.className = 'ev' + (ev === sel ? ' sel' : '') + (v.source ? '' : ' unmapped')
+    row.innerHTML = `<button class="pl" title="play">▶</button><div><div class="name">${ev}${used.includes(ev) ? '' : ' <small title="not played anywhere in the code yet">(unused)</small>'}</div><div class="snd">${label(v.source)}</div><div class="note">${v.note ?? ''}</div></div>
+      <input type="range" min="0" max="1.5" step="0.05" value="${v.vol ?? 1}" title="volume"><button class="x" title="clear">✕</button>`
+    row.onclick = (e) => { if (e.target.closest('button, input')) return; sel = ev; renderEvents(); renderLib() }
+    row.querySelector('.pl').onclick = () => v.source && preview(libUrl(v.source), v.vol ?? 1)
+    const vol = row.querySelector('input')
+    vol.oninput = () => { v.vol = +vol.value; setDirty(true) }
+    vol.onchange = () => v.source && preview(libUrl(v.source), v.vol)
+    row.querySelector('.x').onclick = () => { delete v.source; delete v.file; setDirty(true); renderEvents() }
+    row.ondblclick = () => { const n = prompt('Note for ' + ev, v.note ?? ''); if (n !== null) { v.note = n; setDirty(true); renderEvents() } }
+    box.append(row)
+  }
+}
+
+function renderLib() {
+  const words = $('#q').value.toLowerCase().split(/\s+/).filter(Boolean), cat = $('#cat').value
+  shown = lib.filter((x) => (!cat || x.cat === cat) && words.every((w) => (x.name + ' ' + x.cat).toLowerCase().includes(w))).slice(0, 400)
+  const box = $('#liblist'); box.innerHTML = ''
+  const assigned = new Set(Object.values(map).map((v) => v.source))
+  shown.forEach((x, i) => {
+    const row = document.createElement('div'); row.className = 'lib' + (i === cur ? ' cur' : '') + (assigned.has(x.path) ? ' assigned' : '')
+    row.innerHTML = `<button title="preview">▶</button><div class="nm">${x.name}</div><div class="cat">${x.cat}</div><button class="use" ${sel ? '' : 'disabled'} title="assign to the selected event">use${sel ? ' → ' + sel : ''}</button>`
+    row.querySelector('button').onclick = () => { cur = i; preview(libUrl(x.path)); markCur() }
+    row.onclick = (e) => { if (e.target.closest('button')) return; cur = i; preview(libUrl(x.path)); markCur() }
+    row.ondblclick = () => assign(x)
+    row.querySelector('.use').onclick = () => assign(x)
+    box.append(row)
+  })
+  if (shown.length === 400) box.insertAdjacentHTML('beforeend', '<p class="hint">Showing the first 400 matches. Refine the search.</p>')
+}
+function markCur() { [...$('#liblist').querySelectorAll('.lib')].forEach((r, i) => r.classList.toggle('cur', i === cur)); $('#liblist').querySelectorAll('.lib')[cur]?.scrollIntoView({ block: 'nearest' }) }
+function assign(x) {
+  if (!sel) return alert('Select an event on the left first.')
+  map[sel].source = x.path; setDirty(true); renderEvents(); renderLib()
+}
+
+$('#q').oninput = () => { cur = -1; renderLib() }
+$('#cat').onchange = () => { cur = -1; renderLib() }
+$('#evq').oninput = renderEvents
+addEventListener('keydown', (e) => {
+  if (e.target.matches('input:not([type=search]), textarea')) return
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); cur = Math.max(0, Math.min(shown.length - 1, cur + (e.key === 'ArrowDown' ? 1 : -1))); markCur(); shown[cur] && preview(libUrl(shown[cur].path)) }
+  if (e.key === 'Enter' && shown[cur]) assign(shown[cur])
+  if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save() }
+})
+$('#addev').onsubmit = (e) => { e.preventDefault(); const n = $('#newev').value.trim(); if (!/^[a-zA-Z]+\.[a-zA-Z]+$/.test(n)) return alert('Use group.name, e.g. pest.spray'); map[n] ??= { note: '', vol: 1 }; sel = n; $('#newev').value = ''; setDirty(true); renderEvents(); renderLib() }
+async function save() {
+  if (!dirty) return
+  $('#status').textContent = 'Saving…'
+  const r = await fetch('/__sfx/map', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(map) }).then((r) => r.json())
+  if (r.ok) { setDirty(false); $('#status').textContent = `Saved ${r.count} events ✓` } else $('#status').textContent = 'Save failed: ' + r.error
+}
+$('#save').onclick = save
+load()

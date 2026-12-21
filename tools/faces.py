@@ -1,6 +1,6 @@
 import cv2,numpy as np,glob,os,json
 A='/mnt/user-data/uploads/insanigrove/assets/'
-fs=sorted(glob.glob(A+'*.png'))+sorted(glob.glob(A+'mine/*'))
+fs=sorted(glob.glob(A+'*.png'))+sorted(glob.glob(A+'*.webp'))
 def load(f):
   im=cv2.imread(f,cv2.IMREAD_UNCHANGED)
   if im.shape[0]!=512: im=cv2.resize(im,(512,512),interpolation=cv2.INTER_AREA)
