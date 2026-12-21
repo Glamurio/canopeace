@@ -63,3 +63,51 @@ OTHER['savannah']=('biome-icon','Savannah','','savannah',1,'none','','')
 OTHER['beach']=('biome-icon','Tropical','','tropical',1,'none','','')
 OTHER['water']=('ui-icon','Water','','-',1,'none','','Thirst bubble.')
 OTHER['wood']=('ui-icon','Wood','','-',1,'none','','Wood resource.')
+# ---- round 5 ----
+S['aloe']=(E,'Aloe Vera','Aloe vera','desert',0.35,'none','Arabian Peninsula','A succulent that stores water in its thick leaves. The gel inside has been used to soothe burns for thousands of years.')
+ECO['aloe']='common'; CERT['aloe']=9; WHY['aloe']='named and drawn as aloe'
+# Swamp: wet-ground trees move in
+for k in ['tree_1628740','willow']:
+  v=list(S[k]);v[3]='swamp';S[k]=tuple(v)
+WANT['swamp']=[('Red Mangrove','Rhizophora mangle'),('Black Mangrove','Avicennia germinans'),('Bald Cypress','Taxodium distichum'),('Water Tupelo','Nyssa aquatica'),('Red Maple','Acer rubrum'),('Sweetbay Magnolia','Magnolia virginiana'),('Pond Cypress','Taxodium ascendens'),('Black Willow','Salix nigra')]
+WANT['shrubs']=[w for w in WANT['shrubs'] if '(weed)' not in w[0]]
+W='weed'
+WEED={
+ 'dandelion':(W,'Dandelion','Taraxacum officinale','any',0.32,'none','Eurasia','Every fluffy seed head holds up to 200 seeds, each with its own tiny parachute. The wind can carry them for kilometres.'),
+ 'thistle':(W,'Spear Thistle','Cirsium vulgare','any',0.38,'none','Europe','Its spines protect it from grazing animals, so pastures often end up with thistles where the grass was eaten.'),
+ 'clover':(W,'White Clover','Trifolium repens','any',0.26,'none','Europe','Clover pulls nitrogen out of the air with the help of bacteria in its roots. Farmers sow it to feed the soil.'),
+ 'clover4':(W,'Four-leaf Clover','Trifolium repens','any',0.26,'none','Europe','A rare mutation of white clover. Roughly one clover in five thousand has four leaves, which is why it means luck.'),
+ 'mugwort':(W,'Mugwort','Artemisia vulgaris','any',0.4,'none','Europe and Asia','A tough roadside herb with silvery leaves. Its pollen is one of the big hay fever triggers in late summer.'),
+ 'nettle':(W,'Stinging Nettle','Urtica dioica','any',0.42,'none','Europe','Tiny glass-like hairs break off when touched and inject an itchy mix. Young nettle leaves are edible once cooked.'),
+ 'mistletoe':(W,'Mistletoe','Viscum album','any',0.2,'evergreen','Europe','A half parasite that grows on branches and taps the tree for water. Birds spread the sticky seeds from tree to tree.'),
+}
+OTHER.update(WEED)
+for k in ['oasis_5808378','fuji_4128307','swamp']: OTHER[k]=('biome-icon',{'oasis_5808378':'Desert','fuji_4128307':'Zen Garden','swamp':'Swamp'}[k],'','-',1,'none','','')
+for k,n in [('rain','Rain'),('snow','Snow'),('storm','Storm'),('sun','Heat wave'),('sandstorm','Sandstorm')]: OTHER[k]=('weather-icon',n,'','-',1,'none','','')
+for k,n in [('tempcold','Too cold'),('temphot','Too hot')]: OTHER[k]=('status-icon',n,'','-',1,'none','','')
+OTHER['water']=('status-icon','Thirsty','','-',1,'none','','')
+OTHER['summer']=('season-icon','Summer','','-',1,'none','','')
+OTHER['leaves']=('ui-icon','Leaves','','-',1,'none','','Leaves resource, dropped by deciduous trees.')
+# ---- temperature comfort (deg C): (coldest, hottest) a tree is happy in ----
+# Cold: dormant temperate trees take hard frost; tropical trees get chilling injury above 0.
+# Hot: leaf damage starts around 35-48 C, earlier for cool-climate trees (beech, spruce, rowan).
+TEMP={
+ 'oak_8340432':(-30,38),'oak_7160149':(-30,38),'bitternut-hickory_7160227':(-30,37),'sassafras_7160239':(-28,36),'honey-locust_7160090':(-30,40),
+ 'tree_2880298':(-30,33),'forest_9507676':(-32,34),'tree_7239884':(-28,31),'tree_3195842':(-30,33),'tree_1662746':(-20,40),'tree_7803795':(-30,34),
+ 'tree_1662738':(-28,32),'tree_1662720':(-28,31),'tree_1628740':(-35,32),'tree_1662764':(-30,35),'tree_2036009':(-35,30),'willow':(-25,36),
+ 'bush_3974451':(-15,35),'bush_5892560':(-30,36),'bush_7239985':(-20,35),
+ 'apple-tree_8709776':(-30,35),'apple-tree_9466852':(-30,35),'apple_7160198':(-35,35),'fruit-tree_5892753':(-25,34),'olive_7160078':(-9,42),
+ 'tree_7650988':(-25,38),'tree_3974447':(-12,40),'cypress_7160172_a':(-15,42),'tree_1662760':(-20,35),'pine-tree_5892747':(-25,32),
+ 'cactus_7160075':(-7,50),'palm-tree_874939':(-8,48),'aloe':(-2,45),
+ 'bottle_2424259':(-3,44),'baobab_3974443':(0,46),'baobab_7160131':(2,46),'boab-tree_3519698':(0,46),'savannah_5855077':(-5,48),'flower_2595920':(-7,40),'tree_9702660':(-2,43),
+ 'cherry-blossom_7160065':(-25,33),'sakura_14950958':(-25,33),'tree_1662742':(-20,38),'tree_1662753':(-25,32),'tree_2676978':(-25,35),'wisteria_7160176':(-25,38),
+ 'weeping-fig_6609039':(8,38),'tree_877700':(-20,35),'tree_5415090':(-15,38),'bamboo':(-15,38),
+ 'balsam-fir_7160072':(-40,28),'cedar_7160241':(-25,38),'christmas-tree_1301856':(-30,30),'christmas-tree_2387196':(-40,32),'pine-tree_1447903':(-40,30),
+ 'pine-tree_3632765':(-40,33),'pine_2069275':(-45,30),'pine_6248093':(-40,34),'tree_1208508':(-40,29),'tree_4881633':(-30,33),'tree_9113200':(-45,27),
+ 'tree_9113212':(-45,28),'tree_6248040':(-25,33),'bush_9113299':(-35,32),
+ 'banyan_7160245':(2,42),'mango_7160095':(1,44),'palm-tree_1861749':(8,40),'tree_1662722':(10,38),'jacaranda_7160062':(-3,40),'peacock_7160193':(2,43),
+ 'tree_3195838':(3,40),'tree_7284239':(5,42),'tree_1662762':(5,42),
+}
+# leafless winter art that didn't come out clean keeps the summer art (tinted) in winter
+WINTER_SKIP={'oak_7160149','forest_9507676','tree_1662764','tree_1662720','wisteria_7160176','pine_2069275'}
+NO_MISTLETOE={'cactus_7160075','palm-tree_874939','palm-tree_1861749','aloe','bamboo','tree_1662722'}

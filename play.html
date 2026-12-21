@@ -13,11 +13,14 @@
       <div id="backdrop"></div>
       <div id="world"></div>
       <div id="night"></div>
+      <canvas id="weather"></canvas>
+      <div id="flash"></div>
       <div id="fx"></div>
       <header id="hud">
         <div class="stack">
           <div class="pill" id="sap"><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
           <div class="pill small" id="wood"><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
+          <div class="pill small" id="leaves"><img src="/art/icons/leaves.png" alt="Leaves" /><span>0</span></div>
         </div>
         <div id="shopwrap">
           <div id="biomes"></div>
@@ -25,10 +28,10 @@
         </div>
         <div class="stack right">
           <div class="row">
-            <div class="pill" id="clock"><span id="season">Summer</span> · <span id="tod">Day 1</span></div>
+            <div class="pill" id="clock"></div>
             <button id="menubtn" title="Options (Esc)"><img src="/art/icons/tree-house_8229606.png" alt="Options" /></button>
           </div>
-          <button id="lexbtn" title="Lexicon"><img src="/art/icons/leaf_1447904.png" alt="" /><span>0/0</span></button>
+          <button id="lexbtn" title="Lexicon"><img src="/art/icons/trees_6418637.png" alt="" /><span>0/0</span></button>
         </div>
       </header>
       <div id="tools"></div>
@@ -38,8 +41,8 @@
       <div id="title" class="modal">
         <div class="card">
           <h1>Insanigrove</h1>
-          <p>Buy a Mystery Seed and drop it anywhere in the garden. What sprouts depends on luck and on where you plant it, just like in a real forest. Nothing grows until you water it.</p>
-          <p>Tools sit on the keys 1 to 4. The watering can waters (hover a tree to pet it), the axe takes three chops, the trowel moves young trees, and the chainsaw fells in one go once you unlock it. Move the cursor over sap and wood on the ground to collect it.</p>
+          <p>Buy a Mystery Seed and it drops into the garden. Water it once and it starts to grow. After its first growth step the sprout turns into a tree, and which species it becomes depends on luck and on where it stands, just like in a real forest.</p>
+          <p>Tools sit on the keys 1 to 5. Hold the watering can down and sweep over your trees. The axe takes three chops and prunes mistletoe, the trowel moves young trees and pulls weeds, the chainsaw fells in one go once unlocked, and leaf mulch keeps the soil moist. Move the cursor over sap, wood and leaves on the ground to collect them.</p>
           <button id="start">Click to start</button>
         </div>
       </div>

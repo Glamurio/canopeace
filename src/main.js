@@ -9,11 +9,11 @@ import { SEASONS } from './engine/seasons.js'
 import { play, startMusic, setMusicVolume, settings, MUSIC } from './engine/audio.js'
 
 await loadFaces()
-const originals = import.meta.glob(['/assets/trees/*.png', '/assets/icons/*.png'], { eager: true, query: '?url', import: 'default' })
+const originals = import.meta.glob(['/assets/trees/*.png', '/assets/icons/*.png', '/assets/weeds/*.png'], { eager: true, query: '?url', import: 'default' })
 const origUrl = (e) => originals[`/assets/${e.dir ?? 'trees'}/${e.src}.png`]
 
 const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty', dead: 'tree.die', sleepy: 'ui.click' }
-const ROLE_ORDER = ['entity', 'shrub', 'wanted', 'wanted-shrub', 'seedling', 'sapling', 'unassigned', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'biome-icon', 'ui-icon']
+const ROLE_ORDER = ['entity', 'shrub', 'weed', 'wanted', 'wanted-shrub', 'seedling', 'sapling', 'unassigned', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'weather-icon', 'status-icon', 'biome-icon', 'ui-icon']
 
 // ---------- filter bar ----------
 const filt = { biomes: new Set(), role: 'entity', season: 'summer', night: false, idle: true, orig: false, q: '' }
@@ -33,7 +33,7 @@ roleSel.onchange = () => { filt.role = roleSel.value; apply() }
 const seasonSel = document.getElementById('season')
 SEASONS.forEach((s) => seasonSel.append(new Option(s, s))); seasonSel.value = 'summer'
 seasonSel.onchange = () => { filt.season = seasonSel.value; trees.forEach((t) => t.setSeason(filt.season)) }
-document.getElementById('night').onchange = (ev) => { filt.night = ev.target.checked; trees.forEach((t) => { t.setExpr(filt.night ? 'sleepy' : 'neutral'); t.setSleeping(filt.night) }) }
+document.getElementById('night').onchange = (ev) => { filt.night = ev.target.checked; trees.forEach((t) => { t.setExpr(filt.night ? 'sleepy' : 'neutral'); t.setStatus(filt.night ? ['sleep'] : []) }) }
 document.getElementById('idle').onchange = (ev) => { filt.idle = ev.target.checked }
 document.getElementById('orig').onchange = (ev) => { filt.orig = ev.target.checked; grid.classList.toggle('show-orig', filt.orig) }
 document.getElementById('q').oninput = (ev) => { filt.q = ev.target.value.toLowerCase(); apply() }
@@ -70,9 +70,9 @@ for (const e of ordered) {
     ${e.certaintyWhy && e.certainty != null ? `<p class="why">${e.certaintyWhy}</p>` : ''}
     ${e.native ? `<p class="blurb"><b>${e.native}.</b> ${e.blurb}</p>` : e.blurb ? `<p class="blurb">${e.blurb}</p>` : ''}<div class="id">${e.art ? e.id : ''}</div>`)
   card.onclick = () => {
-    if (!t || !t.faces.length) return play('ui.denied')
+    if (!t || !t.entry.faces.length) return play('ui.denied')
     const next = EXPRESSIONS[(EXPRESSIONS.indexOf(t.expr) + 1) % EXPRESSIONS.length]
-    t.setExpr(next); t.setSleeping(next === 'sleepy'); play(EXPR_SFX[next] ?? 'ui.click')
+    t.setExpr(next); t.setStatus(next === 'sleepy' ? ['sleep'] : []); play(EXPR_SFX[next] ?? 'ui.click')
   }
   grid.append(card); if (t) trees.push(t)
 }
@@ -97,7 +97,7 @@ apply()
 const exprBox = document.getElementById('exprs')
 for (const ex of EXPRESSIONS) {
   const b = document.createElement('button'); b.textContent = ex
-  b.onclick = () => { trees.forEach((t) => { if (t.faces.length) { t.setExpr(ex); t.setSleeping(ex === 'sleepy') } }); play(EXPR_SFX[ex] ?? 'ui.click') }
+  b.onclick = () => { trees.forEach((t) => { if (t.entry.faces.length) { t.setExpr(ex); t.setStatus(ex === 'sleepy' ? ['sleep'] : []) } }); play(EXPR_SFX[ex] ?? 'ui.click') }
   exprBox.append(b)
 }
 

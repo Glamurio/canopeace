@@ -12,9 +12,12 @@ export const settings = {
 }
 export { store }
 
+/** Kevin MacLeod's required credit, word for word, for any of his tracks */
+export const macleodCredit = (title) => `"${title}" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/`
 export const MUSIC = {
   src: '/music/blippy-trance.mp3',
-  credit: 'Music "Blippy Trance" by Kevin MacLeod (incompetech.com), licensed under Creative Commons By Attribution 4.0 (creativecommons.org/licenses/by/4.0)',
+  title: 'Blippy Trance',
+  get credit() { return macleodCredit(this.title) },
 }
 
 let music = null

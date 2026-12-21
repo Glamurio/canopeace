@@ -1,43 +1,43 @@
 {
  "ui.click": {
-  "file": "sfx/impact-button-press-click-01.ogg",
-  "source": "IMPACTS - HITS - (50)/IMPACT Button Press Click 01.ogg",
+  "file": "sfx/pop-brust-08.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 08.ogg",
   "note": "Generic button press",
-  "vol": 1
+  "vol": 0.45
  },
  "ui.hover": {
-  "file": "sfx/pop-brust-03.ogg",
-  "source": "POPS - BURSTS - (26)/POP Brust 03.ogg",
+  "file": "sfx/pop-brust-09.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 09.ogg",
   "note": "Very quiet (~0.25 vol) on hover",
-  "vol": 1
+  "vol": 0.2
  },
  "ui.panelOpen": {
-  "file": "sfx/swipe-slider-zip-movement-03.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 03.ogg",
+  "file": "sfx/pop-brust-04.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 04.ogg",
   "note": "Shop tray slides up",
-  "vol": 1
+  "vol": 0.75
  },
  "ui.panelClose": {
-  "file": "sfx/swipe-slider-zip-movement-05.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 05.ogg",
+  "file": "sfx/pop-brust-03.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 03.ogg",
   "note": "Shop tray slides down",
-  "vol": 1
+  "vol": 0.75
  },
  "ui.buy": {
-  "file": "sfx/coins-collect-chime-02.ogg",
-  "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Chime 02.ogg",
+  "file": "sfx/pop-brust-01.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 01.ogg",
   "note": "Purchase confirmed",
-  "vol": 1
+  "vol": 0.95
  },
  "ui.denied": {
-  "file": "sfx/negative-failure-beeps-02.ogg",
-  "source": "NEGATIVE - FAILURE - TENSION - (73)/NEGATIVE Failure Beeps 02.ogg",
+  "file": "sfx/pop-brust-06.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 06.ogg",
   "note": "Not enough sap",
   "vol": 1
  },
  "ui.unlock": {
-  "file": "sfx/success-chime-bells-sparkle-tune-short-03.ogg",
-  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Bells Sparkle Tune Short 03.ogg",
+  "file": "sfx/pop-sucker-01.ogg",
+  "source": "POPS - BURSTS - (26)/POP Sucker 01.ogg",
   "note": "New species unlocked",
   "vol": 1
  },
@@ -60,38 +60,30 @@
   "vol": 1
  },
  "drop.spawn": {
-  "file": "sfx/pop-sucker-02.ogg",
-  "source": "POPS - BURSTS - (26)/POP Sucker 02.ogg",
+  "file": "sfx/pop-brust-02.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 02.ogg",
   "note": "Currency pops off a tree",
   "vol": 1
  },
  "drop.collectSap": {
-  "file": "sfx/success-pickup-collect-chime-04.ogg",
-  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Chime 04.ogg",
+  "file": "sfx/success-pickup-collect-beep-short-07.ogg",
+  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Beep Short 07.ogg",
   "note": "Randomise pitch +/-8%",
-  "vol": 1
+  "vol": 0.4
  },
  "drop.collectCoin": {
-  "file": "sfx/coins-collect-chime-01.ogg",
-  "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Chime 01.ogg",
   "note": "Resin coin",
   "vol": 1
  },
  "drop.collectAcorn": {
-  "file": "sfx/success-pickup-collect-impact-hit-03.ogg",
-  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Impact Hit 03.ogg",
   "note": "Golden acorn",
   "vol": 1
  },
  "drop.sweepCombo": {
-  "file": "sfx/coins-collect-treasure-rattle-01.ogg",
-  "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Treasure Rattle 01.ogg",
   "note": "5+ items in one sweep",
   "vol": 1
  },
  "drop.rot": {
-  "file": "sfx/splat-short-03.ogg",
-  "source": "SPLATS - SQUELCHES - (36)/SPLAT Short 03.ogg",
   "note": "Missed drop rots on the soil",
   "vol": 1
  },
@@ -102,8 +94,6 @@
   "vol": 1
  },
  "tree.drink": {
-  "file": "sfx/water-bubbles-up-01.ogg",
-  "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Bubbles Up 01.ogg",
   "note": "Soil absorbs water",
   "vol": 1
  },
@@ -132,10 +122,10 @@
   "vol": 1
  },
  "tree.die": {
-  "file": "sfx/negative-failure-descending-chime-03.ogg",
-  "source": "NEGATIVE - FAILURE - TENSION - (73)/NEGATIVE Failure Descending Chime 03.ogg",
+  "file": "sfx/success-tune-happy-sticks-downwards-02.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Downwards 02.ogg",
   "note": "Face -> x_x",
-  "vol": 1
+  "vol": 0.85
  },
  "tree.creak": {
   "file": "sfx/squeak-creaking-01.ogg",
@@ -204,20 +194,20 @@
   "vol": 1
  },
  "tool.switch": {
-  "file": "sfx/impact-button-press-click-02.ogg",
-  "source": "IMPACTS - HITS - (50)/IMPACT Button Press Click 02.ogg",
+  "file": "sfx/pop-brust-09.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 09.ogg",
   "note": "Switch watering can / axe",
-  "vol": 1
+  "vol": 0.45
  },
  "tool.chop": {
-  "file": "sfx/swipe-whoosh-impact-chop-thud-01.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh Impact Chop Thud 01.ogg",
+  "file": "sfx/swipe-whoosh-06.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 06.ogg",
   "note": "Axe hits a tree",
-  "vol": 1
+  "vol": 0.7
  },
  "tree.fell": {
-  "file": "sfx/impact-thump-thud-02.ogg",
-  "source": "IMPACTS - HITS - (50)/IMPACT Thump Thud 02.ogg",
+  "file": "sfx/destruction-break-impact-wood-01.ogg",
+  "source": "EXPLOSIONS - DESTRUCTION - (80)/DESTRUCTION Break Impact Wood 01.ogg",
   "note": "Tree falls",
   "vol": 1
  },
@@ -234,10 +224,10 @@
   "vol": 1
  },
  "discover.new": {
-  "file": "sfx/success-chime-bells-sparkle-tune-completion-01.ogg",
-  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Bells Sparkle Tune Completion 01.ogg",
+  "file": "sfx/success-tune-win-complete-happy-flute-01.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete Happy Flute 01.ogg",
   "note": "New species discovered",
-  "vol": 1
+  "vol": 0.9
  },
  "lexicon.open": {
   "file": "sfx/swipe-slider-zip-movement-07.ogg",
@@ -252,22 +242,22 @@
   "vol": 1
  },
  "tool.chainsaw": {
-  "file": "sfx/mech-engine-motor-rev-01.ogg",
-  "source": "MECHS - MACHINES - SERVOS - (103)/MECH Engine Motor Rev 01.ogg",
+  "file": "sfx/mech-servo-motor-rev-02.ogg",
+  "source": "MECHS - MACHINES - SERVOS - (103)/MECH Servo Motor Rev 02.ogg",
   "note": "Chainsaw fells a tree",
-  "vol": 0.7
+  "vol": 0.65
  },
  "tool.trowel": {
-  "file": "sfx/impact-digging-shovel-metal-clang-short-01.ogg",
-  "source": "IMPACTS - HITS - (50)/IMPACT Digging Shovel Metal Clang Short 01.ogg",
+  "file": "sfx/impact-digging-shovel-metal-clang-03.ogg",
+  "source": "IMPACTS - HITS - (50)/IMPACT Digging Shovel Metal Clang 03.ogg",
   "note": "Trowel digs a young tree up",
-  "vol": 1
+  "vol": 0.8
  },
  "tool.unlock": {
-  "file": "sfx/success-tune-happy-sticks-upwards-01.ogg",
-  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Upwards 01.ogg",
+  "file": "sfx/success-pickup-collect-beep-short-02.ogg",
+  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Beep Short 02.ogg",
   "note": "A tool is unlocked",
-  "vol": 1
+  "vol": 0.75
  },
  "carry.cancel": {
   "file": "sfx/swipe-whoosh-02.ogg",
@@ -276,9 +266,63 @@
   "vol": 1
  },
  "drop.collectWood": {
-  "file": "sfx/success-pickup-collect-impact-hit-05.ogg",
-  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Impact Hit 05.ogg",
+  "file": "sfx/footsteps-a-single-step-01.ogg",
+  "source": "FOOTSTEPS - WALKING - RUNNING - (93)/FOOTSTEPS (A) Single Step 01.ogg",
   "note": "Wood flies to the counter",
-  "vol": 1
+  "vol": 0.75
+ },
+ "morph.start": {
+  "file": "sfx/success-chime-mystery-magic-mana-swell-04.ogg",
+  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Mystery Magic Mana Swell 04.ogg",
+  "note": "a sprout starts turning into its tree",
+  "vol": 0.7
+ },
+ "weed.spawn": {
+  "file": "sfx/swipe-slider-zip-movement-silly-02.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement Silly 02.ogg",
+  "note": "a weed pops up",
+  "vol": 0.35
+ },
+ "weed.pull": {
+  "file": "sfx/shaker-pieces-drop-scatter-01.ogg",
+  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Drop Scatter 01.ogg",
+  "note": "trowel pulls a weed",
+  "vol": 0.8
+ },
+ "clover.lucky": {
+  "file": "sfx/success-chime-bells-sparkle-tune-03.ogg",
+  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Bells Sparkle Tune 03.ogg",
+  "note": "four-leaf clover picked",
+  "vol": 0.8
+ },
+ "mistletoe.prune": {
+  "file": "sfx/swipe-snip-sissors-cut-01.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Snip Sissors Cut 01.ogg",
+  "note": "axe prunes mistletoe off a branch",
+  "vol": 0.8
+ },
+ "weather.change": {
+  "file": "sfx/swipe-whoosh-03.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 03.ogg",
+  "note": "the weather turns",
+  "vol": 0.4
+ },
+ "weather.lightning": {
+  "file": "sfx/electric-shock-arc-02.ogg",
+  "source": "ELECTRIC - ZAPS - SHOCKS - (21)/ELECTRIC Shock Arc 02.ogg",
+  "note": "lightning hits a tree",
+  "vol": 0.7
+ },
+ "tree.mulch": {
+  "file": "sfx/shaker-pieces-shuffle-01.ogg",
+  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Shuffle 01.ogg",
+  "note": "leaf mulch spread at a tree base",
+  "vol": 0.8
+ },
+ "drop.collectLeaves": {
+  "file": "sfx/shaker-pieces-shuffle-02.ogg",
+  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Shuffle 02.ogg",
+  "note": "leaves collected",
+  "vol": 0.55
  }
 }

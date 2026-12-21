@@ -1,6 +1,6 @@
 import cv2,numpy as np,glob,os,json
 A=os.environ.get('ASSETS','/home/claude/work/assets2/')
-fs=sorted(glob.glob(A+'trees/*.png'))+sorted(glob.glob(A+'trees/*.webp'))+sorted(glob.glob(A+'icons/*.png'))
+fs=sorted(glob.glob(A+'trees/*.png'))+sorted(glob.glob(A+'trees/*.webp'))+sorted(glob.glob(A+'icons/*.png'))+sorted(glob.glob(A+'weeds/*.png'))+sorted(glob.glob(A+'tools/*.png'))
 def load(f):
   im=cv2.imread(f,cv2.IMREAD_UNCHANGED)
   if im.shape[0]!=512: im=cv2.resize(im,(512,512),interpolation=cv2.INTER_AREA)

@@ -21,7 +21,9 @@ html, body.play { margin: 0; height: 100%; overflow: hidden; font-family: Fredok
 #hud > * { pointer-events: auto; }
 .pill { display: flex; align-items: center; gap: 8px; background: var(--bark); color: #fff; font-weight: 700; font-size: 26px; border: 5px solid var(--ink); border-radius: 22px; padding: 2px 16px 2px 6px; box-shadow: 0 6px 0 var(--ink); -webkit-text-stroke: 5px #000; paint-order: stroke fill; white-space: nowrap; }
 .pill img { width: 44px; height: 44px; }
-#clock { font-size: 18px; padding: 8px 14px; background: #fff8e6; color: #3a2f2a; -webkit-text-stroke: 0; }
+#clock { font-size: 18px; padding: 4px 14px 4px 6px; gap: 6px; background: #fff8e6; color: #3a2f2a; -webkit-text-stroke: 0; }
+#clock img { width: 38px; height: 38px; }
+#clock .temp { min-width: 2.6em; }
 #shopwrap { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 #biomes { display: flex; gap: 6px; }
 #biomes button { width: 46px; height: 46px; padding: 2px; border: 4px solid var(--ink); border-radius: 14px; background: var(--paper); box-shadow: 0 4px 0 var(--ink); cursor: pointer; }
@@ -88,7 +90,6 @@ button:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink) !impo
 
 .card { --rar: #e8d3b3; }
 .card .pic, .lexcard .pic, .codex .pic { position: relative; aspect-ratio: 1; overflow: hidden; }
-.card .pic .sprite, .lexcard .pic .sprite, .codex .pic .sprite { position: absolute; left: 0; top: 0; width: 100%; }
 .card { border-top-width: 8px; border-top-color: var(--rar); }
 .card .pic { margin-top: -2px; }
 .modal .card { border-top-width: 6px; border-top-color: var(--ink); }
@@ -127,3 +128,30 @@ button:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink) !impo
 .lexcard .nm { font-weight: 700; font-size: 14px; line-height: 1.1; }
 .lexcard .sci { font-style: italic; font-size: 11px; opacity: .65; }
 .lexcard .hint { font-size: 11px; opacity: .75; line-height: 1.2; margin-top: 2px; }
+
+/* --- round 5 --- */
+#game { cursor: var(--cursor, auto); }
+#game.pouring, #game.pouring * { cursor: var(--cursor-pour) !important; }
+#weather { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+#game[data-weather="storm"] #night { background: #1d2340; opacity: .28 !important; }
+#game[data-weather="sun"] #weather { background: rgba(255, 180, 80, .10); }
+#game[data-weather="sandstorm"] #weather { background: rgba(214, 170, 100, .25); }
+#game[data-weather="snow"] #weather { background: rgba(220, 235, 255, .12); }
+#flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; z-index: 8; }
+#flash.on { animation: flash .35s steps(3); }
+@keyframes flash { 0% { opacity: .85 } 33% { opacity: .2 } 66% { opacity: .6 } 100% { opacity: 0 } }
+.falling { position: absolute; pointer-events: none; }
+.spark { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: #fff6b8; border: 3px solid #3a2f2a; pointer-events: none; z-index: 4500; transition: transform .55s cubic-bezier(.2, .7, .3, 1), opacity .55s; }
+.spark.big { width: 18px; height: 18px; margin: -9px; background: #ffd56b; }
+.mulch { position: absolute; border-radius: 50%; background: #9a6a3f; border: 3px solid #3a2f2a; pointer-events: none; }
+#world .sprite.pulled { transition: transform .4s cubic-bezier(.5, 0, .8, .4), opacity .4s; transform: translateY(-60%); opacity: 0; }
+#tools button.poor > img { opacity: .55; }
+.tchips { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; justify-content: center; margin: 4px 0; }
+.codex .tchips { justify-content: flex-start; }
+.tchip { display: inline-flex; align-items: center; font-size: 12px; font-weight: 700; background: #fff; border: 2px solid var(--ink); border-radius: 8px; padding: 0 5px 0 1px; }
+.tchip img { width: 18px; height: 18px; }
+.tword { font-size: 11px; font-weight: 700; opacity: .75; }
+.codex .tchip { font-size: 14px; } .codex .tchip img { width: 24px; height: 24px; }
+.pic img.flat { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
+.pic img.flat.sil { filter: brightness(0) opacity(.82); }
+.credits .music { white-space: pre-line; }

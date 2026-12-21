@@ -37,12 +37,41 @@
   "src": "oak_8340432",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   38
+  ],
+  "mist": [
+   96,
+   189,
+   57.1
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 303.0,
+     "cy": 361.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     4.09
+    ]
+   ],
+   "mist": [
+    61,
+    168,
+    14
+   ]
+  },
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 330,
-  "rank": 12
+  "price": 305,
+  "rank": 11
  },
  {
   "id": "oak_7160149",
@@ -82,12 +111,21 @@
   "src": "oak_7160149",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   38
+  ],
+  "mist": [
+   391,
+   116,
+   109.2
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "age:oak_8340432",
   "rarity": "legendary",
-  "price": 495,
-  "rank": 19
+  "price": 450,
+  "rank": 17
  },
  {
   "id": "bitternut-hickory_7160227",
@@ -127,12 +165,41 @@
   "src": "bitternut-hickory_7160227",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   37
+  ],
+  "mist": [
+   399,
+   242,
+   73.5
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 258.0,
+     "cy": 363.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     4.03
+    ]
+   ],
+   "mist": [
+    160,
+    189,
+    14
+   ]
+  },
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 255,
-  "rank": 9
+  "price": 230,
+  "rank": 8
  },
  {
   "id": "sassafras_7160239",
@@ -172,12 +239,41 @@
   "src": "sassafras_7160239",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -28,
+   36
+  ],
+  "mist": [
+   168,
+   242,
+   73.4
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 258.0,
+     "cy": 433.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.07
+    ]
+   ],
+   "mist": [
+    161,
+    312,
+    14
+   ]
+  },
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 185,
-  "rank": 6
+  "price": 160,
+  "rank": 5
  },
  {
   "id": "honey-locust_7160090",
@@ -217,12 +313,41 @@
   "src": "honey-locust_7160090",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   40
+  ],
+  "mist": [
+   77,
+   168,
+   67.1
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 253.0,
+     "cy": 406.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.83
+    ]
+   ],
+   "mist": [
+    156,
+    165,
+    14
+   ]
+  },
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 230,
-  "rank": 8
+  "price": 210,
+  "rank": 7
  },
  {
   "id": "tree_2880298",
@@ -262,12 +387,41 @@
   "src": "tree_2880298",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   33
+  ],
+  "mist": [
+   95,
+   143,
+   72.4
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 257.0,
+     "cy": 406.0,
+     "eyeSpan": 65.51318359375
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.83
+    ]
+   ],
+   "mist": [
+    199,
+    264,
+    14
+   ]
+  },
   "certainty": 2,
   "certaintyWhy": "generic round crown",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 210,
-  "rank": 7
+  "price": 185,
+  "rank": 6
  },
  {
   "id": "forest_9507676",
@@ -307,12 +461,21 @@
   "src": "forest_9507676",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -32,
+   34
+  ],
+  "mist": [
+   83,
+   242,
+   74.0
+  ],
   "certainty": 2,
   "certaintyWhy": "generic broadleaf",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 425,
-  "rank": 16
+  "price": 375,
+  "rank": 14
  },
  {
   "id": "tree_7239884",
@@ -352,12 +515,41 @@
   "src": "tree_7239884",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -28,
+   31
+  ],
+  "mist": [
+   147,
+   235,
+   69.1
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 224.0,
+     "cy": 415.0,
+     "eyeSpan": 52.30078125
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.58
+    ]
+   ],
+   "mist": [
+    259,
+    127,
+    14
+   ]
+  },
   "certainty": 3,
   "certaintyWhy": "generic broadleaf with knot-hole",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 350,
-  "rank": 13
+  "price": 330,
+  "rank": 12
  },
  {
   "id": "tree_3195842",
@@ -397,6 +589,35 @@
   "src": "tree_3195842",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   33
+  ],
+  "mist": [
+   101,
+   221,
+   94.5
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 257.0,
+     "cy": 411.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.69
+    ]
+   ],
+   "mist": [
+    87,
+    214,
+    14
+   ]
+  },
   "certainty": 4,
   "certaintyWhy": "multi-stem habit fits hazel",
   "eco": "shade",
@@ -442,12 +663,41 @@
   "src": "tree_1662746",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -20,
+   40
+  ],
+  "mist": [
+   392,
+   116,
+   109.7
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 231.0,
+     "cy": 348.0,
+     "eyeSpan": 106.3690185546875
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     4.45
+    ]
+   ],
+   "mist": [
+    180,
+    127,
+    14
+   ]
+  },
   "certainty": 6,
   "certaintyWhy": "patchy, flaking bark is the plane tree hallmark",
   "eco": "common",
   "rarity": "common",
-  "price": 450,
-  "rank": 17
+  "price": 400,
+  "rank": 15
  },
  {
   "id": "tree_7803795",
@@ -487,12 +737,41 @@
   "src": "tree_7803795",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   34
+  ],
+  "mist": [
+   113,
+   214,
+   101.1
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 417.0,
+     "eyeSpan": 68.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.52
+    ]
+   ],
+   "mist": [
+    249,
+    194,
+    14
+   ]
+  },
   "certainty": 2,
   "certaintyWhy": "generic",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 280,
-  "rank": 10
+  "price": 255,
+  "rank": 9
  },
  {
   "id": "tree_1662738",
@@ -532,12 +811,41 @@
   "src": "tree_1662738",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -28,
+   32
+  ],
+  "mist": [
+   255,
+   114,
+   110.0
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 316.0,
+     "eyeSpan": 106.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     5.35
+    ]
+   ],
+   "mist": [
+    218,
+    84,
+    14
+   ]
+  },
   "certainty": 2,
   "certaintyWhy": "hand-like branches suggested palmate leaves",
   "eco": "common",
   "rarity": "common",
-  "price": 375,
-  "rank": 14
+  "price": 350,
+  "rank": 13
  },
  {
   "id": "tree_1662720",
@@ -577,19 +885,28 @@
   "src": "tree_1662720",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -28,
+   31
+  ],
+  "mist": [
+   160,
+   236,
+   79.5
+  ],
   "certainty": 3,
   "certaintyWhy": "red-purple crown",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 305,
-  "rank": 11
+  "price": 280,
+  "rank": 10
  },
  {
   "id": "tree_1628740",
   "role": "entity",
   "name": "Black Alder",
   "sci": "Alnus glutinosa",
-  "biome": "forest",
+  "biome": "swamp",
   "size": 0.85,
   "leaf": "deciduous",
   "native": "Europe, North Africa, western Asia",
@@ -622,12 +939,41 @@
   "src": "tree_1628740",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -35,
+   32
+  ],
+  "mist": [
+   148,
+   260,
+   55.5
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 425.0,
+     "eyeSpan": 72.78759765625
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.3
+    ]
+   ],
+   "mist": [
+    185,
+    164,
+    14
+   ]
+  },
   "certainty": 2,
   "certaintyWhy": "conical broadleaf",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 160,
-  "rank": 5
+  "price": 80,
+  "rank": 0
  },
  {
   "id": "tree_1662764",
@@ -667,12 +1013,21 @@
   "src": "tree_1662764",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   35
+  ],
+  "mist": [
+   255,
+   111,
+   103.8
+  ],
   "certainty": 7,
   "certaintyWhy": "narrow column is the Lombardy poplar shape",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 470,
-  "rank": 18
+  "price": 425,
+  "rank": 16
  },
  {
   "id": "tree_2036009",
@@ -712,6 +1067,35 @@
   "src": "tree_2036009",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -35,
+   30
+  ],
+  "mist": [
+   105,
+   253,
+   62.5
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 253.0,
+     "cy": 292.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     6.02
+    ]
+   ],
+   "mist": [
+    186,
+    168,
+    14
+   ]
+  },
   "certainty": 1,
   "certaintyWhy": "generic young tree",
   "eco": "pioneer",
@@ -757,6 +1141,15 @@
   "src": "bush_3974451",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -15,
+   35
+  ],
+  "mist": [
+   255,
+   114,
+   65.5
+  ],
   "certainty": 3,
   "certaintyWhy": "glossy dark shrub",
   "eco": "shade",
@@ -802,6 +1195,15 @@
   "src": "bush_5892560",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   36
+  ],
+  "mist": [
+   384,
+   259,
+   51.0
+  ],
   "certainty": 3,
   "certaintyWhy": "shrub with red berries",
   "eco": "pioneer",
@@ -847,6 +1249,15 @@
   "src": "bush_7239985",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -20,
+   35
+  ],
+  "mist": [
+   404,
+   219,
+   67.7
+  ],
   "certainty": 6,
   "certaintyWhy": "low clipped hedge",
   "eco": "common",
@@ -892,6 +1303,35 @@
   "src": "apple-tree_8709776",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   35
+  ],
+  "mist": [
+   255,
+   156,
+   141.4
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 409.0,
+     "eyeSpan": 117.7
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.74
+    ]
+   ],
+   "mist": [
+    180,
+    183,
+    14
+   ]
+  },
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
@@ -937,6 +1377,35 @@
   "src": "apple-tree_9466852",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   35
+  ],
+  "mist": [
+   379,
+   229,
+   86.3
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 254.0,
+     "cy": 421.0,
+     "eyeSpan": 69.119384765625
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.52
+    ]
+   ],
+   "mist": [
+    221,
+    134,
+    14
+   ]
+  },
   "certainty": 6,
   "certaintyWhy": "apple file name; yellow fruit could also be quince or lemon",
   "eco": "near:apple-tree_8709776",
@@ -982,6 +1451,35 @@
   "src": "apple_7160198",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -35,
+   35
+  ],
+  "mist": [
+   420,
+   202,
+   67.3
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 261.0,
+     "cy": 311.0,
+     "eyeSpan": 66.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     5.49
+    ]
+   ],
+   "mist": [
+    205,
+    151,
+    14
+   ]
+  },
   "certainty": 4,
   "certaintyWhy": "apple for sure; \"crab\" is my pick to tell it apart",
   "eco": "pioneer",
@@ -1027,6 +1525,35 @@
   "src": "fruit-tree_5892753",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   34
+  ],
+  "mist": [
+   254,
+   54,
+   73.0
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 255.0,
+     "cy": 412.0,
+     "eyeSpan": 59.08838653564453
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.66
+    ]
+   ],
+   "mist": [
+    145,
+    279,
+    14
+   ]
+  },
   "certainty": 3,
   "certaintyWhy": "generic red-fruited tree",
   "eco": "common",
@@ -1081,6 +1608,15 @@
   "src": "olive_7160078",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -9,
+   42
+  ],
+  "mist": [
+   247,
+   55,
+   49.3
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
@@ -1126,6 +1662,35 @@
   "src": "tree_7650988",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   38
+  ],
+  "mist": [
+   408,
+   240,
+   75.3
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 304.0,
+     "cy": 313.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     5.43
+    ]
+   ],
+   "mist": [
+    67,
+    166,
+    14
+   ]
+  },
   "certainty": 2,
   "certaintyWhy": "no walnut-specific features",
   "eco": "alone",
@@ -1171,6 +1736,15 @@
   "src": "tree_3974447",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -12,
+   40
+  ],
+  "mist": [
+   95,
+   165,
+   63.2
+  ],
   "certainty": 6,
   "certaintyWhy": "flat umbrella crown fits stone pine (or an acacia)",
   "eco": "common",
@@ -1216,6 +1790,15 @@
   "src": "cypress_7160172",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -15,
+   42
+  ],
+  "mist": [
+   256,
+   199,
+   83.1
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
@@ -1261,6 +1844,15 @@
   "src": "tree_1662760",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -20,
+   35
+  ],
+  "mist": [
+   388,
+   67,
+   58.3
+  ],
   "certainty": 7,
   "certaintyWhy": "clearly a clipped box shape",
   "eco": "near:pine-tree_5892747",
@@ -1306,6 +1898,15 @@
   "src": "pine-tree_5892747",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   32
+  ],
+  "mist": [
+   258,
+   84,
+   66.0
+  ],
   "certainty": 4,
   "certaintyWhy": "conical clipped conifer; yew is the usual topiary plant",
   "eco": "common",
@@ -1351,12 +1952,16 @@
   "src": "cactus_7160075",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -7,
+   50
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 90,
-  "rank": 0
+  "price": 140,
+  "rank": 1
  },
  {
   "id": "palm-tree_874939",
@@ -1396,12 +2001,16 @@
   "src": "palm-tree_874939",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -8,
+   48
+  ],
   "certainty": 6,
   "certaintyWhy": "pineapple-like trunk fits Canary Island date palm",
   "eco": "common",
   "rarity": "common",
-  "price": 140,
-  "rank": 1
+  "price": 195,
+  "rank": 2
  },
  {
   "id": "bottle_2424259",
@@ -1441,6 +2050,15 @@
   "src": "bottle_2424259",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -3,
+   44
+  ],
+  "mist": [
+   253,
+   143,
+   131.0
+  ],
   "certainty": 7,
   "certaintyWhy": "file name + swollen trunk",
   "eco": "common",
@@ -1486,6 +2104,15 @@
   "src": "baobab_3974443",
   "dir": "trees",
   "art": true,
+  "temp": [
+   0,
+   46
+  ],
+  "mist": [
+   294,
+   122,
+   109.3
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "rare",
@@ -1531,6 +2158,15 @@
   "src": "baobab_7160131",
   "dir": "trees",
   "art": true,
+  "temp": [
+   2,
+   46
+  ],
+  "mist": [
+   255,
+   66,
+   57.3
+  ],
   "certainty": 4,
   "certaintyWhy": "baobab for sure; species is a guess",
   "eco": "near:baobab_3974443",
@@ -1576,6 +2212,15 @@
   "src": "boab-tree_3519698",
   "dir": "trees",
   "art": true,
+  "temp": [
+   0,
+   46
+  ],
+  "mist": [
+   205,
+   131,
+   108.1
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "rare",
@@ -1621,6 +2266,15 @@
   "src": "savannah_5855077",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -5,
+   48
+  ],
+  "mist": [
+   107,
+   117,
+   56.6
+  ],
   "certainty": 8,
   "certaintyWhy": "flat-topped savanna acacia silhouette",
   "eco": "common",
@@ -1666,6 +2320,15 @@
   "src": "flower_2595920",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -7,
+   40
+  ],
+  "mist": [
+   118,
+   243,
+   72.0
+  ],
   "certainty": 4,
   "certaintyWhy": "yellow pom-pom clusters suggest wattle",
   "eco": "pioneer",
@@ -1711,6 +2374,35 @@
   "src": "cherry-blossom_7160065",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   33
+  ],
+  "mist": [
+   137,
+   222,
+   93.5
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 254.0,
+     "cy": 393.0,
+     "eyeSpan": 57.08838653564453
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     3.19
+    ]
+   ],
+   "mist": [
+    181,
+    190,
+    14
+   ]
+  },
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
@@ -1756,6 +2448,35 @@
   "src": "sakura_14950958",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   33
+  ],
+  "mist": [
+   79,
+   244,
+   71.7
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 303.0,
+     "cy": 433.0,
+     "eyeSpan": 55.968994140625
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.07
+    ]
+   ],
+   "mist": [
+    86,
+    169,
+    14
+   ]
+  },
   "certainty": 5,
   "certaintyWhy": "sakura for sure; \"weeping\" is a guess",
   "eco": "near:cherry-blossom_7160065",
@@ -1801,6 +2522,15 @@
   "src": "tree_1662742",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -20,
+   38
+  ],
+  "mist": [
+   109,
+   239,
+   65.0
+  ],
   "certainty": 5,
   "certaintyWhy": "windswept bonsai-style pine",
   "eco": "pioneer",
@@ -1846,6 +2576,35 @@
   "src": "tree_1662753",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   32
+  ],
+  "mist": [
+   91,
+   180,
+   67.5
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 264.0,
+     "cy": 422.0,
+     "eyeSpan": 79.05738067626953
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.35
+    ]
+   ],
+   "mist": [
+    119,
+    170,
+    14
+   ]
+  },
   "certainty": 6,
   "certaintyWhy": "small red bonsai-style maple",
   "eco": "shade",
@@ -1891,6 +2650,15 @@
   "src": "tree_2676978",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   35
+  ],
+  "mist": [
+   255,
+   105,
+   89.9
+  ],
   "certainty": 4,
   "certaintyWhy": "cloud-pad pruning",
   "eco": "near:tree_1662742",
@@ -1936,6 +2704,15 @@
   "src": "wisteria_7160176",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   38
+  ],
+  "mist": [
+   84,
+   218,
+   56.2
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "host",
@@ -1981,6 +2758,15 @@
   "src": "weeping-fig_6609039",
   "dir": "trees",
   "art": true,
+  "temp": [
+   8,
+   38
+  ],
+  "mist": [
+   255,
+   143,
+   131.1
+  ],
   "certainty": 8,
   "certaintyWhy": "file says weeping fig; it sits in a bonsai tray",
   "eco": "rare",
@@ -2026,6 +2812,15 @@
   "src": "tree_877700",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -20,
+   35
+  ],
+  "mist": [
+   349,
+   96,
+   73.5
+  ],
   "certainty": 2,
   "certaintyWhy": "pom-pom pruning",
   "eco": "shade",
@@ -2071,6 +2866,35 @@
   "src": "tree_5415090",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -15,
+   38
+  ],
+  "mist": [
+   84,
+   234,
+   81.9
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 250.0,
+     "cy": 337.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     4.76
+    ]
+   ],
+   "mist": [
+    196,
+    157,
+    14
+   ]
+  },
   "certainty": 3,
   "certaintyWhy": "orange crown and fruit",
   "eco": "common",
@@ -2116,6 +2940,15 @@
   "src": "balsam-fir_7160072",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -40,
+   28
+  ],
+  "mist": [
+   141,
+   271,
+   45.0
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "shade",
@@ -2161,6 +2994,15 @@
   "src": "cedar_7160241",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   38
+  ],
+  "mist": [
+   255,
+   206,
+   50.4
+  ],
   "certainty": 5,
   "certaintyWhy": "cedar for sure; Lebanon is a pick",
   "eco": "rare",
@@ -2206,6 +3048,15 @@
   "src": "christmas-tree_1301856",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   30
+  ],
+  "mist": [
+   183,
+   240,
+   75.7
+  ],
   "certainty": 3,
   "certaintyWhy": "decorated fir; species unknown",
   "eco": "common",
@@ -2251,6 +3102,15 @@
   "src": "christmas-tree_2387196",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -40,
+   32
+  ],
+  "mist": [
+   248,
+   90,
+   89.0
+  ],
   "certainty": 3,
   "certaintyWhy": "snowy spruce; blue spruce is a pick",
   "eco": "rare",
@@ -2296,6 +3156,15 @@
   "src": "pine-tree_1447903",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -40,
+   30
+  ],
+  "mist": [
+   256,
+   61,
+   51.8
+  ],
   "certainty": 3,
   "certaintyWhy": "generic pine",
   "eco": "pioneer",
@@ -2341,6 +3210,15 @@
   "src": "pine-tree_3632765",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -40,
+   33
+  ],
+  "mist": [
+   261,
+   106,
+   94.6
+  ],
   "certainty": 3,
   "certaintyWhy": "generic snowy pine",
   "eco": "pioneer",
@@ -2386,6 +3264,15 @@
   "src": "pine_2069275",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -45,
+   30
+  ],
+  "mist": [
+   255,
+   62,
+   63.0
+  ],
   "certainty": 5,
   "certaintyWhy": "golden conifer = larch in autumn",
   "eco": "pioneer",
@@ -2431,6 +3318,15 @@
   "src": "pine_6248093",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -40,
+   34
+  ],
+  "mist": [
+   255,
+   105,
+   101.0
+  ],
   "certainty": 3,
   "certaintyWhy": "rounded small conifer",
   "eco": "pioneer",
@@ -2476,6 +3372,15 @@
   "src": "tree_1208508",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -40,
+   29
+  ],
+  "mist": [
+   260,
+   92,
+   66.2
+  ],
   "certainty": 3,
   "certaintyWhy": "generic spruce shape",
   "eco": "common",
@@ -2521,6 +3426,15 @@
   "src": "tree_4881633",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -30,
+   33
+  ],
+  "mist": [
+   253,
+   71,
+   48.9
+  ],
   "certainty": 2,
   "certaintyWhy": "generic fir shape",
   "eco": "common",
@@ -2566,6 +3480,15 @@
   "src": "tree_9113200",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -45,
+   27
+  ],
+  "mist": [
+   255,
+   133,
+   114.8
+  ],
   "certainty": 3,
   "certaintyWhy": "narrow snowy spire",
   "eco": "common",
@@ -2611,6 +3534,35 @@
   "src": "tree_9113212",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -45,
+   28
+  ],
+  "mist": [
+   296,
+   150,
+   148.4
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 240.0,
+     "cy": 401.0,
+     "eyeSpan": 125.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.97
+    ]
+   ],
+   "mist": [
+    170,
+    89,
+    14
+   ]
+  },
   "certainty": 2,
   "certaintyWhy": "snowy broadleaf",
   "eco": "pioneer",
@@ -2656,6 +3608,35 @@
   "src": "tree_6248040",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   33
+  ],
+  "mist": [
+   199,
+   77,
+   76.1
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 234.0,
+     "cy": 375.0,
+     "eyeSpan": 56.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     3.7
+    ]
+   ],
+   "mist": [
+    235,
+    205,
+    14
+   ]
+  },
   "certainty": 1,
   "certaintyWhy": "pure guess",
   "eco": "common",
@@ -2701,6 +3682,15 @@
   "src": "bush_9113299",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -35,
+   32
+  ],
+  "mist": [
+   254,
+   152,
+   89.0
+  ],
   "certainty": 3,
   "certaintyWhy": "snowy shrub",
   "eco": "shade",
@@ -2746,6 +3736,15 @@
   "src": "banyan_7160245",
   "dir": "trees",
   "art": true,
+  "temp": [
+   2,
+   42
+  ],
+  "mist": [
+   419,
+   239,
+   72.7
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "rare",
@@ -2791,6 +3790,15 @@
   "src": "mango_7160095",
   "dir": "trees",
   "art": true,
+  "temp": [
+   1,
+   44
+  ],
+  "mist": [
+   128,
+   188,
+   71.2
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
@@ -2836,6 +3844,10 @@
   "src": "palm-tree_1861749",
   "dir": "trees",
   "art": true,
+  "temp": [
+   8,
+   40
+  ],
   "certainty": 8,
   "certaintyWhy": "brown nuts at the crown",
   "eco": "common",
@@ -2881,6 +3893,10 @@
   "src": "tree_1662722",
   "dir": "trees",
   "art": true,
+  "temp": [
+   10,
+   38
+  ],
   "certainty": 9,
   "certaintyWhy": "bananas are drawn",
   "eco": "pioneer",
@@ -2926,6 +3942,15 @@
   "src": "jacaranda_7160062",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -3,
+   40
+  ],
+  "mist": [
+   127,
+   229,
+   87.0
+  ],
   "certainty": null,
   "certaintyWhy": "named by the file",
   "eco": "common",
@@ -2971,6 +3996,15 @@
   "src": "peacock_7160193",
   "dir": "trees",
   "art": true,
+  "temp": [
+   2,
+   43
+  ],
+  "mist": [
+   87,
+   230,
+   73.7
+  ],
   "certainty": 6,
   "certaintyWhy": "\"peacock flower\" is a name used for both Delonix regia and Caesalpinia pulcherrima",
   "eco": "common",
@@ -3016,6 +4050,15 @@
   "src": "tree_3195838",
   "dir": "trees",
   "art": true,
+  "temp": [
+   3,
+   40
+  ],
+  "mist": [
+   113,
+   233,
+   82.3
+  ],
   "certainty": 3,
   "certaintyWhy": "hanging aerial roots",
   "eco": "host",
@@ -3061,6 +4104,15 @@
   "src": "tree_9702660",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -2,
+   43
+  ],
+  "mist": [
+   60,
+   190,
+   60.5
+  ],
   "certainty": 4,
   "certaintyWhy": "hanging fruit on long stalks",
   "eco": "common",
@@ -3106,6 +4158,15 @@
   "src": "tree_7284239",
   "dir": "trees",
   "art": true,
+  "temp": [
+   5,
+   42
+  ],
+  "mist": [
+   81,
+   247,
+   68.7
+  ],
   "certainty": 5,
   "certaintyWhy": "5-petal flowers with yellow centres",
   "eco": "common",
@@ -3151,6 +4212,15 @@
   "src": "tree_1662762",
   "dir": "trees",
   "art": true,
+  "temp": [
+   5,
+   42
+  ],
+  "mist": [
+   255,
+   157,
+   59.0
+  ],
   "certainty": 3,
   "certaintyWhy": "pagoda-like tiers",
   "eco": "pioneer",
@@ -3163,7 +4233,7 @@
   "role": "entity",
   "name": "Weeping Willow",
   "sci": "Salix babylonica",
-  "biome": "forest",
+  "biome": "swamp",
   "size": 1.0,
   "leaf": "deciduous",
   "native": "Northern China",
@@ -3196,12 +4266,41 @@
   "src": "willow",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -25,
+   36
+  ],
+  "mist": [
+   254,
+   132,
+   134.0
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 255.0,
+     "cy": 328.0,
+     "eyeSpan": 87.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     5.04
+    ]
+   ],
+   "mist": [
+    208,
+    147,
+    14
+   ]
+  },
   "certainty": 9,
   "certaintyWhy": "unmistakable weeping willow",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 400,
-  "rank": 15
+  "price": 130,
+  "rank": 1
  },
  {
   "id": "bamboo",
@@ -3241,12 +4340,65 @@
   "src": "bamboo",
   "dir": "trees",
   "art": true,
+  "temp": [
+   -15,
+   38
+  ],
   "certainty": 9,
   "certaintyWhy": "clearly bamboo; Moso is the classic giant bamboo",
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 665,
   "rank": 7
+ },
+ {
+  "id": "aloe",
+  "role": "entity",
+  "name": "Aloe Vera",
+  "sci": "Aloe vera",
+  "biome": "desert",
+  "size": 0.35,
+  "leaf": "none",
+  "native": "Arabian Peninsula",
+  "blurb": "A succulent that stores water in its thick leaves. The gel inside has been used to soothe burns for thousands of years.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 441.1,
+    "eyeSpan": 125.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     1.96
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "aloe",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -2,
+   45
+  ],
+  "certainty": 9,
+  "certaintyWhy": "named and drawn as aloe",
+  "eco": "common",
+  "rarity": "common",
+  "price": 90,
+  "rank": 0
  },
  {
   "id": "reforestation_6968217",
@@ -4232,19 +5384,19 @@
  },
  {
   "id": "water",
-  "role": "ui-icon",
-  "name": "Water",
+  "role": "status-icon",
+  "name": "Thirsty",
   "sci": "",
   "biome": "-",
   "size": 1,
   "leaf": "none",
   "native": "",
-  "blurb": "Thirst bubble.",
+  "blurb": "",
   "faces": [
    {
-    "cx": 255.5,
-    "cy": 343.2,
-    "eyeSpan": 161.2
+    "cx": 243.2,
+    "cy": 336.6,
+    "eyeSpan": 124.7
    }
   ],
   "idle": {
@@ -4253,18 +5405,18 @@
    "faceOffsetB": [
     [
      0.0,
-     4.36
+     4.88
     ]
    ],
    "squash": 0.028
   },
   "bbox": [
+   22,
    0,
-   12,
-   512,
-   500
+   490,
+   512
   ],
-  "baseX": 255.5,
+  "baseX": 312.0,
   "src": "water",
   "dir": "icons",
   "art": true
@@ -4279,6 +5431,54 @@
   "leaf": "none",
   "native": "",
   "blurb": "Wood resource.",
+  "faces": [
+   {
+    "cx": 275.5,
+    "cy": 184.7,
+    "eyeSpan": 124.9
+   },
+   {
+    "cx": 364.0,
+    "cy": 334.5,
+    "eyeSpan": 130.5
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.23
+    ],
+    [
+     0.0,
+     3.04
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   68,
+   512,
+   444
+  ],
+  "baseX": 255.5,
+  "src": "wood",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "dandelion",
+  "role": "weed",
+  "name": "Dandelion",
+  "sci": "Taraxacum officinale",
+  "biome": "any",
+  "size": 0.32,
+  "leaf": "none",
+  "native": "Eurasia",
+  "blurb": "Every fluffy seed head holds up to 200 seeds, each with its own tiny parachute. The wind can carry them for kilometres.",
   "faces": [],
   "idle": {
    "pad": 12,
@@ -4287,13 +5487,682 @@
    "squash": 0.028
   },
   "bbox": [
-   24,
-   24,
-   488,
-   488
+   15,
+   0,
+   497,
+   512
   ],
-  "baseX": 123.0,
-  "src": "wood",
+  "baseX": 296.5,
+  "src": "dandelion",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "thistle",
+  "role": "weed",
+  "name": "Spear Thistle",
+  "sci": "Cirsium vulgare",
+  "biome": "any",
+  "size": 0.38,
+  "leaf": "none",
+  "native": "Europe",
+  "blurb": "Its spines protect it from grazing animals, so pastures often end up with thistles where the grass was eaten.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 242.5,
+    "eyeSpan": 124.9
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.52
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   98,
+   0,
+   414,
+   512
+  ],
+  "baseX": 245.5,
+  "src": "thistle",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "clover",
+  "role": "weed",
+  "name": "White Clover",
+  "sci": "Trifolium repens",
+  "biome": "any",
+  "size": 0.26,
+  "leaf": "none",
+  "native": "Europe",
+  "blurb": "Clover pulls nitrogen out of the air with the help of bacteria in its roots. Farmers sow it to feed the soil.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 75.9,
+    "eyeSpan": 125.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     12.18
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   45,
+   0,
+   467,
+   512
+  ],
+  "baseX": 201.5,
+  "src": "clover",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "clover4",
+  "role": "weed",
+  "name": "Four-leaf Clover",
+  "sci": "Trifolium repens",
+  "biome": "any",
+  "size": 0.26,
+  "leaf": "none",
+  "native": "Europe",
+  "blurb": "A rare mutation of white clover. Roughly one clover in five thousand has four leaves, which is why it means luck.",
+  "faces": [
+   {
+    "cx": 256.7,
+    "cy": 203.2,
+    "eyeSpan": 133.3
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.62
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   48,
+   0,
+   464,
+   512
+  ],
+  "baseX": 292.5,
+  "src": "clover4",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "mugwort",
+  "role": "weed",
+  "name": "Mugwort",
+  "sci": "Artemisia vulgaris",
+  "biome": "any",
+  "size": 0.4,
+  "leaf": "none",
+  "native": "Europe and Asia",
+  "blurb": "A tough roadside herb with silvery leaves. Its pollen is one of the big hay fever triggers in late summer.",
+  "faces": [
+   {
+    "cx": 245.8,
+    "cy": 155.8,
+    "eyeSpan": 124.7
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.95
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   91,
+   0,
+   411,
+   512
+  ],
+  "baseX": 247.5,
+  "src": "mugwort",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "nettle",
+  "role": "weed",
+  "name": "Stinging Nettle",
+  "sci": "Urtica dioica",
+  "biome": "any",
+  "size": 0.42,
+  "leaf": "none",
+  "native": "Europe",
+  "blurb": "Tiny glass-like hairs break off when touched and inject an itchy mix. Young nettle leaves are edible once cooked.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 250.1,
+    "eyeSpan": 82.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.31
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 260.5,
+  "src": "nettle",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "mistletoe",
+  "role": "weed",
+  "name": "Mistletoe",
+  "sci": "Viscum album",
+  "biome": "any",
+  "size": 0.2,
+  "leaf": "evergreen",
+  "native": "Europe",
+  "blurb": "A half parasite that grows on branches and taps the tree for water. Birds spread the sticky seeds from tree to tree.",
+  "faces": [],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [],
+   "squash": 0.028
+  },
+  "bbox": [
+   14,
+   0,
+   498,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "mistletoe",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "oasis_5808378",
+  "role": "biome-icon",
+  "name": "Desert",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 127.9,
+    "cy": 427.2,
+    "eyeSpan": 150.1
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     2.35
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "oasis_5808378",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "fuji_4128307",
+  "role": "biome-icon",
+  "name": "Zen Garden",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 200.8,
+    "eyeSpan": 97.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.69
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.0,
+  "src": "fuji_4128307",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "swamp",
+  "role": "biome-icon",
+  "name": "Swamp",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 291.7,
+    "eyeSpan": 120.7
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     6.14
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "swamp",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "rain",
+  "role": "weather-icon",
+  "name": "Rain",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 328.1,
+    "cy": 230.2,
+    "eyeSpan": 130.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     2.63
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 326.0,
+  "src": "rain",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "snow",
+  "role": "weather-icon",
+  "name": "Snow",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 309.7,
+    "cy": 152.1,
+    "eyeSpan": 157.5
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.43
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   18,
+   512,
+   494
+  ],
+  "baseX": 213.5,
+  "src": "snow",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "storm",
+  "role": "weather-icon",
+  "name": "Storm",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 327.6,
+    "cy": 220.8,
+    "eyeSpan": 124.3
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.13
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   2,
+   0,
+   510,
+   512
+  ],
+  "baseX": 184.0,
+  "src": "storm",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "sun",
+  "role": "weather-icon",
+  "name": "Heat wave",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 197.9,
+    "eyeSpan": 161.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.77
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "sun",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "sandstorm",
+  "role": "weather-icon",
+  "name": "Sandstorm",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [],
+   "squash": 0.028
+  },
+  "bbox": [
+   35,
+   0,
+   477,
+   512
+  ],
+  "baseX": 191.0,
+  "src": "sandstorm",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "tempcold",
+  "role": "status-icon",
+  "name": "Too cold",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 196.9,
+    "cy": 380.0,
+    "eyeSpan": 88.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.67
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   74,
+   0,
+   448,
+   512
+  ],
+  "baseX": 196.5,
+  "src": "tempcold",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "temphot",
+  "role": "status-icon",
+  "name": "Too hot",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 196.4,
+    "cy": 380.0,
+    "eyeSpan": 88.2
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.67
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   74,
+   0,
+   438,
+   512
+  ],
+  "baseX": 196.5,
+  "src": "temphot",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "summer",
+  "role": "season-icon",
+  "name": "Summer",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 215.4,
+    "eyeSpan": 149.2
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.28
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   18,
+   0,
+   494,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "summer",
+  "dir": "icons",
+  "art": true
+ },
+ {
+  "id": "leaves",
+  "role": "ui-icon",
+  "name": "Leaves",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "Leaves resource, dropped by deciduous trees.",
+  "faces": [],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "leaves",
   "dir": "icons",
   "art": true
  },
@@ -4626,22 +6495,6 @@
   "art": false
  },
  {
-  "id": "want:dandelion-weed",
-  "role": "wanted-shrub",
-  "name": "Dandelion (weed)",
-  "sci": "Taraxacum officinale",
-  "biome": "any",
-  "art": false
- },
- {
-  "id": "want:stinging-nettle-weed",
-  "role": "wanted-shrub",
-  "name": "Stinging Nettle (weed)",
-  "sci": "Urtica dioica",
-  "biome": "any",
-  "art": false
- },
- {
   "id": "want:bramble",
   "role": "wanted-shrub",
   "name": "Bramble",
@@ -4679,6 +6532,70 @@
   "name": "Moss",
   "sci": "Bryophyta",
   "biome": "any",
+  "art": false
+ },
+ {
+  "id": "want:red-mangrove",
+  "role": "wanted",
+  "name": "Red Mangrove",
+  "sci": "Rhizophora mangle",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:black-mangrove",
+  "role": "wanted",
+  "name": "Black Mangrove",
+  "sci": "Avicennia germinans",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:bald-cypress",
+  "role": "wanted",
+  "name": "Bald Cypress",
+  "sci": "Taxodium distichum",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:water-tupelo",
+  "role": "wanted",
+  "name": "Water Tupelo",
+  "sci": "Nyssa aquatica",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:red-maple",
+  "role": "wanted",
+  "name": "Red Maple",
+  "sci": "Acer rubrum",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:sweetbay-magnolia",
+  "role": "wanted",
+  "name": "Sweetbay Magnolia",
+  "sci": "Magnolia virginiana",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:pond-cypress",
+  "role": "wanted",
+  "name": "Pond Cypress",
+  "sci": "Taxodium ascendens",
+  "biome": "swamp",
+  "art": false
+ },
+ {
+  "id": "want:black-willow",
+  "role": "wanted",
+  "name": "Black Willow",
+  "sci": "Salix nigra",
+  "biome": "swamp",
   "art": false
  }
 ]

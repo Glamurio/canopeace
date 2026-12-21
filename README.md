@@ -27,6 +27,10 @@ The `music/` folder with your full Kevin MacLeod collection is git-ignored; only
 
 ## Credits
 
-- Music: "Blippy Trance" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- Music
+
+  "Blippy Trance" Kevin MacLeod (incompetech.com)  
+  Licensed under Creative Commons: By Attribution 4.0 License  
+  http://creativecommons.org/licenses/by/4.0/
 - Tree art: "100 Happy Trees" icon pack by innerchildstudio (itch.io). See the note on provenance in `docs/ASSETS.md` before a commercial release.
 - Sound effects: 2000 Game SFX Collection.

@@ -208,3 +208,48 @@ Blippy Trance (Kevin MacLeod, CC BY 4.0) runs at 100 BPM, with its first beat at
 - Hunger vs. health: water is the only need so far. Does fertiliser come in, or does mulch and soil quality cover it?
 - What does night do beyond visuals? Candidates: beetle flights happen at dusk, frost checks at night, and moon sap.
 - Upgrade paths: "age" transformations (Oak → Ancient Oak) could replace buying upgrades entirely.
+
+---
+
+## Round 5 systems (implemented)
+
+### Health and status
+- Health runs from 0 to 100 and drives the face: **Happy** (75+) > **Neutral** (50+) > **Sad** (25+) > **Dizzy** > **Dead**. New plants start at 60.
+- **Blush** is a short reaction to being cared for (watering, mulching, pruning).
+- Statuses sit in one slot at the top right of the tree: **Thirsty**, **Too cold**, **Too hot**, and **Sleeping** (Zz). A tree only sleeps at night when nothing is wrong; a stressed tree shows its problem instead.
+- Health drains while a stress is active: thirst 1.4/s, wrong temperature 0.9/s, sandstorm 0.5/s (double for young trees), mistletoe 0.35/s. With no stress and some water it heals 0.8/s.
+
+### Temperature
+Each species has a comfort range in deg C (shown in the lexicon as two chips, plus a tag such as Frost proof, Frost tender, Heat lover or Heat shy).
+- Air temperature = the biome's season value, minus a night drop, plus the weather.
+- Young trees feel cold 3 degrees earlier.
+- Heat hurts half as much when the tree is well watered or mulched. Real trees cool their leaves by transpiring, and lose that cooling in drought.
+- Research basis: tropical species get chilling injury even above freezing (coconut palms are damaged by prolonged temperatures in the low 30s F); dormant temperate trees are very frost hardy; leaf heat damage starts around 35 to 48 deg C, earlier in cool-climate trees such as beech, spruce and rowan. Sources: UF/IFAS "Cold Damage on Palms" (MG318), FAO frost protection guide, Kunert et al. 2022 (J. For. Res.) on leaf thermal tolerance, Leuschner and Bat-Enerel 2024 on beech and hot days.
+
+### Weather
+Rolled per biome every 45 to 80 s, and again when the season turns.
+- **Rain** waters every tree (and counts as the first watering). Cools by 3.
+- **Storm** is rain plus lightning that hits one of the tallest trees (-35 health). Fire from lightning is the planned Forest Fire event.
+- **Snow** only when the base temperature is 4 or lower. Cools by 7.
+- **Heat wave** (sun icon) warms by 9 and dries soil faster. More likely in summer.
+- **Sandstorm** (desert) damages everything a little, young trees twice as much.
+
+### Sprouts and the morph
+- A bought seed drops from the sky onto a free spot. The trowel can move it afterwards.
+- It needs one watering to start. It stays a sprout for two steps (22 s, then 20 s), then turns into its species in a 1.3 s Pokemon-style morph: black sprout flickers into the black tree faster and faster, a white flash, then colour and sparkles.
+- The species is rolled at the moment of the morph, from where the sprout stands then.
+- Sap drops start 12 s after the morph, so about a minute after planting.
+
+### Balance
+Start with 100 sap. A Mystery Seed costs 50 in the Forest (other biomes cost more). Every sap drop is worth 10.
+
+### Leaves and mulch
+Deciduous trees drop leaves, mostly in autumn. Leaf mulch (tool 5, 3 leaves) halves water loss and heat damage for two days.
+
+### Weeds
+Dandelion, Spear Thistle, White Clover, Mugwort and Stinging Nettle turn up every 30 to 50 s (up to 5), often next to young plants. Any young plant (a sprout or a tree in its first three steps) within reach of a weed stops growing. Pull weeds with the trowel.
+- **Four-leaf Clover** is a 1 in 12 clover. Pulling it gives 50 sap and makes rare and legendary finds three times likelier for the next 3 seeds.
+- **Mistletoe** appears on a grown tree now and then and slowly drains it. Prune it off with the axe (that click prunes instead of chopping). It hangs at a precomputed spot inside each crown, away from the face; on leafless winter art it hangs at the first twig fork.
+
+### Winter
+Deciduous trees in seasonal biomes switch to leafless art in winter: the trunk is kept, foliage removed, a fresh outline drawn, and bare twigs added in the same style. The face moves down onto the trunk. Six species whose cut did not come out clean (Ancient Oak, Linden, Lombardy Poplar, Copper Beech, Wisteria, Larch) keep the frosted tint for now.

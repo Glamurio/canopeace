@@ -38,3 +38,4 @@ nav { display:flex; gap:10px; align-items:center; }
 .tag.cert.clow { background:#ffc9c9; } .tag.cert.cmid { background:#fbeb7f; } .tag.cert.chigh { background:#dff3d2; } .tag.named { background:#e6efff; }
 .tag.wanted, .tag.wanted-shrub { background:#ffe1e5; } .tag.shrub { background:#e6f5d0; }
 .card .why { font-size:11.5px; font-style:italic; opacity:.7; margin:4px 0 0; }
+#credit { white-space: pre-line; }

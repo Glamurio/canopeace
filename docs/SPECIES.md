@@ -173,3 +173,12 @@ Dragon's Blood Tree, Sweetgum, English Elm and Sycamore Maple lost their sprites
 
 - `willow_7160207` (the old "willow"): not a weeping willow. It has a tiered drooping canopy and a grumpy face. Certainty for any species: 1/10. Cut it or give it an identity.
 - The Mimosa now has a brown trunk. It is an Australian acacia, so it sits in Savannah for now.
+
+## Swamp (new)
+Wet-ground trees moved here: **Black Alder** (alder carr woodland) and **Weeping Willow**. Wanted art, in bold as missing: **Red Mangrove**, **Black Mangrove**, **Bald Cypress**, **Water Tupelo**, **Red Maple**, **Sweetbay Magnolia**, **Pond Cypress**, **Black Willow**.
+
+## Desert
+**Aloe Vera** (Aloe vera) added, certainty 9.
+
+## Weeds
+Dandelion (Taraxacum officinale), Spear Thistle (Cirsium vulgare), White Clover and Four-leaf Clover (Trifolium repens), Mugwort (Artemisia vulgaris), Stinging Nettle (Urtica dioica), Mistletoe (Viscum album).
