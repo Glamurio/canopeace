@@ -1,0 +1,4046 @@
+[
+ {
+  "id": "apple-tree_8709776",
+  "role": "entity",
+  "name": "Apple Tree",
+  "confidence": "named",
+  "biome": "meadow/orchard",
+  "notes": "Face on trunk. Starter fruit tree.",
+  "faces": [
+   {
+    "cx": 255.6,
+    "cy": 377.2,
+    "eyeSpan": 117.7,
+    "box": [
+     187,
+     362,
+     325,
+     401
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.39,
+     2.14
+    ]
+   ]
+  },
+  "bbox": [
+   41,
+   0,
+   471,
+   512
+  ]
+ },
+ {
+  "id": "apple-tree_9466852",
+  "role": "entity",
+  "name": "Golden Apple",
+  "confidence": "named-variant",
+  "biome": "orchard",
+  "notes": "Yellow fruit; natural upgrade of Apple.",
+  "faces": [
+   {
+    "cx": 251.7,
+    "cy": 96.6,
+    "eyeSpan": 123.1,
+    "box": [
+     140,
+     80,
+     365,
+     163
+    ],
+    "blush": true,
+    "blushColor": "#fd9faa"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.67,
+     6.63
+    ]
+   ]
+  },
+  "bbox": [
+   15,
+   0,
+   497,
+   512
+  ]
+ },
+ {
+  "id": "apple_7160198",
+  "role": "entity",
+  "name": "Crabapple",
+  "confidence": "guess",
+  "biome": "orchard",
+  "notes": "Sparse red apples, open-mouth face.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 132.6,
+    "eyeSpan": 124.2,
+    "box": [
+     170,
+     116,
+     342,
+     184
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.08,
+     6.05
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "autumn_3750724",
+  "role": "entity",
+  "name": "Autumn Maple",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Doubles as autumn season icon.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 212.5,
+    "eyeSpan": 157.2,
+    "box": [
+     139,
+     197,
+     373,
+     275
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.92,
+     4.78
+    ]
+   ]
+  },
+  "bbox": [
+   18,
+   0,
+   494,
+   512
+  ]
+ },
+ {
+  "id": "balsam-fir_7160072",
+  "role": "entity",
+  "name": "Balsam Fir",
+  "confidence": "named",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 173.7,
+    "eyeSpan": 130.0,
+    "box": [
+     141,
+     157,
+     371,
+     241
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.45,
+     5.4
+    ]
+   ]
+  },
+  "bbox": [
+   84,
+   0,
+   428,
+   512
+  ]
+ },
+ {
+  "id": "banyan_7160245",
+  "role": "entity",
+  "name": "Banyan",
+  "confidence": "named",
+  "biome": "tropical",
+  "notes": "Aerial roots; grumpy face by default.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 158.9,
+    "eyeSpan": 124.5,
+    "box": [
+     144,
+     147,
+     368,
+     237
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.58,
+     5.31
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   20,
+   512,
+   492
+  ]
+ },
+ {
+  "id": "baobab_3974443",
+  "role": "entity",
+  "name": "Baobab",
+  "confidence": "named",
+  "biome": "savannah",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 373.8,
+    "eyeSpan": 95.0,
+    "box": [
+     198,
+     358,
+     314,
+     398
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.41,
+     2.2
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "baobab_7160131",
+  "role": "entity",
+  "name": "Giant Baobab",
+  "confidence": "named",
+  "biome": "savannah",
+  "notes": "Fatter trunk; upgrade of Baobab.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 311.2,
+    "eyeSpan": 149.2,
+    "box": [
+     171,
+     295,
+     341,
+     365
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.86,
+     3.2
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "bitternut-hickory_7160227",
+  "role": "entity",
+  "name": "Bitternut Hickory",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 95.0,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     79,
+     329,
+     119
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.73,
+     6.66
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "boab-tree_3519698",
+  "role": "entity",
+  "name": "Boab",
+  "confidence": "named",
+  "biome": "savannah",
+  "notes": "Australian cousin of the baobab.",
+  "faces": [
+   {
+    "cx": 256.0,
+    "cy": 322.0,
+    "eyeSpan": 133.0,
+    "box": [
+     139,
+     306,
+     374,
+     380
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.77,
+     3.02
+    ]
+   ]
+  },
+  "bbox": [
+   25,
+   0,
+   487,
+   512
+  ]
+ },
+ {
+  "id": "bottle_2424259",
+  "role": "entity",
+  "name": "Bottle Tree",
+  "confidence": "guess",
+  "biome": "savannah",
+  "notes": "Queensland bottle tree (Brachychiton) - stores water: drought-proof.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 365.6,
+    "eyeSpan": 137.0,
+    "box": [
+     177,
+     349,
+     335,
+     391
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.46,
+     2.33
+    ]
+   ]
+  },
+  "bbox": [
+   38,
+   0,
+   474,
+   512
+  ]
+ },
+ {
+  "id": "burning-tree_8016279",
+  "role": "state",
+  "name": "Tree on Fire",
+  "confidence": "named",
+  "biome": "any",
+  "notes": "Wildfire event state, not a species.",
+  "faces": [
+   {
+    "cx": 266.0,
+    "cy": 260.3,
+    "eyeSpan": 116.0,
+    "box": [
+     188,
+     218,
+     345,
+     280
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.39,
+     4.01
+    ]
+   ]
+  },
+  "bbox": [
+   19,
+   0,
+   493,
+   512
+  ]
+ },
+ {
+  "id": "bush_3974451",
+  "role": "entity",
+  "name": "Laurel Bush",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Cheap filler / hedge tier.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 263.7,
+    "eyeSpan": 124.9,
+    "box": [
+     145,
+     248,
+     367,
+     318
+    ],
+    "blush": true,
+    "blushColor": "#ffdbe0"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.06,
+     3.2
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   47,
+   512,
+   465
+  ]
+ },
+ {
+  "id": "bush_5892560",
+  "role": "entity",
+  "name": "Berry Bush",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Red berries + grass tufts (could remove grass).",
+  "faces": [
+   {
+    "cx": 243.4,
+    "cy": 197.2,
+    "eyeSpan": 115.3,
+    "box": [
+     142,
+     181,
+     346,
+     251
+    ],
+    "blush": true,
+    "blushColor": "#f9f7f8"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.92,
+     4.59
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   27,
+   512,
+   485
+  ]
+ },
+ {
+  "id": "bush_7239985",
+  "role": "entity",
+  "name": "Boxwood Hedge",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Low, wide - good for front row.",
+  "faces": [
+   {
+    "cx": 223.6,
+    "cy": 251.4,
+    "eyeSpan": 125.0,
+    "box": [
+     114,
+     235,
+     335,
+     306
+    ],
+    "blush": true,
+    "blushColor": "#ff8e9e"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.64,
+     2.19
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   123,
+   512,
+   389
+  ]
+ },
+ {
+  "id": "bush_9113299",
+  "role": "entity",
+  "name": "Snowberry Bush",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Snow-capped shrub.",
+  "faces": [
+   {
+    "cx": 255.4,
+    "cy": 324.8,
+    "eyeSpan": 125.0,
+    "box": [
+     145,
+     309,
+     367,
+     374
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.43,
+     1.96
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   64,
+   512,
+   448
+  ]
+ },
+ {
+  "id": "cactus_7160075",
+  "role": "entity",
+  "name": "Saguaro Cactus",
+  "confidence": "named",
+  "biome": "desert",
+  "notes": "Desert-locked.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 113.3,
+    "eyeSpan": 124.9,
+    "box": [
+     145,
+     97,
+     367,
+     168
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.4,
+     6.36
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "cedar_7160241",
+  "role": "entity",
+  "name": "Cedar",
+  "confidence": "named",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 400.5,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     385,
+     329,
+     425
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.26,
+     1.77
+    ]
+   ]
+  },
+  "bbox": [
+   58,
+   0,
+   454,
+   512
+  ]
+ },
+ {
+  "id": "cherry-blossom_7160065",
+  "role": "entity",
+  "name": "Cherry Blossom",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.6,
+    "cy": 74.1,
+    "eyeSpan": 123.0,
+    "box": [
+     170,
+     57,
+     342,
+     115
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     4.11,
+     6.99
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "christmas-tree_1301856",
+  "role": "entity",
+  "name": "Festive Fir",
+  "confidence": "named",
+  "biome": "alpine",
+  "notes": "Seasonal/event tree.",
+  "faces": [
+   {
+    "cx": 256.3,
+    "cy": 109.2,
+    "eyeSpan": 101.0,
+    "box": [
+     167,
+     95,
+     347,
+     153
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.47,
+     6.43
+    ]
+   ]
+  },
+  "bbox": [
+   61,
+   0,
+   453,
+   512
+  ]
+ },
+ {
+  "id": "christmas-tree_2387196",
+  "role": "entity",
+  "name": "Snow Spruce",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Holding a snowball - winter mascot.",
+  "faces": [
+   {
+    "cx": 248.5,
+    "cy": 268.3,
+    "eyeSpan": 132.8,
+    "box": [
+     133,
+     252,
+     354,
+     325
+    ],
+    "blush": true,
+    "blushColor": "#ff8e9e"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.24,
+     3.88
+    ]
+   ]
+  },
+  "bbox": [
+   54,
+   0,
+   458,
+   512
+  ]
+ },
+ {
+  "id": "cypress_7160172",
+  "role": "entity-split",
+  "name": "Italian Cypress (pair)",
+  "confidence": "named",
+  "biome": "bog",
+  "notes": "Two trees in one image - split into two sprites.",
+  "faces": [
+   {
+    "cx": 125.0,
+    "cy": 355.2,
+    "eyeSpan": 108.0,
+    "box": [
+     37,
+     335,
+     210,
+     401
+    ],
+    "blush": false,
+    "blushColor": null
+   },
+   {
+    "cx": 388.0,
+    "cy": 366.4,
+    "eyeSpan": 98.4,
+    "box": [
+     311,
+     352,
+     468,
+     405
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.2,
+     2.49
+    ],
+    [
+     0.75,
+     2.31
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "deforestation_7219216",
+  "role": "state",
+  "name": "Charred Stumps",
+  "confidence": "named",
+  "biome": "any",
+  "notes": "Aftermath of fire/axe event; or deforestation icon.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 118.2,
+    "eyeSpan": 126.9,
+    "box": [
+     143,
+     102,
+     369,
+     174
+    ],
+    "blush": true,
+    "blushColor": "#e89fa9"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.32,
+     6.28
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "desertification_10735414",
+  "role": "icon",
+  "name": "Drought",
+  "confidence": "named",
+  "biome": "desert",
+  "notes": "Biome/event icon; salvage the dead tree by removing cracked ground.",
+  "faces": [
+   {
+    "cx": 255.7,
+    "cy": 315.7,
+    "eyeSpan": 126.8,
+    "box": [
+     182,
+     301,
+     330,
+     334
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.82,
+     3.12
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "dry-tree_2119241",
+  "role": "salvage",
+  "name": "Withered Tree",
+  "confidence": "named",
+  "biome": "any",
+  "notes": "Generic dead state; remove the purple ground.",
+  "faces": [
+   {
+    "cx": 268.8,
+    "cy": 342.0,
+    "eyeSpan": 121.2,
+    "box": [
+     162,
+     324,
+     376,
+     402
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.55,
+     2.37
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   21,
+   512,
+   491
+  ]
+ },
+ {
+  "id": "flower_2595920",
+  "role": "entity",
+  "name": "Mimosa / Silk Tree",
+  "confidence": "guess",
+  "biome": "savannah",
+  "notes": "Layered blossom canopy, teal trunk.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 134.0,
+    "eyeSpan": 124.9,
+    "box": [
+     145,
+     118,
+     367,
+     188
+    ],
+    "blush": true,
+    "blushColor": "#ff9dd3"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.04,
+     5.97
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   4,
+   512,
+   508
+  ]
+ },
+ {
+  "id": "forest_11145567",
+  "role": "icon",
+  "name": "Woodland",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Biome icon (has ground strip).",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 208.6,
+    "eyeSpan": 114.8,
+    "box": [
+     154,
+     193,
+     358,
+     259
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.8,
+     4.34
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   31,
+   512,
+   481
+  ]
+ },
+ {
+  "id": "forest_3105535",
+  "role": "icon",
+  "name": "Taiga",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Biome icon for alpine.",
+  "faces": [
+   {
+    "cx": 262.8,
+    "cy": 186.0,
+    "eyeSpan": 114.9,
+    "box": [
+     163,
+     173,
+     364,
+     235
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.92,
+     3.92
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   80,
+   512,
+   432
+  ]
+ },
+ {
+  "id": "forest_5892685",
+  "role": "icon",
+  "name": "Thicket",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Tree cluster - icon or a rare multi-tree entity.",
+  "faces": [
+   {
+    "cx": 209.9,
+    "cy": 298.4,
+    "eyeSpan": 122.9,
+    "box": [
+     101,
+     281,
+     319,
+     356
+    ],
+    "blush": true,
+    "blushColor": "#f9f7f8"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.82,
+     3.4
+    ]
+   ]
+  },
+  "bbox": [
+   3,
+   0,
+   509,
+   512
+  ]
+ },
+ {
+  "id": "forest_614714",
+  "role": "icon",
+  "name": "Forest",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Two faces + ground - biome icon.",
+  "faces": [
+   {
+    "cx": 358.0,
+    "cy": 165.1,
+    "eyeSpan": 94.5,
+    "box": [
+     301,
+     151,
+     416,
+     186
+    ],
+    "blush": false,
+    "blushColor": null
+   },
+   {
+    "cx": 159.8,
+    "cy": 195.4,
+    "eyeSpan": 94.6,
+    "box": [
+     103,
+     182,
+     218,
+     216
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.84,
+     4.25
+    ],
+    [
+     1.23,
+     3.77
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   80,
+   512,
+   432
+  ]
+ },
+ {
+  "id": "forest_789442",
+  "role": "icon",
+  "name": "Grove",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Biome icon (your example).",
+  "faces": [
+   {
+    "cx": 349.4,
+    "cy": 168.6,
+    "eyeSpan": 86.9,
+    "box": [
+     296,
+     155,
+     404,
+     189
+    ],
+    "blush": false,
+    "blushColor": null
+   },
+   {
+    "cx": 174.9,
+    "cy": 204.2,
+    "eyeSpan": 86.8,
+    "box": [
+     122,
+     191,
+     229,
+     224
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.77,
+     4.42
+    ],
+    [
+     1.27,
+     3.85
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   66,
+   512,
+   446
+  ]
+ },
+ {
+  "id": "forest_9507676",
+  "role": "entity",
+  "name": "Elder Tree",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Single big tree despite the name - late meadow tier.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 171.0,
+    "eyeSpan": 125.0,
+    "box": [
+     145,
+     155,
+     367,
+     221
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.49,
+     5.44
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "fruit-tree_5892753",
+  "role": "entity",
+  "name": "Plum Tree",
+  "confidence": "guess",
+  "biome": "orchard",
+  "notes": "Red fruit on lime canopy.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 219.2,
+    "eyeSpan": 137.2,
+    "box": [
+     134,
+     203,
+     378,
+     279
+    ],
+    "blush": true,
+    "blushColor": "#f9f7f8"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.83,
+     4.67
+    ]
+   ]
+  },
+  "bbox": [
+   18,
+   0,
+   494,
+   512
+  ]
+ },
+ {
+  "id": "honey-locust_7160090",
+  "role": "entity",
+  "name": "Honey Locust",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 258.2,
+    "cy": 111.0,
+    "eyeSpan": 124.7,
+    "box": [
+     186,
+     95,
+     331,
+     135
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.46,
+     6.4
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "jacaranda_7160062",
+  "role": "entity",
+  "name": "Jacaranda",
+  "confidence": "named",
+  "biome": "tropical",
+  "notes": "Purple - also fits Neon Grove.",
+  "faces": [
+   {
+    "cx": 256.7,
+    "cy": 87.2,
+    "eyeSpan": 133.5,
+    "box": [
+     145,
+     70,
+     367,
+     138
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.87,
+     6.78
+    ]
+   ]
+  },
+  "bbox": [
+   23,
+   0,
+   489,
+   512
+  ]
+ },
+ {
+  "id": "leaf_1447904",
+  "role": "icon",
+  "name": "Leaf",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "UI icon (species index / eco).",
+  "faces": [
+   {
+    "cx": 256.3,
+    "cy": 138.7,
+    "eyeSpan": 123.6,
+    "box": [
+     158,
+     127,
+     356,
+     176
+    ],
+    "blush": true,
+    "blushColor": "#ffa6bb"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.97,
+     5.94
+    ]
+   ]
+  },
+  "bbox": [
+   55,
+   0,
+   459,
+   511
+  ]
+ },
+ {
+  "id": "mango_7160095",
+  "role": "entity",
+  "name": "Mango",
+  "confidence": "named",
+  "biome": "tropical",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 258.4,
+    "cy": 74.0,
+    "eyeSpan": 125.5,
+    "box": [
+     172,
+     56,
+     332,
+     142
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     4.13,
+     6.99
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "oak_7160149",
+  "role": "entity",
+  "name": "Ancient Oak",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "Upgrade of Oak.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 388.3,
+    "eyeSpan": 149.2,
+    "box": [
+     171,
+     372,
+     341,
+     442
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.32,
+     1.96
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "oak_8340432",
+  "role": "entity",
+  "name": "Oak",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 132.5,
+    "eyeSpan": 123.6,
+    "box": [
+     147,
+     116,
+     365,
+     190
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.08,
+     6.06
+    ]
+   ]
+  },
+  "bbox": [
+   37,
+   0,
+   475,
+   512
+  ]
+ },
+ {
+  "id": "olive_7160078",
+  "role": "entity",
+  "name": "Olive",
+  "confidence": "named",
+  "biome": "orchard",
+  "notes": "Two faces (one kissing).",
+  "faces": [
+   {
+    "cx": 399.0,
+    "cy": 111.2,
+    "eyeSpan": 125.0,
+    "box": [
+     327,
+     95,
+     472,
+     150
+    ],
+    "blush": false,
+    "blushColor": null
+   },
+   {
+    "cx": 113.0,
+    "cy": 108.4,
+    "eyeSpan": 105.0,
+    "box": [
+     41,
+     90,
+     184,
+     155
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     4.34,
+     6.4
+    ],
+    [
+     2.59,
+     6.44
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "palm-tree_1861749",
+  "role": "entity",
+  "name": "Coconut Palm",
+  "confidence": "named",
+  "biome": "tropical",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 349.5,
+    "eyeSpan": 128.0,
+    "box": [
+     163,
+     334,
+     349,
+     401
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.56,
+     2.58
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "palm-tree_874939",
+  "role": "entity",
+  "name": "Date Palm",
+  "confidence": "guess",
+  "biome": "desert",
+  "notes": "Yellow banded trunk.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 361.6,
+    "eyeSpan": 127.0,
+    "box": [
+     182,
+     346,
+     330,
+     384
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.4,
+     2.1
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   18,
+   512,
+   494
+  ]
+ },
+ {
+  "id": "peacock_7160193",
+  "role": "entity",
+  "name": "Peacock Flower",
+  "confidence": "named",
+  "biome": "tropical",
+  "notes": "Flamboyant / Delonix.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 94.0,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     78,
+     329,
+     118
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.74,
+     6.67
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "pine-tree_1447903",
+  "role": "entity",
+  "name": "Mountain Pine",
+  "confidence": "named",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 256.0,
+    "cy": 196.3,
+    "eyeSpan": 123.8,
+    "box": [
+     158,
+     176,
+     355,
+     239
+    ],
+    "blush": true,
+    "blushColor": "#ffa6bb"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.13,
+     5.04
+    ]
+   ]
+  },
+  "bbox": [
+   80,
+   0,
+   433,
+   512
+  ]
+ },
+ {
+  "id": "pine-tree_3632765",
+  "role": "entity",
+  "name": "Snowy Pine",
+  "confidence": "named",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 256.4,
+    "cy": 285.1,
+    "eyeSpan": 124.9,
+    "box": [
+     184,
+     269,
+     330,
+     309
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.1,
+     3.61
+    ]
+   ]
+  },
+  "bbox": [
+   42,
+   0,
+   470,
+   512
+  ]
+ },
+ {
+  "id": "pine-tree_5892747",
+  "role": "entity",
+  "name": "Cone Topiary",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Very geometric.",
+  "faces": [
+   {
+    "cx": 255.7,
+    "cy": 245.7,
+    "eyeSpan": 142.3,
+    "box": [
+     174,
+     230,
+     338,
+     270
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.52,
+     4.24
+    ]
+   ]
+  },
+  "bbox": [
+   87,
+   0,
+   425,
+   512
+  ]
+ },
+ {
+  "id": "pine_2069275",
+  "role": "entity",
+  "name": "Larch",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Golden conifer - larches turn gold in autumn.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 221.5,
+    "eyeSpan": 143.1,
+    "box": [
+     174,
+     205,
+     338,
+     246
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.8,
+     4.63
+    ]
+   ]
+  },
+  "bbox": [
+   31,
+   0,
+   481,
+   512
+  ]
+ },
+ {
+  "id": "pine_5415075",
+  "role": "entity-split",
+  "name": "Yew & Cone Pine (pair)",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Two trees - split.",
+  "faces": [
+   {
+    "cx": 334.6,
+    "cy": 174.2,
+    "eyeSpan": 122.9,
+    "box": [
+     263,
+     158,
+     407,
+     198
+    ],
+    "blush": false,
+    "blushColor": null
+   },
+   {
+    "cx": 136.6,
+    "cy": 343.3,
+    "eyeSpan": 122.9,
+    "box": [
+     65,
+     327,
+     209,
+     367
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.84,
+     5.32
+    ],
+    [
+     0.28,
+     2.62
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   4,
+   512,
+   508
+  ]
+ },
+ {
+  "id": "pine_6248093",
+  "role": "entity",
+  "name": "Arborvitae",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "White blush.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 306.6,
+    "eyeSpan": 150.0,
+    "box": [
+     145,
+     291,
+     367,
+     367
+    ],
+    "blush": true,
+    "blushColor": "#f7f7f7"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.9,
+     3.27
+    ]
+   ]
+  },
+  "bbox": [
+   71,
+   0,
+   441,
+   512
+  ]
+ },
+ {
+  "id": "reforestation_6968217",
+  "role": "icon",
+  "name": "Sapling Root-ball",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Perfect \"buy sapling\" shop icon.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 431.8,
+    "eyeSpan": 102.8,
+    "box": [
+     183,
+     416,
+     329,
+     467
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.14,
+     1.27
+    ]
+   ]
+  },
+  "bbox": [
+   91,
+   0,
+   421,
+   512
+  ]
+ },
+ {
+  "id": "sakura_14950958",
+  "role": "entity",
+  "name": "Sakura",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "Upgrade of Cherry Blossom.",
+  "faces": [
+   {
+    "cx": 256.1,
+    "cy": 187.0,
+    "eyeSpan": 124.8,
+    "box": [
+     146,
+     174,
+     367,
+     237
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.26,
+     5.18
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "sassafras_7160239",
+  "role": "entity",
+  "name": "Sassafras",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 100.5,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     85,
+     329,
+     124
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.63,
+     6.57
+    ]
+   ]
+  },
+  "bbox": [
+   73,
+   0,
+   439,
+   512
+  ]
+ },
+ {
+  "id": "savannah_5855077",
+  "role": "salvage",
+  "name": "Umbrella Acacia",
+  "confidence": "guess",
+  "biome": "savannah",
+  "notes": "Remove grass strip.",
+  "faces": [
+   {
+    "cx": 272.3,
+    "cy": 71.9,
+    "eyeSpan": 124.9,
+    "box": [
+     162,
+     56,
+     383,
+     126
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     4.27,
+     7.03
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "spring_3750695",
+  "role": "entity",
+  "name": "Peach Blossom",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Also spring season icon.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 219.8,
+    "eyeSpan": 130.4,
+    "box": [
+     141,
+     208,
+     371,
+     275
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.83,
+     4.66
+    ]
+   ]
+  },
+  "bbox": [
+   18,
+   0,
+   494,
+   512
+  ]
+ },
+ {
+  "id": "tree-house_4828244",
+  "role": "decor",
+  "name": "Canopy Treehouse",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Helper home / upgrade overlay.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 67.8,
+    "eyeSpan": 122.8,
+    "box": [
+     147,
+     51,
+     365,
+     125
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     4.23,
+     7.09
+    ]
+   ]
+  },
+  "bbox": [
+   14,
+   0,
+   498,
+   512
+  ]
+ },
+ {
+  "id": "tree-house_8229606",
+  "role": "decor",
+  "name": "Ladder Treehouse",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Helper home / upgrade overlay.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 174.5,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     159,
+     329,
+     199
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.44,
+     5.38
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_1208508",
+  "role": "entity",
+  "name": "Spruce",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.6,
+    "cy": 240.9,
+    "eyeSpan": 122.9,
+    "box": [
+     184,
+     225,
+     328,
+     263
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.57,
+     4.32
+    ]
+   ]
+  },
+  "bbox": [
+   63,
+   0,
+   450,
+   512
+  ]
+ },
+ {
+  "id": "tree_1628740",
+  "role": "entity",
+  "name": "Alder",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Triangular canopy, forked trunk.",
+  "faces": [
+   {
+    "cx": 256.1,
+    "cy": 147.5,
+    "eyeSpan": 127.5,
+    "box": [
+     178,
+     132,
+     335,
+     193
+    ],
+    "blush": true,
+    "blushColor": "#f4f4f4"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.84,
+     5.82
+    ]
+   ]
+  },
+  "bbox": [
+   37,
+   0,
+   477,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662720",
+  "role": "entity",
+  "name": "Red Maple",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "White branch silhouette inside canopy.",
+  "faces": [
+   {
+    "cx": 256.5,
+    "cy": 91.6,
+    "eyeSpan": 125.0,
+    "box": [
+     184,
+     76,
+     330,
+     114
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.78,
+     6.69
+    ]
+   ]
+  },
+  "bbox": [
+   67,
+   0,
+   447,
+   511
+  ]
+ },
+ {
+  "id": "tree_1662722",
+  "role": "entity",
+  "name": "Banana Plant",
+  "confidence": "guess",
+  "biome": "tropical",
+  "notes": "Hanging bananas.",
+  "faces": [
+   {
+    "cx": 255.6,
+    "cy": 82.4,
+    "eyeSpan": 107.0,
+    "box": [
+     192,
+     68,
+     320,
+     103
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.95,
+     6.86
+    ]
+   ]
+  },
+  "bbox": [
+   7,
+   0,
+   506,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662726",
+  "role": "entity",
+  "name": "Swing Elm",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Comes with a swing - happiness aura.",
+  "faces": [
+   {
+    "cx": 299.0,
+    "cy": 153.9,
+    "eyeSpan": 154.1,
+    "box": [
+     212,
+     137,
+     387,
+     179
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.99,
+     5.71
+    ]
+   ]
+  },
+  "bbox": [
+   18,
+   0,
+   495,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662737",
+  "role": "entity",
+  "name": "Rainbow Eucalyptus",
+  "confidence": "guess",
+  "biome": "tropical",
+  "notes": "Multicolour leaves on bare trunk.",
+  "faces": [
+   {
+    "cx": 256.6,
+    "cy": 444.3,
+    "eyeSpan": 111.1,
+    "box": [
+     191,
+     429,
+     323,
+     466
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.1,
+     1.07
+    ]
+   ]
+  },
+  "bbox": [
+   31,
+   0,
+   484,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662738",
+  "role": "entity",
+  "name": "Devil's Hand Tree",
+  "confidence": "guess",
+  "biome": "tropical",
+  "notes": "Hand-shaped branches (Chiranthodendron).",
+  "faces": [
+   {
+    "cx": 255.9,
+    "cy": 295.4,
+    "eyeSpan": 106.0,
+    "box": [
+     193,
+     281,
+     320,
+     316
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.0,
+     3.45
+    ]
+   ]
+  },
+  "bbox": [
+   17,
+   0,
+   496,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662742",
+  "role": "entity",
+  "name": "Bonsai Pine",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Windswept, cloud canopies.",
+  "faces": [
+   {
+    "cx": 256.5,
+    "cy": 122.9,
+    "eyeSpan": 149.0,
+    "box": [
+     172,
+     106,
+     342,
+     148
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.24,
+     6.19
+    ]
+   ]
+  },
+  "bbox": [
+   1,
+   0,
+   512,
+   511
+  ]
+ },
+ {
+  "id": "tree_1662743",
+  "role": "entity",
+  "name": "Toadstool Tree",
+  "confidence": "guess",
+  "biome": "neon",
+  "notes": "Mushroom-like - fantasy.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 87.7,
+    "eyeSpan": 124.8,
+    "box": [
+     183,
+     72,
+     329,
+     110
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.85,
+     6.71
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   5,
+   512,
+   508
+  ]
+ },
+ {
+  "id": "tree_1662746",
+  "role": "entity",
+  "name": "Sycamore",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Patchy bark.",
+  "faces": [
+   {
+    "cx": 254.5,
+    "cy": 337.5,
+    "eyeSpan": 122.0,
+    "box": [
+     184,
+     322,
+     326,
+     360
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.65,
+     2.78
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   2,
+   511,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662753",
+  "role": "entity",
+  "name": "Japanese Maple",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 283.3,
+    "cy": 122.2,
+    "eyeSpan": 131.2,
+    "box": [
+     208,
+     106,
+     360,
+     146
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.43,
+     6.2
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   3,
+   512,
+   511
+  ]
+ },
+ {
+  "id": "tree_1662758",
+  "role": "enemy",
+  "name": "Grumpwood",
+  "confidence": "guess",
+  "biome": "any",
+  "notes": "Angry monster tree - face kept baked in. Threat/boss.",
+  "faces": [],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": []
+  },
+  "bbox": [
+   0,
+   5,
+   512,
+   507
+  ]
+ },
+ {
+  "id": "tree_1662760",
+  "role": "entity",
+  "name": "Box Topiary",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Square canopy.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 196.5,
+    "eyeSpan": 159.3,
+    "box": [
+     166,
+     179,
+     346,
+     222
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.13,
+     5.03
+    ]
+   ]
+  },
+  "bbox": [
+   55,
+   0,
+   457,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662762",
+  "role": "entity",
+  "name": "Wedding-cake Tree",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Tiered layers (Cornus controversa).",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 314.5,
+    "eyeSpan": 147.0,
+    "box": [
+     172,
+     298,
+     340,
+     339
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.83,
+     3.14
+    ]
+   ]
+  },
+  "bbox": [
+   61,
+   0,
+   452,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662764",
+  "role": "entity",
+  "name": "Lombardy Poplar",
+  "confidence": "guess",
+  "biome": "bog",
+  "notes": "Tall oval.",
+  "faces": [
+   {
+    "cx": 255.4,
+    "cy": 316.3,
+    "eyeSpan": 151.0,
+    "box": [
+     170,
+     299,
+     342,
+     341
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.82,
+     3.12
+    ]
+   ]
+  },
+  "bbox": [
+   95,
+   0,
+   417,
+   512
+  ]
+ },
+ {
+  "id": "tree_1662766",
+  "role": "state",
+  "name": "Fire Aura Tree",
+  "confidence": "named",
+  "biome": "any",
+  "notes": "Fire event variant 2.",
+  "faces": [
+   {
+    "cx": 256.0,
+    "cy": 425.1,
+    "eyeSpan": 94.3,
+    "box": [
+     199,
+     411,
+     314,
+     445
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.16,
+     1.37
+    ]
+   ]
+  },
+  "bbox": [
+   44,
+   0,
+   469,
+   512
+  ]
+ },
+ {
+  "id": "tree_2036009",
+  "role": "entity",
+  "name": "Aspen",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Young-looking; could be a 2nd sapling stage.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 134.9,
+    "eyeSpan": 156.9,
+    "box": [
+     117,
+     118,
+     395,
+     202
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.04,
+     6.02
+    ]
+   ]
+  },
+  "bbox": [
+   31,
+   0,
+   481,
+   512
+  ]
+ },
+ {
+  "id": "tree_2204385",
+  "role": "entity",
+  "name": "Autumn Oak",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Autumn state of a deciduous tree.",
+  "faces": [
+   {
+    "cx": 255.6,
+    "cy": 422.4,
+    "eyeSpan": 127.7,
+    "box": [
+     164,
+     408,
+     349,
+     469
+    ],
+    "blush": true,
+    "blushColor": "#ff8e9e"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.17,
+     1.42
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_2204397",
+  "role": "entity",
+  "name": "Frosted Oak",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Winter state.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 433.0,
+    "eyeSpan": 108.0,
+    "box": [
+     163,
+     418,
+     349,
+     474
+    ],
+    "blush": true,
+    "blushColor": "#ff8e9e"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.13,
+     1.25
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_2676978",
+  "role": "entity",
+  "name": "Cloud Tree",
+  "confidence": "guess",
+  "biome": "neon",
+  "notes": "Layered cloud canopy.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 294.2,
+    "eyeSpan": 146.4,
+    "box": [
+     127,
+     281,
+     385,
+     356
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.01,
+     3.47
+    ]
+   ]
+  },
+  "bbox": [
+   10,
+   0,
+   502,
+   512
+  ]
+ },
+ {
+  "id": "tree_2880298",
+  "role": "entity",
+  "name": "Linden",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Your blush reference.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 233.5,
+    "eyeSpan": 129.4,
+    "box": [
+     151,
+     220,
+     358,
+     284
+    ],
+    "blush": true,
+    "blushColor": "#ff8e9e"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.66,
+     4.44
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_2880702",
+  "role": "entity",
+  "name": "Tire-swing Oak",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Decor variant.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 422.4,
+    "eyeSpan": 128.0,
+    "box": [
+     164,
+     408,
+     349,
+     468
+    ],
+    "blush": true,
+    "blushColor": "#ffdbe0"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.17,
+     1.42
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_3195838",
+  "role": "entity",
+  "name": "Strangler Fig",
+  "confidence": "guess",
+  "biome": "tropical",
+  "notes": "Hanging vines.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 91.5,
+    "eyeSpan": 149.3,
+    "box": [
+     145,
+     76,
+     367,
+     151
+    ],
+    "blush": true,
+    "blushColor": "#ffa5bb"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.79,
+     6.71
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_3195842",
+  "role": "entity",
+  "name": "Twin-trunk Elm",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 97.0,
+    "eyeSpan": 125.0,
+    "box": [
+     145,
+     81,
+     367,
+     151
+    ],
+    "blush": true,
+    "blushColor": "#ffa5bb"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.69,
+     6.62
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_3974447",
+  "role": "entity",
+  "name": "Stone Pine",
+  "confidence": "guess",
+  "biome": "savannah",
+  "notes": "Flat umbrella top.",
+  "faces": [
+   {
+    "cx": 265.5,
+    "cy": 114.9,
+    "eyeSpan": 124.8,
+    "box": [
+     193,
+     99,
+     339,
+     139
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.44,
+     6.34
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_4051426",
+  "role": "entity",
+  "name": "Snowy Elm",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Winter state.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 428.5,
+    "eyeSpan": 105.0,
+    "box": [
+     165,
+     413,
+     347,
+     481
+    ],
+    "blush": true,
+    "blushColor": "#ffdbe0"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.15,
+     1.32
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_4881633",
+  "role": "entity",
+  "name": "Douglas Fir",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 203.6,
+    "eyeSpan": 124.9,
+    "box": [
+     183,
+     188,
+     329,
+     228
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.03,
+     4.92
+    ]
+   ]
+  },
+  "bbox": [
+   62,
+   0,
+   450,
+   512
+  ]
+ },
+ {
+  "id": "tree_5415090",
+  "role": "entity",
+  "name": "Persimmon",
+  "confidence": "guess",
+  "biome": "orchard",
+  "notes": "Orange dome with fruit.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 136.8,
+    "eyeSpan": 132.9,
+    "box": [
+     179,
+     121,
+     333,
+     162
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.01,
+     5.99
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_6248040",
+  "role": "entity",
+  "name": "Frost Beech",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Snow patches.",
+  "faces": [
+   {
+    "cx": 240.9,
+    "cy": 233.4,
+    "eyeSpan": 125.7,
+    "box": [
+     168,
+     218,
+     315,
+     258
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.6,
+     4.44
+    ]
+   ]
+  },
+  "bbox": [
+   22,
+   0,
+   490,
+   512
+  ]
+ },
+ {
+  "id": "tree_6248630",
+  "role": "state",
+  "name": "Bare Winter Tree",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Snowfall, bare branches - winter/dormant state.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 427.4,
+    "eyeSpan": 124.9,
+    "box": [
+     183,
+     411,
+     329,
+     451
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.15,
+     1.34
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_7239884",
+  "role": "entity",
+  "name": "Beech",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Knot-hole.",
+  "faces": [
+   {
+    "cx": 251.5,
+    "cy": 99.0,
+    "eyeSpan": 133.3,
+    "box": [
+     135,
+     82,
+     367,
+     156
+    ],
+    "blush": true,
+    "blushColor": "#ff8e9e"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.63,
+     6.59
+    ]
+   ]
+  },
+  "bbox": [
+   21,
+   0,
+   491,
+   512
+  ]
+ },
+ {
+  "id": "tree_7284239",
+  "role": "entity",
+  "name": "Magnolia",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Pink with daisies.",
+  "faces": [
+   {
+    "cx": 260.2,
+    "cy": 165.8,
+    "eyeSpan": 144.7,
+    "box": [
+     153,
+     150,
+     368,
+     224
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.59,
+     5.52
+    ]
+   ]
+  },
+  "bbox": [
+   2,
+   0,
+   510,
+   512
+  ]
+ },
+ {
+  "id": "tree_7650988",
+  "role": "entity",
+  "name": "Walnut",
+  "confidence": "guess",
+  "biome": "orchard",
+  "notes": "Textured bark.",
+  "faces": [
+   {
+    "cx": 255.0,
+    "cy": 143.8,
+    "eyeSpan": 122.9,
+    "box": [
+     140,
+     127,
+     373,
+     208
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.9,
+     5.88
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_7803795",
+  "role": "entity",
+  "name": "Ash",
+  "confidence": "guess",
+  "biome": "meadow",
+  "notes": "Visible branches.",
+  "faces": [
+   {
+    "cx": 260.1,
+    "cy": 67.2,
+    "eyeSpan": 133.6,
+    "box": [
+     148,
+     50,
+     371,
+     118
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     4.27,
+     7.1
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_877700",
+  "role": "entity",
+  "name": "Eucalyptus",
+  "confidence": "guess",
+  "biome": "savannah",
+  "notes": "Round side clusters.",
+  "faces": [
+   {
+    "cx": 252.5,
+    "cy": 220.6,
+    "eyeSpan": 109.2,
+    "box": [
+     188,
+     206,
+     350,
+     268
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.8,
+     4.65
+    ]
+   ]
+  },
+  "bbox": [
+   35,
+   0,
+   477,
+   512
+  ]
+ },
+ {
+  "id": "tree_9113200",
+  "role": "entity",
+  "name": "Snowy Fir",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Your happy reference.",
+  "faces": [
+   {
+    "cx": 255.3,
+    "cy": 330.2,
+    "eyeSpan": 123.0,
+    "box": [
+     170,
+     313,
+     342,
+     371
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.7,
+     2.89
+    ]
+   ]
+  },
+  "bbox": [
+   45,
+   0,
+   467,
+   512
+  ]
+ },
+ {
+  "id": "tree_9113212",
+  "role": "entity",
+  "name": "Snow-laden Oak",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 378.0,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     362,
+     329,
+     402
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.38,
+     2.13
+    ]
+   ]
+  },
+  "bbox": [
+   14,
+   0,
+   498,
+   512
+  ]
+ },
+ {
+  "id": "tree_9113311",
+  "role": "state",
+  "name": "Snapped Trunk",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Storm-broken state.",
+  "faces": [
+   {
+    "cx": 254.8,
+    "cy": 329.5,
+    "eyeSpan": 123.1,
+    "box": [
+     170,
+     313,
+     341,
+     377
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.71,
+     2.9
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "tree_9702660",
+  "role": "entity",
+  "name": "Sausage Tree",
+  "confidence": "guess",
+  "biome": "tropical",
+  "notes": "Hanging fruit (Kigelia).",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 158.8,
+    "eyeSpan": 149.2,
+    "box": [
+     145,
+     143,
+     367,
+     218
+    ],
+    "blush": true,
+    "blushColor": "#ffffff"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.57,
+     5.3
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   21,
+   512,
+   491
+  ]
+ },
+ {
+  "id": "trees_6418637",
+  "role": "icon",
+  "name": "Meadow",
+  "confidence": "named",
+  "biome": "-",
+  "notes": "Ground line + birds - biome icon.",
+  "faces": [
+   {
+    "cx": 197.7,
+    "cy": 137.8,
+    "eyeSpan": 123.1,
+    "box": [
+     89,
+     122,
+     307,
+     192
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     2.66,
+     5.97
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "weeping-fig_6609039",
+  "role": "entity",
+  "name": "Weeping Fig",
+  "confidence": "named",
+  "biome": "meadow",
+  "notes": "In a dish - indoor/bonsai.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 398.0,
+    "eyeSpan": 125.1,
+    "box": [
+     145,
+     382,
+     367,
+     452
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.27,
+     1.81
+    ]
+   ]
+  },
+  "bbox": [
+   63,
+   0,
+   449,
+   512
+  ]
+ },
+ {
+  "id": "willow_7160207",
+  "role": "entity",
+  "name": "Willow",
+  "confidence": "named",
+  "biome": "bog",
+  "notes": "",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 120.9,
+    "eyeSpan": 125.4,
+    "box": [
+     145,
+     103,
+     367,
+     180
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     3.28,
+     6.24
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "winter_3750747",
+  "role": "entity",
+  "name": "Frost Maple",
+  "confidence": "guess",
+  "biome": "alpine",
+  "notes": "Also winter season icon.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 221.1,
+    "eyeSpan": 125.0,
+    "box": [
+     145,
+     205,
+     367,
+     275
+    ],
+    "blush": true,
+    "blushColor": "#ffa1ac"
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.81,
+     4.64
+    ]
+   ]
+  },
+  "bbox": [
+   18,
+   0,
+   494,
+   512
+  ]
+ },
+ {
+  "id": "wisteria_7160176",
+  "role": "entity",
+  "name": "Wisteria",
+  "confidence": "named",
+  "biome": "neon",
+  "notes": "Purple hanging.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 233.0,
+    "eyeSpan": 125.0,
+    "box": [
+     183,
+     217,
+     329,
+     257
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.66,
+     4.45
+    ]
+   ]
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ]
+ },
+ {
+  "id": "sprout",
+  "role": "stage",
+  "name": "Sprout",
+  "confidence": "yours",
+  "biome": "-",
+  "notes": "Growth stage 1.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 259.1,
+    "eyeSpan": 109.0,
+    "box": [
+     191,
+     243,
+     321,
+     283
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.37,
+     4.03
+    ]
+   ]
+  },
+  "bbox": [
+   29,
+   0,
+   483,
+   512
+  ]
+ },
+ {
+  "id": "sapling",
+  "role": "stage",
+  "name": "Sapling",
+  "confidence": "yours",
+  "biome": "-",
+  "notes": "Growth stage 2.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 222.0,
+    "eyeSpan": 74.0,
+    "box": [
+     210,
+     209,
+     302,
+     247
+    ],
+    "blush": false,
+    "blushColor": null
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     1.8,
+     4.62
+    ]
+   ]
+  },
+  "bbox": [
+   47,
+   0,
+   465,
+   512
+  ]
+ }
+]

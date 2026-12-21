@@ -1,0 +1,8 @@
+# Art pipeline
+
+Run from `tools/` with Python 3 + `opencv-python` + `pillow` (+ `cairosvg` for comp/mock renders). Outputs go to `tools/out/` (git-ignored); copy them into `public/art/`.
+
+1. `python run.py`: detects faces (eye pair + mouth, plus brows and blush) and writes `faces2.json`. Manual fixes live in `overrides.json`.
+2. `python cut.py`: removes the faces (fill = nearest surrounding colour; outline anti-aliasing is re-darkened) and writes `out/bodies`, `out/faces`, `out/face-anchors.json`.
+3. `python idle.py`: builds the 2-frame idle sheets. Both frames go through the same 2× premultiplied-alpha resample, so they match in sharpness and get no fringes. The sway grows with height (h²) and the squash is anchored at the base.
+4. `python ui.py`: writes the expression-free UI and background SVGs.
