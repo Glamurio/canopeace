@@ -1,132 +1,114 @@
+import './engine/sprite.css'
 import './style.css'
 import catalog from './data/catalog.json'
 import sfx from './data/sfx.json'
+import { makeTree, tickAll, loadFaces, EXPRESSIONS } from './engine/tree.js'
+import { beatNow } from './engine/beat.js'
+import { BIOMES, BIOME_IDS } from './engine/biomes.js'
+import { SEASONS } from './engine/seasons.js'
+import { play, startMusic, setMusicVolume, settings, MUSIC } from './engine/audio.js'
 
-// Original (face-baked) art, bundled by Vite straight from /assets for the comparison toggle.
-const originals = import.meta.glob(['/assets/*.png', '/assets/mine/*.webp'], { eager: true, query: '?url', import: 'default' })
-const origUrl = (id) => originals[`/assets/${id}.png`] ?? originals[`/assets/mine/${id}.webp`]
+await loadFaces()
+const originals = import.meta.glob('/assets/*.png', { eager: true, query: '?url', import: 'default' })
+const origUrl = (e) => originals[`/assets/${e.src}.png`]
 
-export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'thirsty', 'sad', 'wilted', 'sleepy', 'shocked', 'dizzy', 'angry', 'dead']
-const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', thirsty: 'tree.thirsty', sad: 'tree.hurt', dead: 'tree.die', dizzy: 'pest.bonk', shocked: 'pest.warning', wilted: 'tree.drink' }
-const FACE_BOX = { w: 260, h: 140, ox: 130, oy: 70, span: 125 } // expression SVG geometry (see public/art/expressions)
+const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty', dead: 'tree.die', sleepy: 'ui.click' }
+const ROLE_ORDER = ['entity', 'sapling', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'season-variant', 'biome-icon', 'ui-icon']
 
-const svgText = {}
-await Promise.all(EXPRESSIONS.map(async (e) => { svgText[e] = await (await fetch(`/art/expressions/${e}.svg`)).text() }))
-
-const audio = {}
-export function play(event, vol = 0.5) {
-  const s = sfx[event]; if (!s) return
-  const a = (audio[event] ??= new Audio('/' + s.file)).cloneNode()
-  a.volume = vol; a.playbackRate = 0.94 + Math.random() * 0.12; a.play().catch(() => {})
+// ---------- filter bar ----------
+const filt = { biomes: new Set(), role: 'entity', season: 'summer', night: false, idle: true, orig: false, q: '' }
+const biomeBar = document.getElementById('biomefilter')
+for (const b of [...BIOME_IDS, 'other']) {
+  const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && (filt.role === 'all' || e.role === filt.role)).length
+  const btn = document.createElement('button'); btn.dataset.b = b
+  btn.innerHTML = b === 'other' ? 'Other' : `<img src="/art/bodies/${BIOMES[b].icon}.png" alt="">${BIOMES[b].label}`
+  btn.onclick = () => { filt.biomes.has(b) ? filt.biomes.delete(b) : filt.biomes.add(b); btn.classList.toggle('on'); apply(); play('ui.click') }
+  biomeBar.append(btn)
 }
-
-// ---------- a tree: 2-frame idle body + swappable face(s) ----------
-const live = new Set()
-export function makeTree(entry, expr = 'neutral') {
-  const N = entry.idle.frame, pad = entry.idle.pad
-  const el = document.createElement('div'); el.className = 'sprite'
-  const body = document.createElement('div'); body.className = 'body'
-  body.style.backgroundImage = `url(/art/idle/${entry.id}.png)`
-  const orig = document.createElement('img'); orig.className = 'orig'; orig.src = origUrl(entry.id); orig.alt = ''
-  // original is 512 (no pad): inset it so it lines up with the padded frame
-  orig.style.inset = `${pad / N * 100}%`; orig.style.width = orig.style.height = `${512 / N * 100}%`
-  el.append(body, orig)
-  const faces = entry.faces.map((f, i) => {
-    const d = document.createElement('div'); d.className = 'face'
-    const s = f.eyeSpan / FACE_BOX.span
-    const pos = (dx, dy) => ({ left: (f.cx + pad + dx - FACE_BOX.ox * s) / N * 100, top: (f.cy + pad + dy - FACE_BOX.oy * s) / N * 100 })
-    const [bx, by] = entry.idle.faceOffsetB[i] ?? [0, 0]
-    d._pos = [pos(0, 0), pos(bx, by)]
-    d.style.width = FACE_BOX.w * s / N * 100 + '%'; d.style.height = FACE_BOX.h * s / N * 100 + '%'
-    d.style.setProperty('--blush', f.blushColor ?? '#ffa1ac')
-    d._hasBlush = !!f.blushColor
-    el.append(d); return d
-  })
-  const t = { el, body, faces, frame: -1, period: 420 + Math.random() * 180, phase: Math.random() * 1000, expr: null, idle: true }
-  t.setExpr = (e) => {
-    t.expr = e
-    for (const d of faces) {
-      d.innerHTML = svgText[e]
-      const b = d.querySelector('.blush'); if (b && !d._hasBlush && e !== 'blush') b.style.display = 'none'
-    }
-  }
-  t.setFrame = (k) => {
-    if (k === t.frame) return; t.frame = k
-    body.classList.toggle('b', k === 1)
-    for (const d of faces) { const p = d._pos[k]; d.style.left = p.left + '%'; d.style.top = p.top + '%' }
-  }
-  t.setExpr(expr); t.setFrame(0); live.add(t)
-  return t
-}
-
-let idleOn = true
-function tick(now) {
-  for (const t of live) t.setFrame(idleOn && t.idle ? Math.floor((now + t.phase) / t.period) % 2 : 0) // hard swap, no tween
-  requestAnimationFrame(tick)
-}
-requestAnimationFrame(tick)
-
-// ---------- Asset lab ----------
-const grid = document.getElementById('grid')
-const roles = [...new Set(catalog.map((e) => e.role))]
 const roleSel = document.getElementById('role')
-roles.forEach((r) => roleSel.append(new Option(r, r)))
+roleSel.append(new Option('all roles', 'all'))
+ROLE_ORDER.forEach((r) => roleSel.append(new Option(r, r)))
+roleSel.value = filt.role
+roleSel.onchange = () => { filt.role = roleSel.value; apply() }
+const seasonSel = document.getElementById('season')
+SEASONS.forEach((s) => seasonSel.append(new Option(s, s))); seasonSel.value = 'summer'
+seasonSel.onchange = () => { filt.season = seasonSel.value; trees.forEach((t) => t.setSeason(filt.season)) }
+document.getElementById('night').onchange = (ev) => { filt.night = ev.target.checked; trees.forEach((t) => { t.setExpr(filt.night ? 'sleepy' : 'neutral'); t.setSleeping(filt.night) }) }
+document.getElementById('idle').onchange = (ev) => { filt.idle = ev.target.checked }
+document.getElementById('orig').onchange = (ev) => { filt.orig = ev.target.checked; grid.classList.toggle('show-orig', filt.orig) }
+document.getElementById('q').oninput = (ev) => { filt.q = ev.target.value.toLowerCase(); apply() }
+const musicBtn = document.getElementById('music')
+musicBtn.onclick = () => {
+  const m = startMusic()
+  if (!m.paused && musicBtn.classList.contains('on')) { m.pause(); musicBtn.classList.remove('on'); return }
+  if (settings.music === 0) setMusicVolume(0.5)
+  m.play(); musicBtn.classList.add('on')
+}
+
+// ---------- grid ----------
+const grid = document.getElementById('grid')
 const trees = []
-for (const e of catalog) {
-  const card = document.createElement('div'); card.className = 'card'; card.dataset.role = e.role
-  const t = makeTree(e)
-  card.append(t.el)
-  card.insertAdjacentHTML('beforeend', `<h3>${e.name}</h3><div class="meta"><span class="tag ${e.confidence.startsWith('named') ? 'named' : 'guess'}">${e.confidence}</span><span class="tag ${e.role}">${e.role}</span><span class="tag">${e.biome}</span>${e.faces.length > 1 ? `<span class="tag">${e.faces.length} faces</span>` : ''}</div><div class="id">${e.id}</div>`)
-  card.title = e.notes
+const ordered = [...catalog].sort((a, z) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(z.role) || BIOME_IDS.indexOf(a.biome) - BIOME_IDS.indexOf(z.biome) || a.size - z.size)
+for (const e of ordered) {
+  const card = document.createElement('div'); card.className = 'card'; card._e = e
+  const t = makeTree(e, { season: filt.season })
+  const wrap = document.createElement('div'); wrap.className = 'stage'
+  // scale each sprite to its world size so relative sizes are visible (oak = 1.0)
+  t.el.style.width = Math.min(100, e.size * 80) + '%'
+  t.el.style.transform = `translateY(${((e.idle.frame - e.bbox[3] - e.idle.pad) / e.idle.frame) * 100}%)`
+  const orig = document.createElement('img'); orig.className = 'orig'; orig.src = origUrl(e) ?? ''; orig.alt = ''
+  orig.style.width = Math.min(100, e.size * 80) + '%'
+  orig.style.transform = `translateY(${((512 - e.bbox[3]) / 512) * 100}%)`
+  wrap.append(t.el, orig)
+  card.append(wrap)
+  card.insertAdjacentHTML('beforeend', `<h3>${e.name}</h3>${e.sci ? `<div class="sci">${e.sci}</div>` : ''}
+    <div class="meta"><span class="tag ${e.role}">${e.role}</span><span class="tag">${BIOMES[e.biome]?.label ?? e.biome}</span><span class="tag">size ${e.size}</span>${e.price ? `<span class="tag">${e.price} sap</span>` : ''}</div>
+    ${e.native ? `<p class="blurb"><b>${e.native}.</b> ${e.blurb}</p>` : e.blurb ? `<p class="blurb">${e.blurb}</p>` : ''}<div class="id">${e.id}</div>`)
   card.onclick = () => {
     if (!t.faces.length) return play('ui.denied')
     const next = EXPRESSIONS[(EXPRESSIONS.indexOf(t.expr) + 1) % EXPRESSIONS.length]
-    t.setExpr(next); play(EXPR_SFX[next] ?? 'ui.click')
+    t.setExpr(next); t.setSleeping(next === 'sleepy'); play(EXPR_SFX[next] ?? 'ui.click')
   }
   grid.append(card); trees.push(t)
 }
+function apply() {
+  for (const c of grid.children) {
+    const e = c._e
+    const okB = !filt.biomes.size || filt.biomes.has(BIOMES[e.biome] ? e.biome : 'other')
+    const okR = filt.role === 'all' || e.role === filt.role
+    const okQ = !filt.q || (e.name + ' ' + e.sci + ' ' + e.id).toLowerCase().includes(filt.q)
+    c.style.display = okB && okR && okQ ? '' : 'none'
+  }
+  const shown = [...grid.children].filter((c) => c.style.display !== 'none').length
+  document.getElementById('count').textContent = `${shown} shown`
+  for (const btn of biomeBar.children) {
+    const b = btn.dataset.b
+    const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && (filt.role === 'all' || e.role === filt.role)).length
+    btn.dataset.n = n
+  }
+}
+apply()
+
 const exprBox = document.getElementById('exprs')
 for (const ex of EXPRESSIONS) {
   const b = document.createElement('button'); b.textContent = ex
-  b.onclick = () => { trees.forEach((t) => t.setExpr(ex)); play(EXPR_SFX[ex] ?? 'ui.click') }
+  b.onclick = () => { trees.forEach((t) => { if (t.faces.length) { t.setExpr(ex); t.setSleeping(ex === 'sleepy') } }); play(EXPR_SFX[ex] ?? 'ui.click') }
   exprBox.append(b)
 }
-roleSel.onchange = () => { for (const c of grid.children) c.style.display = !roleSel.value || c.dataset.role === roleSel.value ? '' : 'none' }
-document.getElementById('idle').onchange = (ev) => { idleOn = ev.target.checked }
-document.getElementById('orig').onchange = (ev) => grid.classList.toggle('show-orig', ev.target.checked)
 
-// ---------- tabs ----------
-document.querySelectorAll('nav button').forEach((b) => b.onclick = () => {
-  document.querySelectorAll('nav button, .tab').forEach((x) => x.classList.remove('on'))
+function loop() { if (filt.idle) tickAll(beatNow()); else trees.forEach((t) => t.setFrame(0)); requestAnimationFrame(loop) }
+requestAnimationFrame(loop)
+
+// ---------- tabs + sfx ----------
+document.querySelectorAll('nav button[data-tab]').forEach((b) => b.onclick = () => {
+  document.querySelectorAll('nav button[data-tab], .tab').forEach((x) => x.classList.remove('on'))
   b.classList.add('on'); document.getElementById(b.dataset.tab).classList.add('on'); play('ui.click')
 })
-
-// ---------- style mock scene ----------
-const stage = document.getElementById('stage')
-stage.insertAdjacentHTML('beforeend', '<img class="bg" src="/art/ui/bg-meadow.svg" alt="">')
-const byId = Object.fromEntries(catalog.map((e) => [e.id, e]))
-const SCENE = [['tree_2880298', 'happy', 190, 240], ['cactus_7160075', 'blush', 420, 190], ['pine_6248093', 'thirsty', 600, 210], ['apple-tree_8709776', 'neutral', 800, 240], ['tree_9113212', 'dead', 1010, 220]]
-for (const [id, ex, cx, size] of SCENE) {
-  const e = byId[id], N = e.idle.frame, pad = e.idle.pad
-  const t = makeTree(e, ex)
-  const w = size * N / 512 // frame incl. padding, in 1280-space
-  const baseY = 610 // soil line
-  const top = baseY - (e.bbox[3] + pad) / N * w
-  Object.assign(t.el.style, { position: 'absolute', width: w / 12.8 + '%', left: (cx - w / 2) / 12.8 + '%', top: top / 7.2 + '%' })
-  t.el.onclick = () => { const n = EXPRESSIONS[(EXPRESSIONS.indexOf(t.expr) + 1) % EXPRESSIONS.length]; t.setExpr(n); play(EXPR_SFX[n] ?? 'ui.click') }
-  stage.append(t.el)
-}
-const hud = document.createElement('div'); hud.className = 'hud'
-hud.innerHTML = await (await fetch('/art/ui/hud-mock.svg')).text()
-hud.querySelector('svg').setAttribute('width', '100%'); hud.querySelector('svg').setAttribute('height', '100%')
-hud.style.pointerEvents = 'none'
-stage.append(hud)
-
-// ---------- SFX draft ----------
 const list = document.getElementById('sfxlist')
 for (const [ev, s] of Object.entries(sfx)) {
   const row = document.createElement('div'); row.className = 'sfx'
-  const b = document.createElement('button'); b.textContent = '▶'; b.onclick = () => play(ev, 0.7)
+  const b = document.createElement('button'); b.textContent = '▶'; b.onclick = () => play(ev)
   row.append(b); row.insertAdjacentHTML('beforeend', `<div><b>${ev}</b> <small>${s.note}</small><small>${s.source}</small></div>`)
   list.append(row)
 }
+document.getElementById('credit').textContent = 'Music: ' + MUSIC.credit

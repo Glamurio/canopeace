@@ -1,5 +1,5 @@
 import cv2,numpy as np,glob,os,json
-A=os.environ.get('ASSETS','../assets/')
+A='/mnt/user-data/uploads/insanigrove/assets/'
 fs=sorted(glob.glob(A+'*.png'))+sorted(glob.glob(A+'mine/*'))
 def load(f):
   im=cv2.imread(f,cv2.IMREAD_UNCHANGED)

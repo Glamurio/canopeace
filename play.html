@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insanigrove</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body class="play">
+    <div id="game">
+      <div id="sky"><div id="stars"></div><div id="sun"></div><div id="moon"></div></div>
+      <div id="backdrop"></div>
+      <div id="world"></div>
+      <div id="night"></div>
+      <div id="fx"></div>
+      <header id="hud">
+        <div class="pill" id="sap"><img src="/art/ui/sap.svg" alt="" /><span>0</span></div>
+        <div id="shopwrap">
+          <div id="biomes"></div>
+          <div id="shop"></div>
+        </div>
+        <div class="pill" id="clock"><span id="season">Summer</span> · <span id="tod">Day 1</span></div>
+        <button id="menubtn" aria-label="Menu">☰</button>
+      </header>
+      <div id="codex" class="modal hidden"></div>
+      <div id="menu" class="modal hidden"></div>
+      <div id="title" class="modal">
+        <div class="card">
+          <h1>Insanigrove</h1>
+          <p>Buy a tree from the shop. Click trees to water them, hover to pet them, and click or sweep falling sap to collect it.</p>
+          <button id="start">Click to start</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/play.js"></script>
+  </body>
+</html>

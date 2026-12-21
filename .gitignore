@@ -5,3 +5,5 @@ Thumbs.db
 *.log
 tools/out/
 __pycache__/
+music/
+Claude outputs/

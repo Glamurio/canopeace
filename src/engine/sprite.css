@@ -1,0 +1,8 @@
+.sprite { position: relative; aspect-ratio: 1; }
+.sprite .body { position: absolute; inset: 0; background-size: 200% 100%; background-repeat: no-repeat; background-position: 0 0; }
+.sprite .body.b { background-position: 100% 0; }
+.sprite .face { position: absolute; pointer-events: none; }
+.sprite .face svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.sprite .face .blush:not(.always) { display: var(--blush-display, inline); }
+.sprite .zz { position: absolute; display: none; pointer-events: none; }
+.sprite.dead .body { filter: saturate(0.35) brightness(0.9); }

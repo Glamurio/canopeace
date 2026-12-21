@@ -23,7 +23,7 @@ def blush_near(im,box,eyes):
       if x==0 or y==0 or x+w>=reg.shape[1] or y+h>=reg.shape[0]: continue
       if ar/(w*h)<0.62: continue
       b,g,r=[reg[:,:,k][l==i].mean() for k in range(3)]
-      if not((r>200 and r-g>25 and r>=b-10) or min(r,g,b)>232): continue
+      if not((r>200 and r-g>25 and r>=b-10) or min(r,g,b)>198): continue
       cx=cen[i][0]+ex0;cy=cen[i][1]+ey0
       if eyes[0][0]+12<cx<eyes[1][0]-12: continue
       if cy<min(e[1] for e in eyes)-12: continue
@@ -48,6 +48,9 @@ for f in fs:
       for c in C:
         if c in cs: continue
         if bx[0]-8<=c['cx']<=bx[2]+8 and bx[1]-40<=c['cy']<=bx[3]+4 and c['a']<1200 and c['w']<60:
+          ci=(lab==c['i']).astype(np.uint8);cn,_=cv2.findContours(ci,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)
+          filled=sum(cv2.contourArea(x) for x in cn)
+          if filled>c['a']*1.8: continue   # ring = fruit/leaf outline, not a brow
           cs.append(c)
       bx=[min(c['x'] for c in cs),min(c['y'] for c in cs),max(c['x']+c['w'] for c in cs),max(c['y']+c['h'] for c in cs)]
       faces.append(dict(box=bx,comps=[c['i'] for c in cs],eyes=[[p['cx'],p['cy']],[q['cx'],q['cy']]],mouth=[m['cx'],m['cy']],score=round(sc,2)))

@@ -1,79 +1,68 @@
-# Insanigrove: design notes (draft 1)
+# Insanigrove: design notes (draft 2)
 
-An Insaniquarium-style idle/clicker about trees, set in a glass terrarium.
+An Insaniquarium-style idle/clicker about trees, set in a terrarium. The mechanics are still open (upgrades? hunger vs. health? what seasons and biomes change); this doc records what is decided and what the mock does today.
 
-## Core loop (yours, annotated)
+## Decided
 
-1. **Seed & sprout**: drop a seed (`sprout` → `sapling` → species art). Each stage swaps the sprite. The face anchor already exists for all three.
-2. **Drop & sweep**: mature trees pop currency (sap droplet, golden acorn, resin coin; all three are drawn in `public/art/ui`). Click, or drag-sweep, to collect. Missed drops rot after ~6 s, or a critter eats them.
-3. **Invest & unlock**: new species, soil tiers, automation, critter helpers.
-4. **Survive the threat**: pests and weather break the zen. Bonk, spray, or sacrifice.
-5. **Prestige / biome shift**: fill the Canopy Meter to unlock the next plot. The seed index is permanent.
+- **Biomes (6):** Forest, Orchard, Desert, Zen Garden, Alpine, Tropical. Each has its own species list, shop and backdrop palette. "Zen Garden" is the working name for the East-Asian biome ("Palearctic" would be wrong: it covers all of Europe and North Africa too). Alternatives: *Far East*, *Bamboo Valley*, *Temple Garden*.
+- **Expressions (6):** neutral, happy (closed ^ ^ eyes, same smile as neutral), blush, sad (also used for thirsty), sleepy, dead. Sad replaces the separate thirsty face. Dead freezes the idle bop. Dizzy is parked for later.
+- **Zz:** a separate 3-frame icon at the top right of the sprite, advancing one frame per beat. It isn't part of the face.
+- **Idle:** 2 frames, hard swap, vertical squash only (no sway).
+- **Sapling:** every purchase drops the Sapling Root-ball, which grows into the bought species. The sprout and sapling art in `assets/mine` is postponed.
+- **Sizes matter:** each species has a `size` (English Oak = 1.0, Sapling = 0.32, Boxwood Hedge = 0.35, Giant Baobab = 1.2). Trees nearer the bottom of the screen draw up to 20 % larger for depth.
+- **Effects stripped:** falling leaves, snow and birds are removed from the sprites for now.
+- **Educational cards:** the first time a species grows up, a card shows its name, Latin name, native range and one fact.
+- **Event icons:** Forest Fire = `tree_1662766` (Fire Aura Tree); Drought = `desertification`.
 
-## The face is the UI
+## Music sync
 
-Every tree's mood is readable at a glance, so no HP bars are needed:
+Blippy Trance by Kevin MacLeod (CC BY 4.0, credited in the menu and README) was analysed offline: **100 BPM on an exact grid, first beat at 0.035 s**. The 120-second file is exactly 200 beats, so it loops on the beat.
 
-| Stimulus | Face | Notes |
+- `engine/beat.js` turns the music element's `currentTime` into a beat position. When the music is muted or paused, it falls back to a free-running 100 BPM clock, so trees never stop moving.
+- Each tree has a **groove**. `beat` squashes on the first half of every beat. `off` squashes on the off-beat, so neighbours alternate. `two` squashes every other beat, for heavy trees with `size ≥ 1.05`. All three are 2-frame hard swaps; nothing is tweened.
+- **Plan for more tracks:** store `{bpm, offset}` per track in a `tracks.json`, using the same librosa script (`tools/` README). Swapping tracks only swaps that pair. Ideas worth testing:
+  - The Zz cycles on the beat (already done).
+  - Drops pop on a downbeat.
+  - Pests arrive on bar 1.
+  - A "perfect sweep" bonus when you collect on the beat.
+
+## The mock (play.html)
+
+- **Full-screen.** The backdrop is generated at the real window size, so line weights stay constant on any aspect ratio.
+- **The shop is at the top:** a biome switcher plus the species cards (live mini trees with prices). Buying a tree drops a sapling from above the screen.
+- **Placement** samples 40 random spots in the plot band. Each spot scores `min(distance / (r₁ + r₂))` against the trees already planted, with the depth axis weighted ×2.2 because it is visually compressed. The game picks randomly among spots scoring ≥ 1.15 ("mildly apart"). If none qualifies, it takes the best spot available, so planting always succeeds.
+- **Growth** takes 5 s + 5 s × size. On maturity the tree turns happy, plays a chime, and shows the codex card if the species is new.
+- **Drops:** grown trees pop sap every 7–12 s during the day. Click a drop, or drag across drops, to collect. Drops rot after 9 s and blink first.
+- **Mood:**
+  - Water drains over ~70 s, half as fast at night. Below 30 % the tree turns `sad`.
+  - At 0 % for 20 s the tree dies (`dead`, no movement). Click a dead tree to clear it.
+  - Clicking a living tree waters it, which makes it `happy`.
+  - Hovering on a tree for 1 s pets it, which makes it `blush` (6 s cooldown).
+- **Day and night:** a 3-minute cycle with dawn and dusk colours, sun and moon, stars and a night tint. At night trees are `sleepy` with Zz and stop dropping.
+- **Seasons:** in Auto mode the season changes every 2 days. Desert and Tropical stay in summer. The menu can force a season.
+- **Menu (Esc):** music and sound sliders (saved locally), season, time of day, clear garden, credits.
+
+## Seasons (colour shift)
+
+`engine/seasons.js` shifts only foliage hues (yellow-green to teal), so trunks, outlines, fruit and flowers keep their drawn colours.
+
+| Season | Deciduous | Evergreen |
 |---|---|---|
-| Healthy, idle | `neutral` | Default. |
-| Just watered | `happy` | ~2 s, then back to neutral. |
-| Fertilised / petted / helper nearby | `blush` | Petting = hover-hold. A small yield buff while blushing. |
-| Water < 35 % | `thirsty` | Sweat drop. First warning. |
-| Water < 10 % or pest biting | `sad` / `wilted` | Yield stops. |
-| Night / winter dormancy | `sleepy` | No drops, but no water drain either. |
-| Pest wave announced | `shocked` | Every tree reacts at once: a great telegraph. |
-| Bonked by mistake (you hit the tree, not the pest) | `dizzy` | Short yield penalty. Teaches aim. |
-| Grumpwood nearby / over-watered | `angry` | |
-| Dead | `dead` (x_x) | Leaves a **Withered Tree** (`dry-tree`), which can be cleared or revived. |
+| Spring | Fresher, lighter, slightly yellower | Same |
+| Summer | As drawn | As drawn |
+| Autumn | Gold to red, following the original shading | Slightly darker |
+| Winter | Frosted pale blue | Cooler and darker |
 
-## Species roles (mapped onto the Insaniquarium cast)
+Each species carries `leaf: deciduous | evergreen | none`; `none` covers cactus, states and icons. The hand-drawn autumn and winter versions of the Sycamore Maple are kept as references for tuning the shift.
 
-- **Guppy → Sapling producers**: cheap meadow trees (Laurel Bush, Aspen, Linden) with a small, steady sap drip.
-- **Carnivore → Fruit trees**: Apple, Plum and Olive drop fruit that **critters eat**. Feed a critter fruit and it drops coins.
-- **Star Potion → Blossoms**: Cherry Blossom, Peach and Magnolia periodically shower petals that multiply the next drops.
-- **Stinky (auto-collector) → Willow**: its hanging fronds sweep up any drops beneath it.
-- **Niko (pearl) → Ancient Oak**: an occasional big golden acorn that must be clicked fast.
-- **Itchy (pest fighter) → Cactus / Devil's Hand**: damages pests that land on adjacent trees.
-- **Zorf (feeder) → Banyan**: auto-waters neighbours via its aerial roots.
+## Open questions (to hash out)
 
-## Upgrade lines (same plot slot, buy to evolve)
-
-- Apple → **Golden Apple** → Crabapple *(sideways, wild variant)*
-- Oak → **Ancient Oak** → Treehouse Oak *(overlay `tree-house_*`, unlocks a helper home)*
-- Cherry Blossom → **Sakura**
-- Baobab → **Giant Baobab**, plus Boab as the savannah alternative
-- Swing Elm / Tire-swing Oak = "happy" trees: a constant small blush aura for neighbours
-- Spruce → Snowy Pine → Festive Fir *(winter event only)*
-- Sprout → Sapling → **Aspen** (`tree_2036009` reads as an "almost grown" stage, a nice optional 3rd step)
-
-## Biomes (each with locked species, a hazard and an icon)
-
-| Biome | Icon | Locked species | Signature hazard |
-|---|---|---|---|
-| Meadow (start) | `trees_6418637` / `forest_789442` | Oak, Linden, Cherry, Maples, Topiaries | Caterpillars |
-| Orchard | `forest_11145567` | Apple line, Plum, Olive, Persimmon, Walnut | Birds steal fruit |
-| Savannah | `savannah` (salvaged) | Baobabs, Boab, Bottle Tree, Acacia, Stone Pine, Mimosa | **Wildfire** (`burning-tree` → `deforestation` stumps) |
-| Desert | `desertification` | Saguaro, Date Palm | **Drought**: water drains 2× (Bottle Tree is immune) |
-| Bog | – (needs icon) | Willow, Cypress pair, Lombardy Poplar | Over-watering = rot (`angry`) |
-| Alpine / Taiga | `forest_3105535` | All firs and snowy variants | **Frost**: trees swap to their snow sprite and go `sleepy` |
-| Tropical | – (needs icon) | Banyan, Mango, Banana, Palms, Sausage Tree, Rainbow Eucalyptus | Monkeys / storms (`tree_9113311` snapped trunk) |
-| Neon Grove (endgame) | – | Toadstool Tree, Cloud Tree, Jacaranda, Wisteria | Grumpwood invasion |
-
-The snow and autumn variants in the pack (`tree_4051426`, `tree_2204397`, `tree_2204385`, `winter_*`, `autumn_*`) also support a **season clock** inside a biome: deciduous species swap sprite per season instead of being separate species.
-
-## Threats
-
-- **Caterpillar** (drawn, `ui/caterpillar.svg`): crawls up a trunk and drains yield. Bonk it.
-- **Aphid swarm**: many tiny targets. Spray works better than the mallet.
-- **Woodpecker**: can't be bonked. Scare it off by clicking near it, not on it.
-- **Wildfire**: spreads to neighbours unless you water, or sacrifice (fell) a tree as a firebreak.
-- **Grumpwood** (`tree_1662758`): spawns where a dead tree was left too long. A mini-boss that angers adjacent trees.
-
-## Ideas worth prototyping
-
-- **Grafting**: drag a mature tree onto another to make a hybrid entry in the index (Apple + Cherry = "Blossom Apple"). This makes "100/100 species" achievable without drawing 100 new trees.
-- **Sweep combos**: one drag that collects 5+ drops multiplies them (`drop.sweepCombo` sfx).
-- **Mood chain**: a happy tree slowly raises the mood of its neighbours, which rewards planting layouts.
-- **Pet to blush**: hovering on a tree for 1 s gives `blush` plus a tiny buff. Very cheap, very charming.
-- **Index trophies**: the seed index uses the original face-baked art. The in-game trees use the dynamic faces.
+- Upgrades vs. none: does Oak → Ancient Oak exist as an upgrade, or are they just separate shop entries?
+- Hunger vs. health: today only water exists. Do we add nutrients or fertiliser (blush as the reward), or keep it to one need?
+- What should seasons and biomes change mechanically? Some candidates:
+  - Winter: no drops from deciduous trees, but evergreens drop double.
+  - Desert: fast water drain, but drops are worth ×2.
+  - Zen Garden: petting matters more.
+  - Tropical: frequent rain that waters trees for free, but also storms.
+- Events: Forest Fire (trees ignite in sequence; drench them in time or they become Charred Stumps) and Drought (faster drain). These may overlap with the Desert biome's identity, so Drought could be Desert-only or replace the faster drain there.
+- What does night *do* besides look nice? Options: a sap pause plus rarer "moon sap" drops, or the window when pests come.

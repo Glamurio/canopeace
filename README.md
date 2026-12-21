@@ -1,30 +1,31 @@
 # Insanigrove
 
-An Insaniquarium-style tree game for the browser: plain Vite and vanilla JS.
+An Insaniquarium-style tree game for the browser, built with plain Vite and vanilla JS.
 
 ```bash
 npm install
-npm run dev      # opens the Asset Lab
+npm run dev      # opens the playable mock (play.html); the asset lab is at /
 ```
 
-The current page is an **Asset Lab**, not the game yet:
-
-- **Asset lab** tab: every source sprite with its faceless body, 2-frame idle, and swappable face. Click a tree to cycle its expression. Toggle *original art* to compare against the source.
-- **Style mock** tab: a background, HUD and pickups drawn to match the pack, with live trees.
-- **SFX draft** tab: audition the proposed sound for each game event.
+- **Play mock** (`play.html`): full-screen garden with a top shop, sapling drops, growth, sap collecting, watering and petting, day and night, seasons, 6 biomes, educational unlock cards, and a menu with music and sound sliders (Esc).
+- **Asset lab** (`index.html`): every sprite at its in-game size, filterable by biome, role, season and night. Click a tree to cycle its face; the idle bops to the music beat.
 
 ## Layout
 
 | Path | |
 |---|---|
-| `assets/` | Source art (untouched). `assets/mine/` = your sprout and sapling. |
-| `public/art/` | Generated: bodies, idle sheets, original face stamps, expression SVGs, UI SVGs. |
-| `public/sfx/` | Draft SFX picks (copied from the 2000 SFX collection). |
-| `src/data/catalog.json` | One record per sprite: role, name, biome, face anchors, idle metadata. |
-| `src/data/sfx.json` | Event → sound file map. |
-| `docs/` | `ASSETS.md` (catalogue and name guesses), `DESIGN.md` (concepts), `SFX.md`. |
-| `tools/` | Python pipeline that produced `public/art` (OpenCV + Pillow). |
+| `assets/` | Source art (untouched). `assets/mine/` holds your own sprout, sapling and willow (postponed). |
+| `public/art/` | Generated: face-free bodies, 2-frame idle sheets, original face stamps, expressions, Zz frames, UI SVGs. |
+| `public/sfx/`, `public/music/` | Draft SFX picks; Blippy Trance. |
+| `src/engine/` | Shared: tree sprite, beat clock, seasons, biomes/backdrops, audio. |
+| `src/data/catalog.json` | One record per sprite: role, names, Latin name, native range, fact, biome, size, price, face anchors, idle metadata. |
+| `docs/` | `ASSETS.md`, `DESIGN.md`, `SFX.md`. |
+| `tools/` | Python art pipeline (`pipeline.sh`). |
 
-## Art licence
+The `music/` folder with your full Kevin MacLeod collection is git-ignored; only the track in use is copied to `public/music/`.
 
-The tree art comes from Flaticon. A free account allows PNG use with attribution ("Icons by Freepik – Flaticon"). A Premium account gives the original SVGs and no attribution requirement.
+## Credits
+
+- Music: "Blippy Trance" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- Tree art: "100 Happy Trees" icon pack by innerchildstudio (itch.io). See the note on provenance in `docs/ASSETS.md` before a commercial release.
+- Sound effects: 2000 Game SFX Collection.
