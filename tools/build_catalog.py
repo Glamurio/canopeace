@@ -1,0 +1,36 @@
+import json,re,numpy as np
+from PIL import Image
+exec(open('species2.py').read())
+anch=json.load(open('out/face-anchors.json'));idle=json.load(open('out/idle-meta.json'))
+B=['forest','orchard','desert','savannah','zen','alpine','tropical']
+ICONDIR={'biome-icon','event-icon','season-icon','ui-icon','decor'}
+def base_x(k):
+  a=np.array(Image.open(f'out/bodies/{k}.png'))[:,:,3]>40
+  ys=np.nonzero(a.any(1))[0];y1=ys.max();y0=ys.min();band=a[max(y0,int(y1-(y1-y0)*0.08)):y1+1]
+  xs=np.nonzero(band.any(0))[0];return round(float((xs.min()+xs.max())/2),1)
+def nocolon(t):  # player-facing text: no colons
+  return re.sub(r':\s+(\w)',lambda m:'. '+m.group(1).upper(),t)
+RAR={'common':'common','pioneer':'uncommon','shade':'uncommon','alone':'uncommon','host':'rare','rare':'legendary'}
+out=[]
+for k,v in list(S.items())+list(OTHER.items()):
+  role,name,sci,biome,size,leaf,native,blurb=v
+  if k in SHRUB: role='shrub'
+  e=dict(id=k,role=role,name=name,sci=sci,biome=biome,size=size,leaf=leaf,native=native,blurb=nocolon(blurb),
+    faces=[{kk:f[kk] for kk in ('cx','cy','eyeSpan')} for f in anch[k]],idle=idle[k],bbox=list(Image.open(f'out/bodies/{k}.png').getbbox()),baseX=base_x(k),
+    src=k.rsplit('_',1)[0] if k.endswith(('_a','_b')) else k,dir='icons' if role in ICONDIR else 'trees',art=True)
+  if k in CERT: e['certainty']=CERT[k]; e['certaintyWhy']=WHY.get(k,'named by the file')
+  if k in ECO:
+    e['eco']=ECO[k]; t=ECO[k]
+    e['rarity']='legendary' if t.startswith('age:') else 'rare' if t.startswith('near:') else RAR.get(t,'common')
+  out.append(e)
+for b,lst in WANT.items():
+  for n,s in lst:
+    out.append(dict(id='want:'+re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-'),role='wanted' if b!='shrubs' else 'wanted-shrub',name=n,sci=s,biome=b if b!='shrubs' else 'any',art=False))
+mult=dict(forest=1,orchard=1.6,desert=2.2,savannah=2.6,zen=3.2,alpine=4,tropical=5)
+for b in B:
+  es=sorted([e for e in out if e['role'] in('entity','shrub') and e['biome']==b],key=lambda e:(e['size'],e['name']))
+  for i,e in enumerate(es): e['price']=int(round(mult[b]*40*(1+i*0.6)/5)*5); e['rank']=i
+json.dump(out,open('catalog.json','w'),indent=1)
+from collections import Counter
+print(len(out),Counter(e.get('rarity') for e in out if e.get('rarity')))
+print([e['blurb'] for e in out if ':' in e.get('blurb','')])

@@ -14,7 +14,7 @@ export { store }
 
 export const MUSIC = {
   src: '/music/blippy-trance.mp3',
-  credit: '"Blippy Trance" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/',
+  credit: 'Music "Blippy Trance" by Kevin MacLeod (incompetech.com), licensed under Creative Commons By Attribution 4.0 (creativecommons.org/licenses/by/4.0)',
 }
 
 let music = null
@@ -26,9 +26,12 @@ export function startMusic() {
   if (settings.music > 0) music.play().catch(() => {})
   return music
 }
+let held = false   // paused by the options menu
+export function pauseMusic() { held = true; music?.pause() }
+export function resumeMusic() { held = false; if (music && settings.music > 0) music.play().catch(() => {}) }
 export function setMusicVolume(v) {
   settings.music = v; settings.save()
-  if (music) { music.volume = v; if (v > 0 && music.paused) music.play().catch(() => {}); if (v === 0) music.pause() }
+  if (music) { music.volume = v; if (v > 0 && music.paused && !held) music.play().catch(() => {}); if (v === 0) music.pause() }
 }
 export function setSoundVolume(v) { settings.sound = v; settings.save() }
 

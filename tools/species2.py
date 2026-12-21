@@ -55,3 +55,11 @@ WANT={
 'tropical':[('Kapok','Ceiba pentandra'),('Cacao','Theobroma cacao'),('Rainbow Eucalyptus','Eucalyptus deglupta'),('Rubber Tree','Hevea brasiliensis'),('Big-leaf Mahogany','Swietenia macrophylla'),('Brazil Nut','Bertholletia excelsa')],
 'shrubs':[('Bracken Fern','Pteridium aquilinum'),('Dandelion (weed)','Taraxacum officinale'),('Stinging Nettle (weed)','Urtica dioica'),('Bramble','Rubus fruticosus'),('Heather','Calluna vulgaris'),('Prickly Pear','Opuntia ficus-indica'),('Barrel Cactus','Ferocactus wislizeni'),('Moss','Bryophyta')],
 }
+# ---- round 4 ----
+S['bamboo']=('entity','Moso Bamboo','Phyllostachys edulis','zen',0.85,'evergreen','China','Bamboo is a giant grass, not a tree. At its peak Moso bamboo can shoot up about a metre in a single day.')
+ECO['bamboo']='pioneer'; CERT['bamboo']=9; WHY['bamboo']='clearly bamboo; Moso is the classic giant bamboo'
+WANT['zen']=[w for w in WANT['zen'] if w[0]!='Moso Bamboo']
+OTHER['savannah']=('biome-icon','Savannah','','savannah',1,'none','','')
+OTHER['beach']=('biome-icon','Tropical','','tropical',1,'none','','')
+OTHER['water']=('ui-icon','Water','','-',1,'none','','Thirst bubble.')
+OTHER['wood']=('ui-icon','Wood','','-',1,'none','','Wood resource.')

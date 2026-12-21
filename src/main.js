@@ -9,8 +9,8 @@ import { SEASONS } from './engine/seasons.js'
 import { play, startMusic, setMusicVolume, settings, MUSIC } from './engine/audio.js'
 
 await loadFaces()
-const originals = import.meta.glob('/assets/*.png', { eager: true, query: '?url', import: 'default' })
-const origUrl = (e) => originals[`/assets/${e.src}.png`]
+const originals = import.meta.glob(['/assets/trees/*.png', '/assets/icons/*.png'], { eager: true, query: '?url', import: 'default' })
+const origUrl = (e) => originals[`/assets/${e.dir ?? 'trees'}/${e.src}.png`]
 
 const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty', dead: 'tree.die', sleepy: 'ui.click' }
 const ROLE_ORDER = ['entity', 'shrub', 'wanted', 'wanted-shrub', 'seedling', 'sapling', 'unassigned', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'biome-icon', 'ui-icon']
@@ -21,7 +21,7 @@ const biomeBar = document.getElementById('biomefilter')
 for (const b of [...BIOME_IDS, 'other']) {
   const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && (filt.role === 'all' || e.role === filt.role)).length
   const btn = document.createElement('button'); btn.dataset.b = b
-  btn.innerHTML = b === 'other' ? 'Other' : `<img src="/art/bodies/${BIOMES[b].icon}.png" alt="">${BIOMES[b].label}`
+  btn.innerHTML = b === 'other' ? 'Other' : `<img src="/art/icons/${BIOMES[b].icon}.png" alt="">${BIOMES[b].label}`
   btn.onclick = () => { filt.biomes.has(b) ? filt.biomes.delete(b) : filt.biomes.add(b); btn.classList.toggle('on'); apply(); play('ui.click') }
   biomeBar.append(btn)
 }
@@ -112,8 +112,8 @@ document.querySelectorAll('nav button[data-tab]').forEach((b) => b.onclick = () 
 const list = document.getElementById('sfxlist')
 for (const [ev, s] of Object.entries(sfx)) {
   const row = document.createElement('div'); row.className = 'sfx'
-  const b = document.createElement('button'); b.textContent = '▶'; b.onclick = () => play(ev)
+  const b = document.createElement('button'); b.textContent = 'Play'; b.onclick = () => play(ev)
   row.append(b); row.insertAdjacentHTML('beforeend', `<div><b>${ev}</b> <small>${s.note}</small><small>${s.source}</small></div>`)
   list.append(row)
 }
-document.getElementById('credit').textContent = 'Music: ' + MUSIC.credit
+document.getElementById('credit').textContent = MUSIC.credit

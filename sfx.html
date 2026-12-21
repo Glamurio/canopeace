@@ -11,21 +11,21 @@
     <header>
       <h1>Insanigrove <span>sound editor</span></h1>
       <nav>
-        <span id="status"></span>
+        <label class="pv">Preview volume <input id="pvol" type="range" min="0" max="1" step="0.05" /></label><span id="status"></span>
         <button id="save" disabled>Save</button>
         <a class="btn" href="/">Asset lab</a>
-        <a class="btn play" href="/play.html">▶ Play</a>
+        <a class="btn play" href="/play.html">Play</a>
       </nav>
     </header>
     <main>
       <section id="events">
         <div class="head"><h2>Game events</h2><input id="evq" type="search" placeholder="filter events" /></div>
-        <p class="hint">Pick an event, then assign a sound from the library on the right (double-click, or Enter on the selected row).</p>
+        <p class="hint">Pick an event, then assign a sound from the library on the right. Double-click a sound, or press Enter on the selected row.</p>
         <div id="evlist"></div>
         <form id="addev"><input id="newev" placeholder="new.event name" /><button>Add</button></form>
       </section>
       <section id="library">
-        <div class="head"><h2>Library</h2><input id="q" type="search" placeholder="search 2000 sounds… e.g. chop, splash, chime" autofocus /><select id="cat"><option value="">all categories</option></select></div>
+        <div class="head"><h2>Library</h2><input id="q" type="search" placeholder="search 2000 sounds, for example chop, splash, chime" autofocus /><select id="cat"><option value="">all categories</option></select></div>
         <p class="hint" id="libinfo"></p>
         <div id="liblist"></div>
       </section>

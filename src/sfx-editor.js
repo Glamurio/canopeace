@@ -3,9 +3,14 @@ import './sfx-editor.css'
 const $ = (s) => document.querySelector(s)
 let map = {}, lib = [], used = [], sel = null, dirty = false, cur = -1, shown = []
 const audio = new Audio()
-function preview(url, vol = 1) { audio.pause(); audio.src = url; audio.currentTime = 0; audio.volume = Math.min(1, vol); audio.play().catch(() => {}) }
+// the library is mastered loud: every preview goes through this volume (remembered between visits)
+let previewVol = 0.35
+try { previewVol = JSON.parse(localStorage.getItem('insanigrove.previewVol') ?? '0.35') } catch { /* storage unavailable */ }
+function preview(url, vol = 1) { audio.pause(); audio.src = url; audio.currentTime = 0; audio.volume = Math.min(1, vol * previewVol); audio.play().catch(() => {}) }
+const pv = document.getElementById('pvol'); pv.value = previewVol
+pv.oninput = () => { previewVol = +pv.value; try { localStorage.setItem('insanigrove.previewVol', JSON.stringify(previewVol)) } catch { /* ignore */ } }
 const libUrl = (p) => '/__sfx/lib/' + p.split('/').map(encodeURIComponent).join('/')
-const label = (src) => src ? src.split('/').pop().replace(/\.[^.]+$/, '') : '— none —'
+const label = (src) => src ? src.split('/').pop().replace(/\.[^.]+$/, '') : 'No sound yet'
 function setDirty(v) { dirty = v; $('#save').disabled = !v; $('#status').textContent = v ? 'Unsaved changes' : '' }
 addEventListener('beforeunload', (e) => { if (dirty) e.preventDefault() })
 
@@ -29,8 +34,8 @@ function renderEvents() {
     if (g !== group) { group = g; box.insertAdjacentHTML('beforeend', `<div class="group">${g}</div>`) }
     const v = map[ev], row = document.createElement('div')
     row.className = 'ev' + (ev === sel ? ' sel' : '') + (v.source ? '' : ' unmapped')
-    row.innerHTML = `<button class="pl" title="play">▶</button><div><div class="name">${ev}${used.includes(ev) ? '' : ' <small title="not played anywhere in the code yet">(unused)</small>'}</div><div class="snd">${label(v.source)}</div><div class="note">${v.note ?? ''}</div></div>
-      <input type="range" min="0" max="1.5" step="0.05" value="${v.vol ?? 1}" title="volume"><button class="x" title="clear">✕</button>`
+    row.innerHTML = `<button class="pl" title="play">Play</button><div><div class="name">${ev}${used.includes(ev) ? '' : ' <small title="not played anywhere in the code yet">(unused)</small>'}</div><div class="snd">${label(v.source)}</div><div class="note">${v.note ?? ''}</div></div>
+      <input type="range" min="0" max="1.5" step="0.05" value="${v.vol ?? 1}" title="volume"><button class="x" title="clear">Clear</button>`
     row.onclick = (e) => { if (e.target.closest('button, input')) return; sel = ev; renderEvents(); renderLib() }
     row.querySelector('.pl').onclick = () => v.source && preview(libUrl(v.source), v.vol ?? 1)
     const vol = row.querySelector('input')
@@ -49,7 +54,7 @@ function renderLib() {
   const assigned = new Set(Object.values(map).map((v) => v.source))
   shown.forEach((x, i) => {
     const row = document.createElement('div'); row.className = 'lib' + (i === cur ? ' cur' : '') + (assigned.has(x.path) ? ' assigned' : '')
-    row.innerHTML = `<button title="preview">▶</button><div class="nm">${x.name}</div><div class="cat">${x.cat}</div><button class="use" ${sel ? '' : 'disabled'} title="assign to the selected event">use${sel ? ' → ' + sel : ''}</button>`
+    row.innerHTML = `<button title="preview">Play</button><div class="nm">${x.name}</div><div class="cat">${x.cat}</div><button class="use" ${sel ? '' : 'disabled'} title="assign to the selected event">${sel ? 'Use for ' + sel : 'Use'}</button>`
     row.querySelector('button').onclick = () => { cur = i; preview(libUrl(x.path)); markCur() }
     row.onclick = (e) => { if (e.target.closest('button')) return; cur = i; preview(libUrl(x.path)); markCur() }
     row.ondblclick = () => assign(x)
@@ -76,9 +81,9 @@ addEventListener('keydown', (e) => {
 $('#addev').onsubmit = (e) => { e.preventDefault(); const n = $('#newev').value.trim(); if (!/^[a-zA-Z]+\.[a-zA-Z]+$/.test(n)) return alert('Use group.name, e.g. pest.spray'); map[n] ??= { note: '', vol: 1 }; sel = n; $('#newev').value = ''; setDirty(true); renderEvents(); renderLib() }
 async function save() {
   if (!dirty) return
-  $('#status').textContent = 'Saving…'
+  $('#status').textContent = 'Saving'
   const r = await fetch('/__sfx/map', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(map) }).then((r) => r.json())
-  if (r.ok) { setDirty(false); $('#status').textContent = `Saved ${r.count} events ✓` } else $('#status').textContent = 'Save failed: ' + r.error
+  if (r.ok) { setDirty(false); $('#status').textContent = `Saved ${r.count} events` } else $('#status').textContent = 'Save failed: ' + r.error
 }
 $('#save').onclick = save
 load()

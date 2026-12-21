@@ -250,5 +250,35 @@
   "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 08.ogg",
   "note": "Lexicon closes",
   "vol": 1
+ },
+ "tool.chainsaw": {
+  "file": "sfx/mech-engine-motor-rev-01.ogg",
+  "source": "MECHS - MACHINES - SERVOS - (103)/MECH Engine Motor Rev 01.ogg",
+  "note": "Chainsaw fells a tree",
+  "vol": 0.7
+ },
+ "tool.trowel": {
+  "file": "sfx/impact-digging-shovel-metal-clang-short-01.ogg",
+  "source": "IMPACTS - HITS - (50)/IMPACT Digging Shovel Metal Clang Short 01.ogg",
+  "note": "Trowel digs a young tree up",
+  "vol": 1
+ },
+ "tool.unlock": {
+  "file": "sfx/success-tune-happy-sticks-upwards-01.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Upwards 01.ogg",
+  "note": "A tool is unlocked",
+  "vol": 1
+ },
+ "carry.cancel": {
+  "file": "sfx/swipe-whoosh-02.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 02.ogg",
+  "note": "Put the carried seed or tree back",
+  "vol": 1
+ },
+ "drop.collectWood": {
+  "file": "sfx/success-pickup-collect-impact-hit-05.ogg",
+  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Impact Hit 05.ogg",
+  "note": "Wood flies to the counter",
+  "vol": 1
  }
 }
