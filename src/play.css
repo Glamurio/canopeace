@@ -353,3 +353,16 @@ body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
 @keyframes bloom { 0% { opacity: 0; transform: scale(0) } 18% { opacity: 1; transform: scale(1.25) } 30%, 75% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(.6) } }
 #unlockgrid { display: grid; grid-template-columns: 1fr 1fr; } #unlockgrid .ushead { grid-column: 1 / -1; margin: 6px 0 0; } @media (max-width: 900px) { #unlockgrid { grid-template-columns: 1fr; } }
 .creditsbox { max-height: 88vh; overflow-y: auto; } .creditsbox h3 { margin: 14px 0 4px; } .creditsbox p { margin: 0 0 6px; } .creditsbox .music { white-space: pre-line; line-height: 1.45; }
+
+/* --- round 11: shop grid, workshop, experience --- */
+#shop, #shop.compact { display: grid; grid-template-columns: repeat(var(--cols, 1), var(--cw)); grid-auto-rows: var(--ch); justify-content: start; align-content: center; overflow: visible; }
+#shop .card { min-width: 0; } #shop .card.barred { filter: grayscale(1); opacity: .45; cursor: not-allowed; }
+#wood { cursor: pointer; } #wood:hover { filter: brightness(1.12); } #wood.ready { box-shadow: 0 0 0 5px #ffd84d, 0 9px 0 5px var(--ink); }
+.tag { animation: none; transform: none !important; }
+#workshop .panel.wide { width: min(980px, 94vw); } .ugrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } @media (max-width: 900px) { .ugrid { grid-template-columns: 1fr; } }
+.ucard.shut { background: #ebe3d2; } .ucard.shut > img { filter: brightness(0); opacity: .75; } .ucard .lvl { font-weight: 700; font-size: 15px; background: #ffe27a; border: 3px solid var(--ink); border-radius: 10px; padding: 0 9px; white-space: nowrap; }
+#xpbar { display: flex; align-items: center; gap: 14px; font-size: 22px; margin: 4px 0 10px; } #xpbar .bar { position: relative; flex: 1; height: 30px; background: #fff; border: 4px solid var(--ink); border-radius: 14px; overflow: hidden; }
+#xpbar i { position: absolute; inset: 0 auto 0 0; background: #ffd56b; } #xpbar span { position: absolute; inset: 0; text-align: center; font-size: 16px; line-height: 23px; font-weight: 700; }
+#toast { position: absolute; left: 50%; bottom: 26px; translate: -50% 0; z-index: 7; display: grid; gap: 8px; pointer-events: none; } #toast[hidden] { display: none; }
+#toast div { display: flex; align-items: center; gap: 12px; background: #fff3c4; border: 5px solid var(--ink); border-radius: 20px; padding: 6px 20px 6px 10px; font-size: 21px; } #toast img { width: 58px; height: 58px; object-fit: contain; }
+#workshop .woodtag { opacity: 1; background: var(--bark); color: #fff; }

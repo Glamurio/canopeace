@@ -8,6 +8,9 @@ import normalized from '../data/normalized.json'
 /** sprite sheet of an entry; the normalised one if it was saved from the Palette tab */
 export const sheetUrl = (id, winter) => normalized[id] ? `/art/norm/${id}${winter ? '.winter' : ''}.png?v=${normalized[id].rev}` : `/art/${winter ? 'idle-winter' : 'idle'}/${id}.png`
 
+/** the sheet a tree was drawn with, for the season it was drawn in (autumn leaves or blossoms) */
+export const altUrl = (id) => `/art/alt/${id}.png?v=${normalized[id]?.rev ?? 0}`
+
 export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead', 'scared']
 const FACE = { w: 260, h: 140, ox: 130, oy: 70, span: 125 }
 // unhappy faces sit a bit higher on these sprites (source pixels)
@@ -160,7 +163,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       setFaces(w ? entry.winter.faces : entry.faces, w ? entry.winter.faceOffsetB : entry.idle.faceOffsetB)
       const e = t.expr; t.expr = null; t.setExpr(e ?? 'neutral'); placeMist()
     }
-    const url = w ? sheetUrl(entry.id, true) : await seasonSheet(sheetUrl(entry.id), s, entry.leaf)
+    const url = w ? sheetUrl(entry.id, true) : entry.alt === s ? altUrl(entry.id) : await seasonSheet(sheetUrl(entry.id), s, entry.leaf, entry.fall)
     if (t.season !== s || t.url === url) return
     t.url = url
     const got = await loadSheet(url)

@@ -6,15 +6,15 @@
 |---|---|---|---|---|
 | Locusts | everywhere | 3 | fly to a tree in droves and nibble its crown | Killers |
 | Termites | Desert, Savannah, Tropical | 3 | crawl to a trunk and bite | Burn the World Waltz |
-| Aphids | Temperate, Orchard | 3 | hop on and double about every 1.3 seconds | Rhinoceros |
-| Slugs | Temperate, Orchard | 6 | slow, eat every tree, seedling and weed they touch | Nano Hoedown |
+| Aphids | Temperate, Mediterranean | 3 | hop on and double about every 1.3 seconds | Rhinoceros |
+| Slugs | Temperate, Mediterranean | 6 | slow, eat every tree, seedling and weed they touch | Nano Hoedown |
 | Rats | everywhere else | 3 | four waves, spread over many trees, eat seedlings in one bite | Ready Aim Fire |
 | Desert rats | Desert, Savannah | 3 | the same, also called Plague of Rats | Ready Aim Fire |
 | Moths | everywhere, only at night | 3 | land, lay eggs, fly on. Eggs (1 hit) hatch after 3 seconds into three grubs (2 hits) | Reformat |
 
 - **First plague:** needs 5 living trees, 3 of them big, and 250 sap collected. The very first one ever also stops the game and explains itself.
 - **After that:** needs 4 trees, 2 of them big. The pause is 75 to 195 seconds, plus 20 seconds for every tree lost, so a wounded garden can recover.
-- **Tools:** only the glove and the spray gun work. The spray gun needs one puff, two for slugs.
+- **Tools:** only the glove and the spray gun work. The spray gun needs one puff, two for slugs. The Thick glove (14 wood) counts every swat double.
 
 Numbers live at the top of `src/pests.js`.
 
@@ -44,8 +44,8 @@ With the spray gun the same bot lost nothing.
 | Tropical | Monkeys | steal fruit and throw it at the glove |
 | Savannah | Elephant | a boss. Pushes over a tree unless hit very often |
 | Desert | Scorpions | sting the glove, it stops working for a second |
-| Orchard | Crows | steal seeds and sap from the ground |
+| Mediterranean | Crows | steal seeds and sap from the ground |
 | Everywhere | Caterpillar | slow, eats one crown, turns into a butterfly if left alone |
 
 ## What wood could still be for (ideas)
-Duck pond, frog log, nets against locusts, sticky bands against crawlers, sprinkler, tool upgrades.
+Since round 11 wood buys tool upgrades during a run (Leaf mulch, Wide spout, Chainsaw, Thick glove, Spray gun). Still open: duck pond, frog log, nets against locusts, sticky bands against crawlers, sprinkler.

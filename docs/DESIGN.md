@@ -331,3 +331,19 @@ Apple, Crabapple, Lemon, Orange, Peach, Cherry, Olive, Walnut, Chestnut, Mango, 
 - **Status icons** live in a layer above all sprites and never cover their own tree's eyes.
 - **Credits** are on the main menu.
 - **Shop cards** show only the picture and the price.
+
+---
+
+## Round 11 (implemented)
+This replaces what older rounds say about the axe, wood, unlocks, prices and the Orchard.
+- **Pioneers first:** until 3 plants stand, only pioneers sprout, a shrub first where there is one. Buying other species is locked until then. If the garden dies back below 3, it starts over with pioneers.
+- **Sap:** a drop is worth a tenth of the tree's price. Common 100, uncommon 300, rare 600, legendary 1,000.
+- **Wood** is spent during a run in the Workshop (click the wood). Leaf mulch 6, Wide spout 8, Chainsaw 10, Thick glove 14, Spray gun 25. Only dead trees give wood.
+- **No axe tool:** the glove turns into an axe over a dead tree. Living trees can not be cut.
+- **Experience** unlocks friends for the next run. See `FRIENDS.md`.
+- **Pine cones** fill the mulch tool like leaves.
+- **Leaves:** every deciduous tree is green by default. Trees drawn in autumn keep those colours for autumn, trees drawn in bloom bloom in spring. Without real seasons (Savannah, Tropical) they still bloom and turn, but never stand bare.
+- **Thirst:** seeds ask for water below 55 percent, damage still starts at 25.
+- **Tips** make the plant they talk about blink.
+- **Orchard** is called Mediterranean.
+- **Bot check (one run each):** Temperate goal after 8.4 minutes with seeds only, 7.0 when breeding the priciest tree. Mediterranean 5.2, Swamp 9.9. Mediterranean is too quick now.

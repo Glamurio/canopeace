@@ -17,3 +17,7 @@
 .sprite.hover .body { filter: drop-shadow(0 0 0 #fff) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff); }
 .sprite.hover.chop .body { filter: drop-shadow(3px 0 0 #ff6f86) drop-shadow(-3px 0 0 #ff6f86) drop-shadow(0 3px 0 #ff6f86) drop-shadow(0 -3px 0 #ff6f86); }
 .sprite .ivy { position: absolute; inset: 0; pointer-events: none; } .sprite .ivy img { position: absolute; width: auto; }
+/* the plant a tip talks about: a thick yellow edge that blinks on the beat */
+.sprite.point { z-index: 3500 !important; }
+.sprite.point .body { filter: drop-shadow(4px 0 0 #ffd84d) drop-shadow(-4px 0 0 #ffd84d) drop-shadow(0 4px 0 #ffd84d) drop-shadow(0 -4px 0 #ffd84d); animation: point .9s steps(1) infinite; }
+@keyframes point { 50% { filter: drop-shadow(4px 0 0 #fff) drop-shadow(-4px 0 0 #fff) drop-shadow(0 4px 0 #fff) drop-shadow(0 -4px 0 #fff); } }

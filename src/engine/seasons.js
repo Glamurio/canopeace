@@ -18,12 +18,14 @@ function hsl2rgb(h, s, l) {
   return [f(h + 1 / 3) * 255, f(h) * 255, f(h - 1 / 3) * 255]
 }
 
-function shift(season, leaf, h, s, l) {
+const FALL = { gold: [34, 14], rust: [16, 18] }             // hue of the shaded parts, and how far the light parts go
+function shift(season, leaf, h, s, l, fall) {
   if (season === 'spring') return [h - 10, Math.min(1, s * 1.05), Math.min(0.92, l + 0.06)]
   if (season === 'autumn') {
     if (leaf !== 'deciduous') return [h - 12, s * 0.85, l * 0.97]
     const t = Math.min(1, Math.max(0, (l - 0.3) / 0.5)) // light parts orange-gold, shaded parts red
-    return [8 + t * 26, Math.max(s, 0.75), Math.min(0.78, l + 0.03)]
+    const [from, span] = FALL[fall] ?? [8, 26]
+    return [from + t * span, Math.max(s, 0.75), Math.min(0.78, l + 0.03)]
   }
   if (season === 'winter') {
     if (leaf !== 'deciduous') return [h + 8, s * 0.7, l * 0.93] // evergreens: cooler and darker
@@ -36,9 +38,9 @@ const cache = new Map()
 const loadImg = (src) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src })
 
 /** Returns a URL for the season-shifted sheet (or the original URL for summer / leafless sprites). */
-export async function seasonSheet(url, season, leaf) {
+export async function seasonSheet(url, season, leaf, fall) {
   if (season === 'summer' || leaf === 'none') return url
-  const key = url + '|' + season + '|' + leaf
+  const key = url + '|' + season + '|' + leaf + '|' + (fall ?? '')
   if (cache.has(key)) return cache.get(key)
   const p = (async () => {
     const img = await loadImg(url)
@@ -49,7 +51,7 @@ export async function seasonSheet(url, season, leaf) {
       if (px[i + 3] === 0) continue
       const [h, s, l] = rgb2hsl(px[i], px[i + 1], px[i + 2])
       if (h < 62 || h > 178 || s < 0.16 || l < 0.18 || l > 0.95) continue
-      const [r, g, b] = hsl2rgb(...shift(season, leaf, h, s, l))
+      const [r, g, b] = hsl2rgb(...shift(season, leaf, h, s, l, fall))
       px[i] = r; px[i + 1] = g; px[i + 2] = b
     }
     ctx.putImageData(d, 0, 0)

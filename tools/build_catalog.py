@@ -24,7 +24,7 @@ def mist_anchor(k,faces):
 def nocolon(t):  # player-facing text: no colons
   return re.sub(r':\s+(\w)',lambda m:'. '+m.group(1).upper(),t)
 RAR={'common':'common','pioneer':'uncommon','shade':'uncommon','alone':'uncommon','host':'rare','water':'rare','rare':'legendary'}
-PRICE=dict(common=100,uncommon=200,rare=300,legendary=500)
+PRICE=dict(common=100,uncommon=300,rare=600,legendary=1000)   # a sap drop is worth a tenth of this
 out=[]
 for k,v in list(S.items())+list(OTHER.items()):
   role,name,sci,biome,size,leaf,native,blurb=v
@@ -49,6 +49,10 @@ for k,v in list(S.items())+list(OTHER.items()):
   if k in ECO:
     e['eco']=ECO[k]; t=ECO[k]
     e['rarity']='legendary' if t.startswith('age:') else 'rare' if t.startswith('near:') else RAR.get(t,'common')
+    if k in RARE_OVR: e['rarity']=RARE_OVR[k]
+  if k in ALT: e['alt']=ALT[k]
+  if k in FALL: e['fall']=FALL[k]
+  if k in KIND: e['kind']=KIND[k]
   out.append(e)
 for b,lst in WANT.items():
   for n,s in lst:

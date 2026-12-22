@@ -2,7 +2,7 @@
 //   sit  = lives on a tree (crown, trunk or the side of the trunk). If the tree goes, it hops to the next free one,
 //          or waits on the ground until there is one
 //   roam = lives on the ground, fly = flies around
-// Whenever a tree has grown up, the player picks one of three. Which animals can show up is unlocked with wood.
+// Whenever a tree has grown up, the player picks one of three. Playing unlocks more animals for the next run.
 const A = (n) => `/art/friends/${n}.png`
 export const FRIENDS = [
   { id: 'ant', name: 'Red Wood Ant', sci: 'Formica rufa', form: 'roam', w: 0.085, img: A('anton'),
@@ -15,33 +15,33 @@ export const FRIENDS = [
     text: 'Flutters from tree to tree. A grown tree it visits drops sap twice as often for a while.', native: 'Europe and Asia',
     blurb: 'Butterflies carry pollen on their legs while they sip nectar. They taste with their feet, so landing on a flower is already the first bite.' },
   { id: 'stag', name: 'Stag Beetle', sci: 'Lucanus cervus', form: 'sit', spot: 'trunk', w: 0.078, img: A('staggle'), max: 3,
-    text: 'Felled trees give more wood. Every beetle adds the full amount again.', native: 'Europe',
+    text: 'Dead trees leave twice the wood. Every further beetle adds the same amount again.', native: 'Europe',
     blurb: 'Stag beetle larvae live in dead wood for several years and slowly turn it into soil. Only the males have the big jaws.' },
-  { id: 'louse', name: 'Woodlouse', sci: 'Porcellio scaber', form: 'sit', spot: 'trunk', w: 0.075, img: A('lousel'), max: 2, cost: 15, needs: 'leafmulch',
+  { id: 'louse', name: 'Woodlouse', sci: 'Porcellio scaber', form: 'sit', spot: 'trunk', w: 0.075, img: A('lousel'), max: 2, level: 5, needs: 'leafmulch',
     text: 'Leaf mulch needs one leaf less.', native: 'Europe',
     blurb: 'Woodlice munch dead leaves and rotting wood into crumbs that feed the soil. They are not insects but cousins of crabs.' },
-  { id: 'cicada', name: 'Cicada', sci: 'Cicadoidea', form: 'sit', spot: 'trunk', w: 0.082, img: A('cady'), cost: 20,
+  { id: 'cicada', name: 'Cicada', sci: 'Cicadoidea', form: 'sit', spot: 'trunk', w: 0.082, img: A('cady'), level: 2,
     text: 'Sings now and then, and every tree drops sap at once.', native: 'warm places all over the world',
     blurb: 'Young cicadas live underground for years and sip sap from tree roots. Grown males sing by clicking tiny drums on their bellies.' },
-  { id: 'goose', name: 'Goose', sci: 'Anser anser domesticus', form: 'roam', w: 0.105, img: A('goose'), img2: A('goose-2'), cost: 25,
+  { id: 'goose', name: 'Goose', sci: 'Anser anser domesticus', form: 'roam', w: 0.105, img: A('goose'), img2: A('goose-2'), level: 1,
     text: 'Waddles around and eats weeds.', native: 'Europe and Asia',
     blurb: 'Farmers have used geese to weed orchards and cotton fields for a long time. Geese love fresh grass and leave most crops alone.' },
-  { id: 'jay', name: 'Eurasian Jay', sci: 'Garrulus glandarius', form: 'roam', w: 0.088, img: A('jay'), img2: A('jay-2'), cost: 30, max: 2,
+  { id: 'jay', name: 'Eurasian Jay', sci: 'Garrulus glandarius', form: 'roam', w: 0.088, img: A('jay'), img2: A('jay-2'), level: 3, max: 2,
     text: 'Buries a Mystery Seed now and then.', native: 'Europe and Asia',
     blurb: 'A jay hides thousands of acorns every autumn. The ones it forgets grow into new oaks, so jays plant whole forests by accident.' },
-  { id: 'hive', name: 'Beehive', sci: 'Apis mellifera', form: 'sit', spot: 'crown', w: 0.095, img: A('hive'), cost: 35,
+  { id: 'hive', name: 'Beehive', sci: 'Apis mellifera', form: 'sit', spot: 'crown', w: 0.095, img: A('hive'), level: 6,
     text: 'Sends out three bees. A tree they pollinate blooms, and its next sap drop is doubled.', native: 'Europe, Africa and Western Asia',
     blurb: 'One honey bee visits thousands of flowers a day. It takes the life work of about twelve bees to make a single teaspoon of honey.' },
-  { id: 'spider', name: 'Garden Spider', sci: 'Araneus diadematus', form: 'sit', spot: 'crown', web: true, w: 0.08, img: A('arachne'), cost: 30, guard: true,
+  { id: 'spider', name: 'Garden Spider', sci: 'Araneus diadematus', form: 'sit', spot: 'crown', web: true, w: 0.08, img: A('arachne'), level: 4, guard: true,
     text: 'Guards the crown it sits in. Pests that come close get stuck in its web.', native: 'Europe',
     blurb: 'A garden spider spins a new web almost every night and eats the old one. Insects avoid leaves with spider silk on them, even when the spider is gone.' },
-  { id: 'woodpecker', name: 'Woodpecker', sci: 'Picidae', form: 'sit', spot: 'side', w: 0.088, img: A('woodpecker-icon'), body: A('woodpecker'), body2: A('woodpecker-2'), wings: [A('woodpecker-fly'), A('woodpecker-fly2')], cost: 40, guard: true,
+  { id: 'woodpecker', name: 'Woodpecker', sci: 'Picidae', form: 'sit', spot: 'side', w: 0.088, img: A('woodpecker-icon'), body: A('woodpecker'), body2: A('woodpecker-2'), wings: [A('woodpecker-fly'), A('woodpecker-fly2')], level: 8, guard: true,
     hunts: ['aphid', 'termite', 'grub', 'egg'], speed: 1.15, every: 0.42, text: 'During a plague it flies from tree to tree and picks off pests that sit on them, such as aphids, termites and grubs.', native: 'forests almost everywhere',
     blurb: 'A woodpecker hammers up to twenty times a second. Its long, sticky tongue reaches deep into the bark for beetle larvae.' },
-  { id: 'starling', name: 'Common Starling', sci: 'Sturnus vulgaris', form: 'roam', w: 0.082, img: A('starling'), img2: A('starling-2'), wings: [A('starling-fly'), A('starling-fly2')], cost: 45, guard: true,
+  { id: 'starling', name: 'Common Starling', sci: 'Sturnus vulgaris', form: 'roam', w: 0.082, img: A('starling'), img2: A('starling-2'), wings: [A('starling-fly'), A('starling-fly2')], level: 9, guard: true,
     hunts: ['locust', 'moth'], speed: 1.5, every: 0.3, text: 'Takes off during a plague and snaps flying pests out of the air.', native: 'Europe and Western Asia',
     blurb: 'Starlings gather in huge flocks that move like smoke. In parts of Asia people build nesting walls for a cousin of theirs that eats locusts.' },
-  { id: 'cat', name: 'Cat', sci: 'Felis catus', form: 'roam', w: 0.1, img: A('cat'), img2: A('cat-2'), cost: 45, guard: true,
+  { id: 'cat', name: 'Cat', sci: 'Felis catus', form: 'roam', w: 0.1, img: A('cat'), img2: A('cat-2'), level: 7, guard: true,
     hunts: ['rat', 'desertrat', 'slug', 'termite'], ground: true, speed: 1.35, every: 0.24, text: 'Naps most of the time. During a plague it pounces on rats and everything else on the ground.', native: 'the Near East',
     blurb: 'Cats moved in with the first farmers around ten thousand years ago, because grain attracted mice. Nobody asked them to.' },
 ]
@@ -69,7 +69,7 @@ export function createFriends(G) {
   const trees = () => G.garden().filter(grown)
   const free = () => trees().filter((t) => !t.carried && !list().some((f) => f.home === t))
   const slots = () => { const n = trees().length; return { used: list().length, total: n, free: Math.max(0, n - list().length) } }
-  const unlocked = (d) => !d.cost || G.unlocked('friend:' + d.id)
+  const unlocked = (d) => !d.level || G.unlocked('friend:' + d.id)
 
   /** three different animals to choose from */
   function offers(n = 3) {

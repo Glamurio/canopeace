@@ -21,8 +21,7 @@
       <header id="hud">
         <div class="res">
           <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Every further place starts you with 50 more."><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
-            <div class="pill" id="wood" data-tip="Wood. Kept between runs, spent in the unlock menu."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
-            <div class="pill" id="cones" data-tip="Pine cones. Dropped by conifers." hidden><img src="/art/icons/pinecone.png" alt="Pine cones" /><span>0</span></div>
+            <div class="pill" id="wood" role="button" data-tip="Wood from dead trees. Click to open the workshop."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
         </div>
         <div id="shop"></div>
         <div class="right">
@@ -37,9 +36,11 @@
       <div id="tools"></div>
       <div id="goal" data-tip="Collect this much sap to finish the biome. Spending it does not set you back."><img src="/art/ui/sap.png" alt="" /><div class="bar"><i></i><span></span></div></div>
       <div id="hint" hidden></div>
+      <div id="toast" hidden></div>
       <div id="plague" hidden></div>
       <div id="victory" class="modal hidden"></div>
       <div id="pick" class="modal hidden"></div>
+      <div id="workshop" class="modal hidden"></div>
       <div id="lexicon" class="modal hidden"></div>
       <div id="glossary" class="modal hidden"></div>
       <div id="codex" class="modal hidden"></div>
@@ -52,7 +53,7 @@
           <div class="mmbtns">
             <button id="mmcontinue" class="big" hidden>Continue</button>
             <button id="mmplay" class="big">Play</button>
-            <button id="mmunlocks">Unlocks <span class="woodtag"><img src="/art/icons/wood.png" alt="" /><b id="mmwood">0</b></span></button>
+            <button id="mmunlocks">Friends <span class="runtag"><b id="mmlevel"></b></span></button>
             <button id="mmlex">Lexicon</button>
             <button id="mmgloss">Glossary</button>
             <button id="mmopts">Options</button>
@@ -69,8 +70,9 @@
       </div>
       <div id="unlocks" class="screen hidden">
         <div class="panel wide">
-          <div class="lexhead"><h2>Unlocks</h2><span class="woodtag big"><img src="/art/icons/wood.png" alt="" /><b id="ulwood">0</b></span><button class="back">Back</button></div>
-          <p class="lead">Wood from felled trees is kept between runs. Spend it here on better tools and new friends.</p>
+          <div class="lexhead"><h2>Friends</h2><button class="back">Back</button></div>
+          <div id="xpbar"><b></b><div class="bar"><i></i><span></span></div></div>
+          <p class="lead">Collecting sap, finding new species and surviving plagues all count. New friends can show up from your next run on.</p>
           <div id="unlockgrid"></div>
         </div>
       </div>

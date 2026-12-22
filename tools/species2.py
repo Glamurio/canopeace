@@ -256,3 +256,62 @@ WANT['forest']=[w for w in WANT['forest'] if w[0] not in ('English Elm','Magnoli
 FRUIT.update({'tree4':'Strawberry tree fruit','tree7':'Mulberry'})
 # this drawing has no face of its own, so it gets one on the trunk
 FACE_ADD={'tree5':dict(cx=259,cy=415,eyeSpan=78)}
+# ---- round 11: names from the user, new cacti, biomes evened out, pioneers first ----
+def move(b,*ks):
+  for k in ks: v=list(S[k]); v[3]=b; S[k]=tuple(v)
+_spruce,_scots=S['tree_1208508'],S['pine']
+ren('tree_9113212','Grey Alder','Alnus incana',native='Northern Europe and Siberia',blurb='Tiny helpers in its roots catch nitrogen from the air. That lets it settle on bare gravel and feed the soil for the trees that come later.')
+ren('pine3','Tamarack Larch','Larix laricina',leaf='deciduous',native='Northern North America',blurb='A conifer that goes bare in winter. Its needles turn bright gold first and then all drop. It grows as far north as trees can grow.',size=0.85)
+ren('tree_1208508','Siberian Fir','Abies sibirica',native='Siberia',blurb='Its slim shape lets heavy snow slide right off. It gets through winters colder than minus 50 degrees.')
+ren('pine','Norway Spruce',_spruce[2],native=_spruce[6],blurb=_spruce[7])
+ren('tree_1628740','Scots Pine',_scots[2],'alpine','evergreen',_scots[6],_scots[7],0.95)
+ren('tree_1662762','Ginkgo','Ginkgo biloba','zen','deciduous','China','A living fossil. Trees almost like it stood around when dinosaurs did. In autumn it turns bright yellow and often drops all its leaves within a day or two.',1.0)
+ren('tree_1662720','Sugar Maple','Acer saccharum',native='Eastern North America',blurb='Its spring sap is boiled into maple syrup. It takes about 40 litres of sap to make one litre of syrup.')
+ren('sakura_14950958','Japanese Mountain Cherry','Prunus jamasakura',native='Japan and Korea',blurb='The wild cherry of the Japanese hills. Its blossoms open together with young bronze leaves. Many garden cherries descend from wild ones like it.')
+ren('cactus1','Golden Tower','Parodia leninghausii',native='Southern Brazil',blurb='It glows because hundreds of soft golden spines cover it. The yellow flowers only appear once it is tall enough.',size=0.75)
+ren('cactus3',"Joseph's Coat Cactus",'Opuntia monacantha',native='South America',blurb='Its pads are marbled in green, cream and pink, and no two look the same. The pale parts cannot make food from light, so the green parts feed them.')
+for k in ['tree_9113212','pine3','tree_1208508','pine','tree_1628740','tree_1662762','tree_1662720','sakura_14950958','cactus1','cactus3']: rate(k,8,'your call')
+rate('tree_2036009',7,'now carries red rowan berries'); rate('tree7',7,'now carries dark mulberries'); rate('tree4',7,'red trunk, and now it carries strawberries')
+NEW11={
+ 'organpipe':(E,'Organ Pipe Cactus','Stenocereus thurberi','desert',0.8,'none','Sonoran Desert','Its flowers open only at night and are pollinated by bats.','pioneer',9),
+ 'pricklypear':('shrub','Prickly Pear','Opuntia ficus-indica','desert',0.55,'none','Mexico','Both the flat pads and the fruit are eaten. The fruit is called tuna in Mexico.','pioneer',9),
+ 'opuntia_austrina':('shrub','Florida Prickly Pear','Opuntia austrina','swamp',0.5,'none','Florida','Yes, Florida has cacti. This one lives on the dry, sandy spots between all the wet ones.','pioneer',9),
+ 'angelswings':('shrub',"Angel's Wings","Opuntia microdasys 'Albata'",'desert',0.5,'none','Mexico','The white form of the polka dot cactus. It looks fluffy, but the fluff is made of tiny hooked hairs that itch for days.','near:polkadotcactus',9),
+ 'polkadotcactus':('shrub','Polka Dot Cactus','Opuntia microdasys','desert',0.55,'none','Mexico','It has no big spines, only dots of tiny golden hairs. Each dot holds hundreds of them, so do not pet it.','common',9),
+ 'bonkerhedgehog':('shrub','Bonker Hedgehog Cactus','Echinocereus bonkerae','desert',0.42,'none','Arizona','A small cactus from the hills of Arizona. For a few days in spring it hides under huge magenta flowers.','shade',9),
+ 'desertgemopuntia':('shrub','Desert Gem Cactus',"Opuntia rufida 'Desert Gem'",'desert',0.42,'none','Texas and Mexico (a garden form)','A dwarf prickly pear that stays below your knee. It is happy in a pot for its whole life.','alone',9),
+ 'venusflytrap':('shrub','Venus Flytrap','Dionaea muscipula','swamp',0.42,'evergreen','North and South Carolina','It counts. A trap only snaps shut when something touches its hairs twice within about 20 seconds, so raindrops do not fool it.','pioneer',10),
+}
+for k,(role,name,sci,biome,size,leaf,native,blurb,eco,cert) in NEW11.items():
+  S[k]=(role,name,sci,biome,size,leaf,native,blurb); ECO[k]=eco; rate(k,cert,'named by your file')
+  if role=='shrub': SHRUB.add(k)
+NO_MISTLETOE|=set(NEW11)
+# more even biomes
+move('swamp','bitternut-hickory_7160227','honey-locust_7160090','poplar')
+move('orchard','tree_1662764','tree2','london','bush_7239985','cedar_7160241')
+move('forest','apple-tree_8709776','fruit-tree_5892753')
+# shrubs that were filed as trees
+for k,z in (('tree_3195842',0.62),('tree4',0.68),('pine-tree_1447903',0.6),('aloe',0.35)): SHRUB.add(k); v=list(S[k]); v[4]=z; S[k]=tuple(v)
+# pioneers: every biome has common ones, low plants among them where there is art
+RARE_OVR={}
+def pioneers(common,uncommon):
+  for k in common+uncommon: ECO[k]='pioneer'
+  for k in common: RARE_OVR[k]='common'
+pioneers(['bush_5892560','tree_3195842','birch','tree_2036009'],['ashtree','sassafras_7160239'])
+pioneers(['bush_7239985','tree4','tree2'],['tree_1662764','tree_3974447'])
+pioneers(['opuntia_austrina','venusflytrap','willow'],['cottonwood','poplar','honey-locust_7160090'])
+pioneers(['aloe','cactus2','pricklypear'],['organpipe'])
+pioneers(['savannah_5855077','flower_2595920'],['candelabra','eucalyptus','tree_1662746'])
+pioneers(['bamboo','tree_1662742'],['japaneselarch'])
+pioneers(['pine-tree_1447903','bush_9113299','tree_9113212','tree_1628740'],['pine_2069275','pine3'])
+pioneers(['banana','palm-tree_1861749'],['jacaranda_7160062'])
+ECO.update({'peach':'common','cactus1':'common','cactus3':'near:pricklypear','tree_1662762':'alone','pine_6248093':'alone','tree_1208508':'shade','pine':'shade'})
+FRUIT.pop('tree_3974447',None); FRUIT.pop('cactus3',None); FRUIT.update({'pricklypear':'Prickly pear','tree_2036009':'Rowan berry','tree4':'Strawberry tree fruit','cherry':None}); FRUIT.pop('cherry')
+WINTER_SKIP-={'pine3'}; WINTER_SKIP|={'pine3'}
+# colours through the year: ALT = the drawn sheet is kept for that season, FALL = how the leaves turn
+ALT={**{k:'autumn' for k in ('bitternut-hickory_7160227','honey-locust_7160090','tree_1662720','tree_1662753','tree_5415090','pine_2069275','tree_1662762')},
+     **{k:'spring' for k in ('cherry-blossom_7160065','sakura_14950958','jacaranda_7160062','peacock_7160193','tree_7284239','almond','wisteria_7160176')}}
+FALL={**{k:'gold' for k in ('tree_2036009','birch','poplar','tree_1662764','tree2','linden','tree_2880298','tree_3195842','tree3','ashtree','japaneselarch','pine3','tree_9113212','willow','cottonwood','tree7','london','walnut','tree_1662746','almond','tree_7284239')},
+      **{k:'rust' for k in ('oak','oak_7160149','tree_7239884','tree_7650988','tree_1662738','baobab_3974443','baobab_7160131','boab-tree_3519698','savannah_5855077','bottle_2424259','tree_9702660')}}
+KIND={'venusflytrap':'Carnivore'}
+WANT['forest']=[w for w in WANT['forest'] if w[0]!='Sugar Maple']; WANT['zen']=[w for w in WANT['zen'] if w[0]!='Ginkgo']

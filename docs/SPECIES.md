@@ -1,182 +1,167 @@
 # Species review
 
-**Certainty (1 to 10)** answers one question: does this drawing really show that species? It says nothing about the facts on the cards, which are about the real tree. 1 to 3 means the drawing is generic and the name is a placeholder.
+**Certainty (1 to 10)** answers one question: does this drawing really show that species? 8 with "your call" means you named it.
 
-## Temperate (21)
+**Rarity** sets the price (100, 300, 600, 1,000 sap). Every sap drop is worth a tenth of it.
 
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| London Plane | *Platanus × acerifolia* | 9 | patchy camouflage bark | `london` | anywhere |
-| Silver Birch | *Betula pendula* | 9 | named birch, and it has the pale trunk | `birch` | open ground |
-| Ancient Oak | *Quercus robur* | 8 | the original file says oak; huge hollow trunk | `oak_7160149` | from a very old English Oak |
-| Bitternut Hickory | *Carya cordiformis* | 8 | the original file names it; golden autumn crown fits hickory | `bitternut-hickory_7160227` | anywhere |
-| English Oak | *Quercus robur* | 8 | named oak; broad crown, stout hollow trunk | `oak` | anywhere |
-| Honey Locust | *Gleditsia triacanthos* | 8 | the original file names it | `honey-locust_7160090` | open ground |
-| Linden | *Tilia cordata* | 7 | named linden; the tidy dome with fanned branches suits it | `linden` | under a big tree |
-| Lombardy Poplar | *Populus nigra 'Italica'* | 7 | narrow column is the Lombardy poplar shape | `tree_1662764` | open ground |
-| Sassafras | *Sassafras albidum* | 7 | the original file names it; the drawing itself is generic | `sassafras_7160239` | open ground |
-| Boxwood Hedge | *Buxus sempervirens* | 6 | low clipped hedge | `bush_7239985` | anywhere |
-| Common Ash | *Fraxinus excelsior* | 6 | named ash; nothing in the drawing contradicts it | `ashtree` | open ground |
-| Black Poplar | *Populus nigra* | 5 | named poplar; the open crown fits black poplar better than the column of a Lombardy poplar | `poplar` | open ground |
-| Hazel | *Corylus avellana* | 4 | multi-stem habit fits hazel | `tree_3195842` | under a big tree |
-| Cherry Laurel | *Prunus laurocerasus* | 3 | glossy dark shrub | `bush_3974451` | under a big tree |
-| Copper Beech | *Fagus sylvatica f. purpurea* | 3 | red-purple crown | `tree_1662720` | very rare |
-| European Beech | *Fagus sylvatica* | 3 | generic broadleaf with knot-hole | `tree_7239884` | under a big tree |
-| Hawthorn | *Crataegus monogyna* | 3 | shrub with red berries | `bush_5892560` | open ground |
-| Hornbeam | *Carpinus betulus* | 2 | generic round crown | `tree_2880298` | under a big tree |
-| Horse Chestnut | *Aesculus hippocastanum* | 2 | hand-like branches suggested palmate leaves | `tree_1662738` | anywhere |
-| Sycamore Maple | *Acer pseudoplatanus* | 2 | was Linden; a generic broad dome with a wide trunk | `forest_9507676` | under a big tree |
-| Rowan | *Sorbus aucuparia* | 1 | generic young tree | `tree_2036009` | open ground |
+## Temperate (18)
 
-Suggested next: Sugar Maple, Holly, Magnolia, English Elm.
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Hawthorn (shrub) | *Crataegus monogyna* | common | pioneer, always first | 3 | shrub with red berries | `bush_5892560` |
+| Hazel (shrub) | *Corylus avellana* | common | pioneer, always first | 4 | multi-stem habit fits hazel | `tree_3195842` |
+| Rowan | *Sorbus aucuparia* | common | pioneer, always first | 7 | now carries red rowan berries | `tree_2036009` |
+| Silver Birch | *Betula pendula* | common | pioneer, always first | 9 | named birch, and it has the pale trunk | `birch` |
+| Common Ash | *Fraxinus excelsior* | uncommon | pioneer, always first | 6 | named ash; nothing in the drawing contradicts it | `ashtree` |
+| Sassafras | *Sassafras albidum* | uncommon | pioneer, always first | 7 | the original file names it; the drawing itself is generic | `sassafras_7160239` |
+| Apple Tree | *Malus domestica* | common | anywhere | 10 | apples | `apple-tree_8709776` |
+| English Elm | *Ulmus minor* | common | anywhere | 2 | guess; one big ball with two smaller ones, stout trunk | `tree3` |
+| English Oak | *Quercus robur* | common | anywhere | 8 | named oak; broad crown, stout hollow trunk | `oak` |
+| Horse Chestnut | *Aesculus hippocastanum* | common | anywhere | 2 | hand-like branches suggested palmate leaves | `tree_1662738` |
+| Sweet Cherry | *Prunus avium* | common | anywhere | 3 | generic red-fruited tree | `fruit-tree_5892753` |
+| Cherry Laurel (shrub) | *Prunus laurocerasus* | uncommon | under a big tree | 3 | glossy dark shrub | `bush_3974451` |
+| European Beech | *Fagus sylvatica* | uncommon | under a big tree | 3 | generic broadleaf with knot-hole | `tree_7239884` |
+| Hornbeam | *Carpinus betulus* | uncommon | under a big tree | 2 | generic round crown | `tree_2880298` |
+| Linden | *Tilia cordata* | uncommon | under a big tree | 7 | named linden; the tidy dome with fanned branches suits it | `linden` |
+| Sycamore Maple | *Acer pseudoplatanus* | uncommon | under a big tree | 2 | was Linden; a generic broad dome with a wide trunk | `forest_9507676` |
+| Ancient Oak | *Quercus robur* | legendary | from a very old English Oak | 8 | the original file says oak; huge hollow trunk | `oak_7160149` |
+| Sugar Maple | *Acer saccharum* | legendary | very rare | 8 | your call | `tree_1662720` |
 
-## Orchard (14)
+## Mediterranean (19)
 
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Apple Tree | *Malus domestica* | 10 | apples | `apple-tree_8709776` | anywhere |
-| Italian Cypress | *Cupressus sempervirens* | 9 | the original file names it, and the narrow flame shape is right | `cypress_7160172` | anywhere |
-| Orange Tree | *Citrus × sinensis* | 9 | round orange fruit | `orange` | anywhere |
-| Almond | *Prunus dulcis* | 8 | named almond; pink blossom on bare branches | `almond` | anywhere |
-| Olive | *Olea europaea* | 8 | the original file names it; leaning trunk fits | `olive_7160078` | anywhere |
-| Peach Tree | *Prunus persica* | 8 | your file name; same drawing as the old crabapple, which I removed | `peach` | open ground |
-| Walnut | *Juglans regia* | 8 | drawn as a walnut, nuts in the crown | `walnut` | lots of space |
-| Box Topiary | *Buxus sempervirens* | 7 | clearly a clipped box shape | `tree_1662760` | next to Cone Topiary |
-| Lemon Tree | *Citrus limon* | 7 | yellow fruit on a glossy evergreen crown | `lemon` | anywhere |
-| Stone Pine | *Pinus pinea* | 6 | flat umbrella crown fits stone pine (or an acacia) | `tree_3974447` | anywhere |
-| Cork Oak | *Quercus suber* | 5 | the original file says oak; the orange trunk looks like a freshly peeled cork oak | `oak_8340432` | anywhere |
-| Cone Topiary | *Taxus baccata* | 4 | conical clipped conifer; yew is the usual topiary plant | `pine-tree_5892747` | anywhere |
-| Sweet Cherry | *Prunus avium* | 3 | generic red-fruited tree | `fruit-tree_5892753` | anywhere |
-| Sweet Chestnut | *Castanea sativa* | 2 | generic crown with fanned branches | `tree_7650988` | anywhere |
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Boxwood Hedge (shrub) | *Buxus sempervirens* | common | pioneer, always first | 6 | low clipped hedge | `bush_7239985` |
+| Strawberry Tree (shrub) | *Arbutus unedo* | common | pioneer, always first | 7 | red trunk, and now it carries strawberries | `tree4` |
+| White Poplar | *Populus alba* | common | pioneer, always first | 2 | guess; the cool silvery green crown is the only clue | `tree2` |
+| Lombardy Poplar | *Populus nigra 'Italica'* | uncommon | pioneer, always first | 7 | narrow column is the Lombardy poplar shape | `tree_1662764` |
+| Stone Pine | *Pinus pinea* | uncommon | pioneer, always first | 6 | flat umbrella crown fits stone pine (or an acacia) | `tree_3974447` |
+| Almond | *Prunus dulcis* | common | anywhere | 8 | named almond; pink blossom on bare branches | `almond` |
+| Black Mulberry | *Morus nigra* | common | anywhere | 7 | now carries dark mulberries | `tree7` |
+| Cone Topiary (shrub) | *Taxus baccata* | common | anywhere | 4 | conical clipped conifer; yew is the usual topiary plant | `pine-tree_5892747` |
+| Cork Oak | *Quercus suber* | common | anywhere | 5 | the original file says oak; the orange trunk looks like a freshly peeled cork oak | `oak_8340432` |
+| Italian Cypress | *Cupressus sempervirens* | common | anywhere | 9 | the original file names it, and the narrow flame shape is right | `cypress_7160172_a` |
+| Lemon Tree | *Citrus limon* | common | anywhere | 7 | yellow fruit on a glossy evergreen crown | `lemon` |
+| London Plane | *Platanus × acerifolia* | common | anywhere | 9 | patchy camouflage bark | `london` |
+| Olive | *Olea europaea* | common | anywhere | 8 | the original file names it; leaning trunk fits | `olive_7160078` |
+| Orange Tree | *Citrus × sinensis* | common | anywhere | 9 | round orange fruit | `orange` |
+| Peach Tree | *Prunus persica* | common | anywhere | 8 | your file name; same drawing as the old crabapple, which I removed | `peach` |
+| Sweet Chestnut | *Castanea sativa* | common | anywhere | 2 | generic crown with fanned branches | `tree_7650988` |
+| Walnut | *Juglans regia* | uncommon | lots of space | 8 | drawn as a walnut, nuts in the crown | `walnut` |
+| Box Topiary (shrub) | *Buxus sempervirens* | rare | next to Cone Topiary | 7 | clearly a clipped box shape | `tree_1662760` |
+| Cedar of Lebanon | *Cedrus libani* | legendary | very rare | 5 | cedar for sure; Lebanon is a pick | `cedar_7160241` |
 
-Suggested next: Pear, Plum, Fig, Pomegranate, Avocado.
+## Swamp (10)
 
-## Swamp (5)
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Florida Prickly Pear (shrub) | *Opuntia austrina* | common | pioneer, always first | 9 | named by your file | `opuntia_austrina` |
+| Venus Flytrap (shrub) | *Dionaea muscipula* | common | pioneer, always first | 10 | named by your file | `venusflytrap` |
+| Weeping Willow | *Salix babylonica* | common | pioneer, always first | 9 | unmistakable weeping willow | `willow` |
+| Black Poplar | *Populus nigra* | uncommon | pioneer, always first | 5 | named poplar; the open crown fits black poplar better than the column of a Lombardy poplar | `poplar` |
+| Eastern Cottonwood | *Populus deltoides* | uncommon | pioneer, always first | 7 | white cotton tufts in the crown | `cottonwood` |
+| Honey Locust | *Gleditsia triacanthos* | uncommon | pioneer, always first | 8 | the original file names it | `honey-locust_7160090` |
+| Bitternut Hickory | *Carya cordiformis* | common | anywhere | 8 | the original file names it; golden autumn crown fits hickory | `bitternut-hickory_7160227` |
+| Southern Magnolia | *Magnolia grandiflora* | common | anywhere | 4 | guess; big overlapping glossy leaves and bare side twigs | `tree5` |
+| Red Mangrove | *Rhizophora mangle* | rare | in water | 9 | stilt roots, unmistakable | `mangrove` |
+| Money Tree | *Pachira aquatica* | legendary | very rare | 6 | drawn as a joke tree with coins; Pachira is the real plant called money tree | `moneytree` |
 
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Red Mangrove | *Rhizophora mangle* | 9 | stilt roots, unmistakable | `mangrove` | in water |
-| Weeping Willow | *Salix babylonica* | 9 | unmistakable weeping willow | `willow` | open ground |
-| Eastern Cottonwood | *Populus deltoides* | 7 | white cotton tufts in the crown | `cottonwood` | open ground |
-| Money Tree | *Pachira aquatica* | 6 | drawn as a joke tree with coins; Pachira is the real plant called money tree | `moneytree` | very rare |
-| Black Alder | *Alnus glutinosa* | 2 | conical broadleaf | `tree_1628740` | anywhere |
+## Desert (14)
 
-Suggested next: Bald Cypress, Nipa Palm, Cabbage Palm, Red Maple, Cattail.
-
-## Desert (8)
-
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Aloe Vera | *Aloe vera* | 9 | named and drawn as aloe | `aloe` | anywhere |
-| Joshua Tree | *Yucca brevifolia* | 9 | spiky rosettes on forked arms | `joshua` | lots of space |
-| Prickly Pear | *Opuntia ficus-indica* | 9 | flat spiny pads | `cactus3` | anywhere |
-| Saguaro | *Carnegiea gigantea* | 9 | classic saguaro with raised arms | `cactus_7160075` | under a big tree |
-| Barrel Cactus | *Ferocactus wislizeni* | 7 | round ribbed barrel with flowers on top | `cactus2` | anywhere |
-| Canary Island Date Palm | *Phoenix canariensis* | 5 | a palm with brown fruit; the ringed yellow trunk could also be a coconut palm | `palm-tree_874939` | anywhere |
-| Easter Lily Cactus | *Echinopsis oxygona* | 4 | ribbed column with offsets and a big pink flower | `cactus4` | under a big tree |
-| Organ Pipe Cactus | *Stenocereus thurberi* | 4 | columns with raised arms; flowers drawn yellow | `cactus1` | open ground |
-
-Suggested next: Dragon's Blood Tree, Palo Verde, Agave, Ocotillo, Desert Rose.
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Aloe Vera (shrub) | *Aloe vera* | common | pioneer, always first | 9 | named and drawn as aloe | `aloe` |
+| Barrel Cactus (shrub) | *Ferocactus wislizeni* | common | pioneer, always first | 7 | round ribbed barrel with flowers on top | `cactus2` |
+| Prickly Pear (shrub) | *Opuntia ficus-indica* | common | pioneer, always first | 9 | named by your file | `pricklypear` |
+| Organ Pipe Cactus | *Stenocereus thurberi* | uncommon | pioneer, always first | 9 | named by your file | `organpipe` |
+| Canary Island Date Palm | *Phoenix canariensis* | common | anywhere | 5 | a palm with brown fruit; the ringed yellow trunk could also be a coconut palm | `palm-tree_874939` |
+| Golden Tower | *Parodia leninghausii* | common | anywhere | 8 | your call | `cactus1` |
+| Polka Dot Cactus (shrub) | *Opuntia microdasys* | common | anywhere | 9 | named by your file | `polkadotcactus` |
+| Bonker Hedgehog Cactus (shrub) | *Echinocereus bonkerae* | uncommon | under a big tree | 9 | named by your file | `bonkerhedgehog` |
+| Desert Gem Cactus (shrub) | *Opuntia rufida 'Desert Gem'* | uncommon | lots of space | 9 | named by your file | `desertgemopuntia` |
+| Easter Lily Cactus (shrub) | *Echinopsis oxygona* | uncommon | under a big tree | 4 | ribbed column with offsets and a big pink flower | `cactus4` |
+| Joshua Tree | *Yucca brevifolia* | uncommon | lots of space | 9 | spiky rosettes on forked arms | `joshua` |
+| Saguaro | *Carnegiea gigantea* | uncommon | under a big tree | 9 | classic saguaro with raised arms | `cactus_7160075` |
+| Angel's Wings (shrub) | *Opuntia microdasys 'Albata'* | rare | next to Polka Dot Cactus | 9 | named by your file | `angelswings` |
+| Joseph's Coat Cactus (shrub) | *Opuntia monacantha* | rare | next to Prickly Pear | 8 | your call | `cactus3` |
 
 ## Savannah (10)
 
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Baobab | *Adansonia digitata* | 9 | the original file names it | `baobab_3974443` | very rare |
-| Boab | *Adansonia gregorii* | 9 | the original file names it; bottle-fat trunk | `boab-tree_3519698` | very rare |
-| Umbrella Thorn Acacia | *Vachellia tortilis* | 9 | flat-topped savanna acacia | `savannah_5855077` | anywhere |
-| Candelabra Tree | *Euphorbia candelabrum* | 8 | upright cactus-like arms on a trunk | `candelabra` | open ground |
-| Eucalyptus | *Eucalyptus camaldulensis* | 8 | named eucalyptus; pale smooth trunk. The river red gum is my pick of species | `eucalyptus` | open ground |
-| Bottle Tree | *Brachychiton rupestris* | 7 | file name + swollen trunk | `bottle_2424259` | anywhere |
-| Fever Tree | *Vachellia xanthophloea* | 7 | yellow trunk; your suggestion, and the bark colour backs it up | `tree_1662746` | open ground |
-| Giant Baobab | *Adansonia grandidieri* | 4 | baobab for sure; species is a guess | `baobab_7160131` | next to Baobab |
-| Mimosa (Silver Wattle) | *Acacia dealbata* | 4 | yellow pom-pom clusters suggest wattle | `flower_2595920` | open ground |
-| Sausage Tree | *Kigelia africana* | 4 | hanging fruit on long stalks | `tree_9702660` | anywhere |
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Mimosa (Silver Wattle) | *Acacia dealbata* | common | pioneer, always first | 4 | yellow pom-pom clusters suggest wattle | `flower_2595920` |
+| Umbrella Thorn Acacia | *Vachellia tortilis* | common | pioneer, always first | 9 | flat-topped savanna acacia | `savannah_5855077` |
+| Candelabra Tree | *Euphorbia candelabrum* | uncommon | pioneer, always first | 8 | upright cactus-like arms on a trunk | `candelabra` |
+| Eucalyptus | *Eucalyptus camaldulensis* | uncommon | pioneer, always first | 8 | named eucalyptus; pale smooth trunk. The river red gum is my pick of species | `eucalyptus` |
+| Fever Tree | *Vachellia xanthophloea* | uncommon | pioneer, always first | 7 | yellow trunk; your suggestion, and the bark colour backs it up | `tree_1662746` |
+| Bottle Tree | *Brachychiton rupestris* | common | anywhere | 7 | file name + swollen trunk | `bottle_2424259` |
+| Sausage Tree | *Kigelia africana* | common | anywhere | 4 | hanging fruit on long stalks | `tree_9702660` |
+| Giant Baobab | *Adansonia grandidieri* | rare | next to Baobab | 4 | baobab for sure; species is a guess | `baobab_7160131` |
+| Baobab | *Adansonia digitata* | legendary | very rare | 9 | the original file names it | `baobab_3974443` |
+| Boab | *Adansonia gregorii* | legendary | very rare | 9 | the original file names it; bottle-fat trunk | `boab-tree_3519698` |
 
-Suggested next: Marula, Whistling Thorn, African Tulip Tree.
+## Zen Garden (13)
 
-## Zen Garden (11)
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Japanese Black Pine | *Pinus thunbergii* | common | pioneer, always first | 6 | leaning cloud-shaped crown, typical black pine | `tree_1662742` |
+| Moso Bamboo | *Phyllostachys edulis* | common | pioneer, always first | 9 | clearly bamboo; Moso is the classic giant bamboo | `bamboo` |
+| Japanese Larch | *Larix kaempferi* | uncommon | pioneer, always first | 7 | named Japanese larch; reddish cones fit | `japaneselarch` |
+| Cherry Blossom | *Prunus serrulata* | common | anywhere | 10 | cherry blossom | `cherry-blossom_7160065` |
+| Persimmon | *Diospyros kaki* | common | anywhere | 3 | orange crown and fruit | `tree_5415090` |
+| Bonsai | *Ulmus parvifolia* | uncommon | under a big tree | 9 | a bonsai for sure; Chinese elm is my pick because it is the most common one | `bonsai` |
+| Camphor Tree | *Cinnamomum camphora* | uncommon | lots of space | 3 | guess; enormous trunk under a billowing crown, like the shrine trees of Japan | `tree6` |
+| Ginkgo | *Ginkgo biloba* | uncommon | lots of space | 8 | your call | `tree_1662762` |
+| Japanese Maple | *Acer palmatum* | uncommon | under a big tree | 7 | small red tree, almost certainly a Japanese maple | `tree_1662753` |
+| Niwaki Holly | *Ilex crenata* | uncommon | under a big tree | 2 | pom-pom pruning | `tree_877700` |
+| Cloud-pruned Pine | *Pinus parviflora* | rare | next to Japanese Black Pine | 4 | cloud-pad pruning | `tree_2676978` |
+| Japanese Mountain Cherry | *Prunus jamasakura* | rare | next to Cherry Blossom | 8 | your call | `sakura_14950958` |
+| Japanese Wisteria | *Wisteria floribunda* | rare | beside a host tree | 9 | the original file names it; hanging purple flowers | `wisteria_7160176` |
 
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Cherry Blossom | *Prunus serrulata* | 10 | cherry blossom | `cherry-blossom_7160065` | anywhere |
-| Bonsai | *Ulmus parvifolia* | 9 | a bonsai for sure; Chinese elm is my pick because it is the most common one | `bonsai` | under a big tree |
-| Japanese Wisteria | *Wisteria floribunda* | 9 | the original file names it; hanging purple flowers | `wisteria_7160176` | beside a host tree |
-| Moso Bamboo | *Phyllostachys edulis* | 9 | clearly bamboo; Moso is the classic giant bamboo | `bamboo` | open ground |
-| Japanese Larch | *Larix kaempferi* | 7 | named Japanese larch; reddish cones fit | `japaneselarch` | open ground |
-| Japanese Maple | *Acer palmatum* | 7 | small red tree, almost certainly a Japanese maple | `tree_1662753` | under a big tree |
-| Weeping Sakura | *Prunus × subhirtella 'Pendula'* | 7 | sakura for sure; weeping is a guess | `sakura_14950958` | next to Cherry Blossom |
-| Japanese Black Pine | *Pinus thunbergii* | 6 | leaning cloud-shaped crown, typical black pine | `tree_1662742` | open ground |
-| Cloud-pruned Pine | *Pinus parviflora* | 4 | cloud-pad pruning | `tree_2676978` | next to Japanese Black Pine |
-| Persimmon | *Diospyros kaki* | 3 | orange crown and fruit | `tree_5415090` | anywhere |
-| Niwaki Holly | *Ilex crenata* | 2 | pom-pom pruning | `tree_877700` | under a big tree |
+## Taiga (19)
 
-Suggested next: Ginkgo, Japanese Cedar, Plum Blossom, Camellia, Azalea.
-
-## Alpine (19)
-
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Giant Sequoia | *Sequoiadendron giganteum* | 8 | named sequoia; massive flared trunk with fire scars | `sequoia` | very rare |
-| Western Juniper | *Juniperus occidentalis* | 7 | named juniper; the twisted trunk points to an old mountain juniper | `juniper` | lots of space |
-| Balsam Fir | *Abies balsamea* | 6 | the original file names it, but the drawing looks more like a cone | `balsam-fir_7160072` | under a big tree |
-| Cedar of Lebanon | *Cedrus libani* | 5 | cedar for sure; Lebanon is a pick | `cedar_7160241` | very rare |
-| European Larch | *Larix decidua* | 5 | golden conifer = larch in autumn | `pine_2069275` | open ground |
-| Scots Pine | *Pinus sylvestris* | 4 | named pine; the warm orange trunk suits Scots pine | `pine` | anywhere |
-| Blue Spruce | *Picea pungens* | 3 | snowy spruce; blue spruce is a pick | `christmas-tree_2387196` | very rare |
-| Eastern White Pine | *Pinus strobus* | 3 | named pine; the blue-green colour is the only clue | `pine2` | under a big tree |
-| Mountain Pine | *Pinus mugo* | 3 | generic pine | `pine-tree_1447903` | open ground |
-| Nordmann Fir | *Abies nordmanniana* | 3 | decorated fir; species unknown | `christmas-tree_1301856` | anywhere |
-| Norway Spruce | *Picea abies* | 3 | generic spruce shape | `tree_1208508` | anywhere |
-| Snowberry | *Symphoricarpos albus* | 3 | snowy shrub | `bush_9113299` | under a big tree |
-| Subalpine Fir | *Abies lasiocarpa* | 3 | narrow snowy spire | `tree_9113200` | anywhere |
-| Swiss Stone Pine | *Pinus cembra* | 3 | was Common Juniper; dense and rounded like a young stone pine | `pine_6248093` | open ground |
-| Bristlecone Pine | *Pinus longaeva* | 2 | named pine; brown, squat and snow-capped, so I went for the high desert mountain pine | `pine3` | lots of space |
-| Douglas Fir | *Pseudotsuga menziesii* | 2 | generic fir shape | `tree_4881633` | anywhere |
-| White Fir | *Abies concolor* | 2 | was Scots Pine; pale blue tips are the only clue | `pine-tree_3632765` | under a big tree |
-| Mountain Birch | *Betula pubescens subsp. tortuosa* | 1 | snowy tree with an orange trunk, so birch is unlikely | `tree_9113212` | open ground |
-| Whitebeam | *Sorbus aria* | 1 | pure guess | `tree_6248040` | anywhere |
-
-Suggested next: Quaking Aspen, Monkey Puzzle, Alpine Rose.
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Grey Alder | *Alnus incana* | common | pioneer, always first | 8 | your call | `tree_9113212` |
+| Mountain Pine (shrub) | *Pinus mugo* | common | pioneer, always first | 3 | generic pine | `pine-tree_1447903` |
+| Scots Pine | *Pinus sylvestris* | common | pioneer, always first | 8 | your call | `tree_1628740` |
+| Snowberry (shrub) | *Symphoricarpos albus* | common | pioneer, always first | 3 | snowy shrub | `bush_9113299` |
+| European Larch | *Larix decidua* | uncommon | pioneer, always first | 5 | golden conifer = larch in autumn | `pine_2069275` |
+| Tamarack Larch | *Larix laricina* | uncommon | pioneer, always first | 8 | your call | `pine3` |
+| Douglas Fir | *Pseudotsuga menziesii* | common | anywhere | 2 | generic fir shape | `tree_4881633` |
+| Nordmann Fir | *Abies nordmanniana* | common | anywhere | 3 | decorated fir; species unknown | `christmas-tree_1301856` |
+| Subalpine Fir | *Abies lasiocarpa* | common | anywhere | 3 | narrow snowy spire | `tree_9113200` |
+| Whitebeam | *Sorbus aria* | common | anywhere | 1 | pure guess | `tree_6248040` |
+| Balsam Fir | *Abies balsamea* | uncommon | under a big tree | 6 | the original file names it, but the drawing looks more like a cone | `balsam-fir_7160072` |
+| Eastern White Pine | *Pinus strobus* | uncommon | under a big tree | 3 | named pine; the blue-green colour is the only clue | `pine2` |
+| Norway Spruce | *Picea abies* | uncommon | under a big tree | 8 | your call | `pine` |
+| Siberian Fir | *Abies sibirica* | uncommon | under a big tree | 8 | your call | `tree_1208508` |
+| Swiss Stone Pine | *Pinus cembra* | uncommon | lots of space | 3 | was Common Juniper; dense and rounded like a young stone pine | `pine_6248093` |
+| Western Juniper | *Juniperus occidentalis* | uncommon | lots of space | 7 | named juniper; the twisted trunk points to an old mountain juniper | `juniper` |
+| White Fir | *Abies concolor* | uncommon | under a big tree | 2 | was Scots Pine; pale blue tips are the only clue | `pine-tree_3632765` |
+| Blue Spruce | *Picea pungens* | legendary | very rare | 3 | snowy spruce; blue spruce is a pick | `christmas-tree_2387196` |
+| Giant Sequoia | *Sequoiadendron giganteum* | legendary | very rare | 8 | named sequoia; massive flared trunk with fire scars | `sequoia` |
 
 ## Tropical (11)
 
-| Tree | Latin | Certainty | Why | File | Sprouts |
-|---|---|---|---|---|---|
-| Banana Plant | *Musa acuminata* | 10 | named banana, and bananas are drawn | `banana` | anywhere |
-| Mango | *Mangifera indica* | 10 | mangoes | `mango_7160095` | anywhere |
-| Banyan | *Ficus benghalensis* | 9 | the original file names it; hanging aerial roots | `banyan_7160245` | very rare |
-| Cacao | *Theobroma cacao* | 9 | pods growing from the trunk | `cacao` | under a big tree |
-| Jacaranda | *Jacaranda mimosifolia* | 9 | the original file names it; purple crown | `jacaranda_7160062` | anywhere |
-| Coconut Palm | *Cocos nucifera* | 8 | brown nuts at the crown | `palm-tree_1861749` | anywhere |
-| Plantain | *Musa × paradisiaca* | 8 | your call; green stem and big bunch fit | `tree_1662722` | next to Banana Plant |
-| Flame Tree | *Delonix regia* | 6 | "peacock flower" is a name used for both Delonix regia and Caesalpinia pulcherrima | `peacock_7160193` | anywhere |
-| Frangipani | *Plumeria rubra* | 5 | 5-petal flowers with yellow centres | `tree_7284239` | anywhere |
-| Strangler Fig | *Ficus aurea* | 4 | hanging roots and a wrapped trunk | `tree_3195838` | beside a host tree |
-| Tropical Almond | *Terminalia catappa* | 2 | yellow tiers; the pagoda shape is the only clue | `tree_1662762` | open ground |
+| Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
+|---|---|---|---|---|---|---|
+| Banana Plant | *Musa acuminata* | common | pioneer, always first | 10 | named banana, and bananas are drawn | `banana` |
+| Coconut Palm | *Cocos nucifera* | common | pioneer, always first | 8 | brown nuts at the crown | `palm-tree_1861749` |
+| Jacaranda | *Jacaranda mimosifolia* | uncommon | pioneer, always first | 9 | the original file names it; purple crown | `jacaranda_7160062` |
+| Flame Tree | *Delonix regia* | common | anywhere | 6 | "peacock flower" is a name used for both Delonix regia and Caesalpinia pulcherrima | `peacock_7160193` |
+| Frangipani | *Plumeria rubra* | common | anywhere | 5 | 5-petal flowers with yellow centres | `tree_7284239` |
+| Mango | *Mangifera indica* | common | anywhere | 10 | mangoes | `mango_7160095` |
+| Cacao | *Theobroma cacao* | uncommon | under a big tree | 9 | pods growing from the trunk | `cacao` |
+| Chinese Banyan | *Ficus microcarpa* | uncommon | under a big tree | 5 | guess; wide layered crown with strands hanging down on both sides | `tree1` |
+| Plantain | *Musa × paradisiaca* | rare | next to Banana Plant | 8 | your call; green stem and big bunch fit | `tree_1662722` |
+| Strangler Fig | *Ficus aurea* | rare | beside a host tree | 4 | hanging roots and a wrapped trunk | `tree_3195838` |
+| Banyan | *Ficus benghalensis* | legendary | very rare | 9 | the original file names it; hanging aerial roots | `banyan_7160245` |
 
-Suggested next: Papaya, Kapok, Rubber Tree, Rainbow Eucalyptus, Traveller's Palm, Durian.
-
-Suggested shrubs: Fern, Blackberry, Heather, Lavender.
-
-## Added in round 9 by best guess
-
-Review them in the asset lab with "least certain first".
-
-| Tree | Latin | Certainty | Why | File | Biome |
-|---|---|---|---|---|---|
-| Chinese Banyan | *Ficus microcarpa* | 5 | guess; wide layered crown with strands hanging down on both sides | `tree1` | tropical |
-| White Poplar | *Populus alba* | 2 | guess; the cool silvery green crown is the only clue | `tree2` | forest |
-| English Elm | *Ulmus minor* | 2 | guess; one big ball with two smaller ones, stout trunk | `tree3` | forest |
-| Strawberry Tree | *Arbutus unedo* | 3 | guess; the smooth red trunk is the only real clue | `tree4` | orchard |
-| Southern Magnolia | *Magnolia grandiflora* | 4 | guess; big overlapping glossy leaves and bare side twigs | `tree5` | swamp |
-| Camphor Tree | *Cinnamomum camphora* | 3 | guess; enormous trunk under a billowing crown, like the shrine trees of Japan | `tree6` | zen |
-| Black Mulberry | *Morus nigra* | 1 | pure guess; generic round crown on a reddish trunk | `tree7` | orchard |
-
-## Changed in this round
-
-- `tree_7803795` and `walnut` show the same tree: domed crown behind, two scalloped lobes in front with the same branch lines, three stubby limbs. Only the nuts are missing. Moved to `assets/unused`; it could return as the walnut without nuts once fruit exists.
-- `peach` and `apple_7160198` (Crabapple) are pixel for pixel the same drawing. Peach stays, Crabapple moved to `assets/unused`.
-- `oak`, `ashtree`, `linden`, `juniper` and `pine` took over English Oak, Common Ash, Linden, Juniper and Scots Pine. The old sprites became Cork Oak (`oak_8340432`), Sycamore Maple (`forest_9507676`), Swiss Stone Pine (`pine_6248093`) and White Fir (`pine-tree_3632765`).
-- `tree_1662746` is the Fever Tree. *Acacia xanthophloea* is its older Latin name.
-- `tree_1662722` is the Plantain; `banana` is the new Banana Plant.
+## Changed in round 11
+- **Renamed by you:** Grey Alder, Tamarack Larch, Siberian Fir, Norway Spruce, Scots Pine, Ginkgo, Sugar Maple, Japanese Mountain Cherry, Golden Tower, Joseph's Coat Cactus.
+- **New:** Organ Pipe, Prickly Pear, Florida Prickly Pear, Angel's Wings, Polka Dot, Bonker Hedgehog, Desert Gem, Venus Flytrap. Angel's Wings and Polka Dot are two forms of the same species.
+- **Moved to Swamp:** Bitternut Hickory, Honey Locust, Black Poplar.
+- **Moved to Mediterranean:** Lombardy Poplar, White Poplar, London Plane, Boxwood Hedge, Cedar of Lebanon.
+- **Moved to Temperate:** Apple Tree, Sweet Cherry.
+- **No low pioneers yet:** Savannah, Zen Garden and Tropical have no shrub art, so a tree comes first there.

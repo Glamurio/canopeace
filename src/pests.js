@@ -242,7 +242,7 @@ export function createPlagues(G) {
     const { H } = G.size(), hit = under(x, y, GRIP * H + 8)
     puffs.push({ x, y, t: 0, k: 'swat', hit: hit.length > 0 })
     G.play(hit.length ? 'pest.bonk' : 'pest.miss', hit.length ? 0.7 : 0.35, 40)
-    for (const p of hit) { p.hurt = 0.14; if (--p.hp <= 0) die(p); else if (p.k === 'locust' || p.k === 'moth') { if (p.st === 'on') p.sit = 0.6; p.vx += rand(-1, 1) * H * 0.7; p.vy -= H * 0.4 } }
+    for (const p of hit) { p.hurt = 0.14; if ((p.hp -= G.grip()) <= 0) die(p); else if (p.k === 'locust' || p.k === 'moth') { if (p.st === 'on') p.sit = 0.6; p.vx += rand(-1, 1) * H * 0.7; p.vy -= H * 0.4 } }
   }
   function strike(p, n) { p.hurt = 0.14; if ((p.hp -= n) <= 0 && p.st !== 'die') die(p) }
   function spray(x, y) {

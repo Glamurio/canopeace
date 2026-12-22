@@ -2,7 +2,7 @@
 // so outline weight stays constant on any aspect ratio.
 export const BIOMES = {
   forest:   { label: 'Temperate',     icon: 'forest_789442',    hills: ['#c4e9b0', '#a9df92'], grass: '#9cda82', soil: ['#b37764', '#a16b5a'], pebble: '#d7aa8b', shape: 'rolling', seed: 50 },
-  orchard:  { label: 'Orchard',    icon: 'forest_11145567',  hills: ['#dcefb0', '#c3e39a'], grass: '#b5dd7a', soil: ['#c08a62', '#ad7a55'], pebble: '#e2bb93', shape: 'rows', seed: 80 },
+  orchard:  { label: 'Mediterranean', icon: 'forest_11145567',  hills: ['#dcefb0', '#c3e39a'], grass: '#b5dd7a', soil: ['#c08a62', '#ad7a55'], pebble: '#e2bb93', shape: 'rows', seed: 80 },
   swamp:    { label: 'Swamp',      icon: 'swamp',            hills: ['#b9dcb4', '#9cca9a'], grass: '#7fbf86', soil: ['#7d6a52', '#6c5b46'], pebble: '#a8977b', shape: 'swamp', seed: 100 },
   desert:   { label: 'Desert',     icon: 'oasis_5808378',    hills: ['#f6dfa6', '#efcd86'], grass: '#e8c06e', soil: ['#e0a96a', '#d39a5c'], pebble: '#f3cf95', shape: 'dunes', seed: 110 },
   savannah: { label: 'Savannah',   icon: 'savannah',         hills: ['#f3e3a8', '#e6cf86'], grass: '#e2c25e', soil: ['#c9825a', '#b8724d'], pebble: '#e3b48f', shape: 'savanna', seed: 130 },
