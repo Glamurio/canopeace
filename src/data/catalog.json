@@ -51,7 +51,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 13,
+  "rank": 15,
   "perch": {
    "trunk": [
     272,
@@ -120,9 +120,8 @@
   "certaintyWhy": "the original file says oak; huge hollow trunk",
   "eco": "age:oak",
   "rarity": "legendary",
-  "fall": "rust",
   "price": 1000,
-  "rank": 17,
+  "rank": 19,
   "perch": {
    "trunk": [
     290,
@@ -187,37 +186,16 @@
    242,
    73.5
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 258.0,
-     "cy": 363.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     4.03
-    ]
-   ],
-   "mist": [
-    160,
-    189,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "the original file names it; golden autumn crown fits hickory",
   "eco": "common",
   "rarity": "common",
-  "alt": "autumn",
   "price": 100,
-  "rank": 6,
+  "rank": 11,
   "perch": {
    "trunk": [
-    256,
-    445
+    259,
+    358
    ],
    "crown": [
     444,
@@ -278,36 +256,16 @@
    242,
    73.4
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 258.0,
-     "cy": 433.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.07
-    ]
-   ],
-   "mist": [
-    161,
-    312,
-    14
-   ]
-  },
   "certainty": 7,
   "certaintyWhy": "the original file names it; the drawing itself is generic",
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 5,
+  "rank": 6,
   "perch": {
    "trunk": [
     256,
-    467
+    403
    ],
    "crown": [
     390,
@@ -368,37 +326,16 @@
    168,
    67.1
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 253.0,
-     "cy": 406.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.83
-    ]
-   ],
-   "mist": [
-    156,
-    165,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "the original file names it",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "alt": "autumn",
   "price": 300,
-  "rank": 4,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
-    324
+    358
    ],
    "crown": [
     462,
@@ -459,37 +396,16 @@
    143,
    72.4
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 257.0,
-     "cy": 406.0,
-     "eyeSpan": 65.51318359375
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.83
-    ]
-   ],
-   "mist": [
-    199,
-    264,
-    14
-   ]
-  },
   "certainty": 2,
   "certaintyWhy": "generic round crown",
   "eco": "shade",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 7,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
-    467
+    376
    ],
    "crown": [
     468,
@@ -555,7 +471,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 16,
+  "rank": 18,
   "perch": {
    "trunk": [
     270,
@@ -620,37 +536,16 @@
    235,
    69.1
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 224.0,
-     "cy": 415.0,
-     "eyeSpan": 52.30078125
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.58
-    ]
-   ],
-   "mist": [
-    259,
-    127,
-    14
-   ]
-  },
   "certainty": 3,
   "certaintyWhy": "generic broadleaf with knot-hole",
   "eco": "shade",
   "rarity": "uncommon",
-  "fall": "rust",
   "price": 300,
-  "rank": 11,
+  "rank": 14,
   "perch": {
    "trunk": [
-    250,
-    332
+    251,
+    358
    ],
    "crown": [
     438,
@@ -711,31 +606,10 @@
    221,
    94.5
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 257.0,
-     "cy": 411.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.69
-    ]
-   ],
-   "mist": [
-    87,
-    214,
-    14
-   ]
-  },
   "certainty": 4,
   "certaintyWhy": "multi-stem habit fits hazel",
   "eco": "pioneer",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
   "rank": 2
  },
@@ -786,37 +660,16 @@
    114,
    110.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 256.0,
-     "cy": 316.0,
-     "eyeSpan": 106.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     5.35
-    ]
-   ],
-   "mist": [
-    218,
-    84,
-    14
-   ]
-  },
   "certainty": 2,
   "certaintyWhy": "hand-like branches suggested palmate leaves",
   "eco": "common",
   "rarity": "common",
-  "fall": "rust",
   "price": 100,
-  "rank": 12,
+  "rank": 15,
   "perch": {
    "trunk": [
     256,
-    431
+    411
    ],
    "crown": [
     450,
@@ -833,13 +686,13 @@
  {
   "id": "tree_1662720",
   "role": "entity",
-  "name": "Sugar Maple",
-  "sci": "Acer saccharum",
-  "biome": "forest",
+  "name": "Red Maple",
+  "sci": "Acer rubrum",
+  "biome": "swamp",
   "size": 1.0,
   "leaf": "deciduous",
   "native": "Eastern North America",
-  "blurb": "Its spring sap is boiled into maple syrup. It takes about 40 litres of sap to make one litre of syrup.",
+  "blurb": "Also called swamp maple, because it does not mind wet feet. Something on it is red all year. First the flowers, then the seeds, the leaf stalks and at last the leaves.",
   "faces": [
    {
     "cx": 256.5,
@@ -879,11 +732,10 @@
   ],
   "certainty": 8,
   "certaintyWhy": "your call",
-  "eco": "rare",
-  "rarity": "legendary",
-  "alt": "autumn",
-  "price": 1000,
-  "rank": 14,
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 15,
   "perch": {
    "trunk": [
     256,
@@ -954,7 +806,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 11,
+  "rank": 9,
   "perch": {
    "trunk": [
     256,
@@ -1023,9 +875,8 @@
   "certaintyWhy": "narrow column is the Lombardy poplar shape",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 18,
+  "rank": 20,
   "perch": {
    "trunk": [
     256,
@@ -1091,26 +942,6 @@
    253,
    62.5
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 253.0,
-     "cy": 292.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     6.02
-    ]
-   ],
-   "mist": [
-    186,
-    168,
-    14
-   ]
-  },
   "certainty": 7,
   "certaintyWhy": "now carries red rowan berries",
   "eco": "pioneer",
@@ -1120,7 +951,7 @@
   "perch": {
    "trunk": [
     256,
-    374
+    358
    ],
    "crown": [
     426,
@@ -1132,8 +963,7 @@
     234,
     512
    ]
-  },
-  "fall": "gold"
+  }
  },
  {
   "id": "bush_3974451",
@@ -1345,26 +1175,6 @@
    156,
    141.4
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 256.0,
-     "cy": 409.0,
-     "eyeSpan": 117.7
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.74
-    ]
-   ],
-   "mist": [
-    180,
-    183,
-    14
-   ]
-  },
   "certainty": 10,
   "certaintyWhy": "apples",
   "eco": "common",
@@ -1436,36 +1246,16 @@
    54,
    73.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 255.0,
-     "cy": 412.0,
-     "eyeSpan": 59.08838653564453
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.66
-    ]
-   ],
-   "mist": [
-    145,
-    279,
-    14
-   ]
-  },
   "certainty": 3,
   "certaintyWhy": "generic red-fruited tree",
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6,
+  "rank": 7,
   "perch": {
    "trunk": [
     256,
-    467
+    394
    ],
    "crown": [
     450,
@@ -1607,37 +1397,16 @@
    240,
    75.3
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 304.0,
-     "cy": 313.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     5.43
-    ]
-   ],
-   "mist": [
-    67,
-    166,
-    14
-   ]
-  },
   "certainty": 2,
   "certaintyWhy": "generic crown with fanned branches",
   "eco": "common",
   "rarity": "common",
-  "fall": "rust",
   "price": 100,
-  "rank": 16,
+  "rank": 18,
   "perch": {
    "trunk": [
     256,
-    381
+    358
    ],
    "crown": [
     450,
@@ -1704,7 +1473,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 10,
+  "rank": 12,
   "perch": {
    "trunk": [
     255,
@@ -1775,7 +1544,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 15,
+  "rank": 17,
   "perch": {
    "trunk": [
     256,
@@ -1948,7 +1717,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 11,
+  "rank": 13,
   "perch": {
    "trunk": [
     282,
@@ -1971,7 +1740,7 @@
   "role": "entity",
   "name": "Canary Island Date Palm",
   "sci": "Phoenix canariensis",
-  "biome": "desert",
+  "biome": "orchard",
   "size": 0.9,
   "leaf": "evergreen",
   "native": "Canary Islands",
@@ -2014,7 +1783,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 12,
+  "rank": 10,
   "perch": {
    "trunk": [
     256,
@@ -2083,9 +1852,8 @@
   "certaintyWhy": "file name + swollen trunk",
   "eco": "common",
   "rarity": "common",
-  "fall": "rust",
   "price": 100,
-  "rank": 0,
+  "rank": 2,
   "perch": {
    "trunk": [
     252,
@@ -2155,9 +1923,8 @@
   "certaintyWhy": "the original file names it",
   "eco": "rare",
   "rarity": "legendary",
-  "fall": "rust",
   "price": 1000,
-  "rank": 4,
+  "rank": 5,
   "perch": {
    "trunk": [
     248,
@@ -2227,9 +1994,8 @@
   "certaintyWhy": "baobab for sure; species is a guess",
   "eco": "near:baobab_3974443",
   "rarity": "rare",
-  "fall": "rust",
   "price": 600,
-  "rank": 9,
+  "rank": 11,
   "perch": {
    "trunk": [
     256,
@@ -2298,9 +2064,8 @@
   "certaintyWhy": "the original file names it; bottle-fat trunk",
   "eco": "rare",
   "rarity": "legendary",
-  "fall": "rust",
   "price": 1000,
-  "rank": 2,
+  "rank": 3,
   "perch": {
    "trunk": [
     292,
@@ -2369,9 +2134,8 @@
   "certaintyWhy": "flat-topped savanna acacia",
   "eco": "pioneer",
   "rarity": "common",
-  "fall": "rust",
   "price": 100,
-  "rank": 7,
+  "rank": 9,
   "perch": {
    "trunk": [
     321,
@@ -2394,7 +2158,7 @@
   "role": "entity",
   "name": "Mimosa (Silver Wattle)",
   "sci": "Acacia dealbata",
-  "biome": "savannah",
+  "biome": "orchard",
   "size": 0.9,
   "leaf": "evergreen",
   "native": "Southeastern Australia",
@@ -2441,7 +2205,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 1,
+  "rank": 11,
   "perch": {
    "trunk": [
     252,
@@ -2506,37 +2270,17 @@
    222,
    93.5
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 254.0,
-     "cy": 393.0,
-     "eyeSpan": 57.08838653564453
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     3.19
-    ]
-   ],
-   "mist": [
-    181,
-    190,
-    14
-   ]
-  },
   "certainty": 10,
   "certaintyWhy": "cherry blossom",
   "eco": "common",
   "rarity": "common",
   "alt": "spring",
   "price": 100,
-  "rank": 6,
+  "rank": 7,
   "perch": {
    "trunk": [
     256,
-    304
+    358
    ],
    "crown": [
     456,
@@ -2597,37 +2341,17 @@
    244,
    71.7
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 303.0,
-     "cy": 433.0,
-     "eyeSpan": 55.968994140625
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.07
-    ]
-   ],
-   "mist": [
-    86,
-    169,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "your call",
   "eco": "near:cherry-blossom_7160065",
   "rarity": "rare",
   "alt": "spring",
   "price": 600,
-  "rank": 10,
+  "rank": 12,
   "perch": {
    "trunk": [
-    260,
-    353
+    262,
+    358
    ],
    "crown": [
     468,
@@ -2694,7 +2418,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 4,
+  "rank": 5,
   "perch": {
    "trunk": [
     231,
@@ -2759,37 +2483,16 @@
    180,
    67.5
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 264.0,
-     "cy": 422.0,
-     "eyeSpan": 79.05738067626953
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.35
-    ]
-   ],
-   "mist": [
-    119,
-    170,
-    14
-   ]
-  },
   "certainty": 7,
   "certaintyWhy": "small red tree, almost certainly a Japanese maple",
   "eco": "shade",
   "rarity": "uncommon",
-  "alt": "autumn",
   "price": 300,
-  "rank": 1,
+  "rank": 2,
   "perch": {
    "trunk": [
-    191,
-    301
+    286,
+    359
    ],
    "crown": [
     468,
@@ -2856,7 +2559,7 @@
   "eco": "near:tree_1662742",
   "rarity": "rare",
   "price": 600,
-  "rank": 3,
+  "rank": 4,
   "perch": {
    "trunk": [
     256,
@@ -2927,7 +2630,7 @@
   "rarity": "rare",
   "alt": "spring",
   "price": 600,
-  "rank": 5,
+  "rank": 6,
   "perch": {
    "trunk": [
     256,
@@ -2997,7 +2700,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 2,
+  "rank": 3,
   "perch": {
    "trunk": [
     252,
@@ -3063,37 +2766,16 @@
    234,
    81.9
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 250.0,
-     "cy": 337.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     4.76
-    ]
-   ],
-   "mist": [
-    196,
-    157,
-    14
-   ]
-  },
   "certainty": 3,
   "certaintyWhy": "orange crown and fruit",
   "eco": "common",
   "rarity": "common",
-  "alt": "autumn",
   "price": 100,
-  "rank": 8,
+  "rank": 9,
   "perch": {
    "trunk": [
     256,
-    419
+    358
    ],
    "crown": [
     468,
@@ -3160,7 +2842,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 9,
+  "rank": 7,
   "perch": {
    "trunk": [
     256,
@@ -3231,7 +2913,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 17,
+  "rank": 19,
   "perch": {
    "trunk": [
     256,
@@ -3254,7 +2936,7 @@
   "role": "entity",
   "name": "Nordmann Fir",
   "sci": "Abies nordmanniana",
-  "biome": "alpine",
+  "biome": "forest",
   "size": 0.9,
   "leaf": "evergreen",
   "native": "Caucasus mountains",
@@ -3302,7 +2984,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7,
+  "rank": 9,
   "perch": {
    "trunk": [
     256,
@@ -3373,7 +3055,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 10,
+  "rank": 8,
   "perch": {
    "trunk": [
     248,
@@ -3499,7 +3181,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 15,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
@@ -3569,22 +3251,21 @@
   "certaintyWhy": "golden conifer = larch in autumn",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "alt": "autumn",
   "price": 300,
-  "rank": 13,
+  "rank": 11,
   "perch": {
    "trunk": [
     256,
-    421
+    453
    ],
    "crown": [
     312,
     90
    ],
    "bark": [
-    188,
-    324,
-    322,
+    218,
+    293,
+    433,
     512
    ]
   }
@@ -3713,7 +3394,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 16,
+  "rank": 14,
   "perch": {
    "trunk": [
     256,
@@ -3784,7 +3465,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 17,
+  "rank": 15,
   "perch": {
    "trunk": [
     256,
@@ -3855,7 +3536,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8,
+  "rank": 6,
   "perch": {
    "trunk": [
     256,
@@ -3920,31 +3601,10 @@
    150,
    148.4
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 240.0,
-     "cy": 401.0,
-     "eyeSpan": 125.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.97
-    ]
-   ],
-   "mist": [
-    170,
-    89,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "your call",
   "eco": "pioneer",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
   "rank": 3,
   "perch": {
@@ -3969,7 +3629,7 @@
   "role": "entity",
   "name": "Whitebeam",
   "sci": "Sorbus aria",
-  "biome": "alpine",
+  "biome": "forest",
   "size": 0.8,
   "leaf": "deciduous",
   "native": "European mountains",
@@ -4011,36 +3671,16 @@
    77,
    76.1
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 234.0,
-     "cy": 375.0,
-     "eyeSpan": 56.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     3.7
-    ]
-   ],
-   "mist": [
-    235,
-    205,
-    14
-   ]
-  },
   "certainty": 1,
   "certaintyWhy": "pure guess",
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 4,
+  "rank": 5,
   "perch": {
    "trunk": [
     234,
-    463
+    359
    ],
    "crown": [
     432,
@@ -4160,7 +3800,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 10,
+  "rank": 15,
   "perch": {
    "trunk": [
     256,
@@ -4231,7 +3871,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7,
+  "rank": 11,
   "perch": {
    "trunk": [
     256,
@@ -4297,7 +3937,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 5,
+  "rank": 9,
   "perch": {
    "trunk": [
     256,
@@ -4363,7 +4003,7 @@
   "eco": "near:banana",
   "rarity": "rare",
   "price": 600,
-  "rank": 3,
+  "rank": 5,
   "perch": {
    "trunk": [
     256,
@@ -4434,7 +4074,7 @@
   "rarity": "uncommon",
   "alt": "spring",
   "price": 300,
-  "rank": 4,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
@@ -4505,7 +4145,7 @@
   "rarity": "common",
   "alt": "spring",
   "price": 100,
-  "rank": 6,
+  "rank": 10,
   "perch": {
    "trunk": [
     256,
@@ -4575,7 +4215,7 @@
   "eco": "host",
   "rarity": "rare",
   "price": 600,
-  "rank": 8,
+  "rank": 12,
   "perch": {
    "trunk": [
     256,
@@ -4645,9 +4285,8 @@
   "certaintyWhy": "hanging fruit on long stalks",
   "eco": "common",
   "rarity": "common",
-  "fall": "rust",
   "price": 100,
-  "rank": 6,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
@@ -4717,9 +4356,8 @@
   "eco": "common",
   "rarity": "common",
   "alt": "spring",
-  "fall": "gold",
   "price": 100,
-  "rank": 2,
+  "rank": 4,
   "perch": {
    "trunk": [
     262,
@@ -4784,37 +4422,16 @@
    157,
    59.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 257,
-     "cy": 398,
-     "eyeSpan": 58
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     3.05
-    ]
-   ],
-   "mist": [
-    340,
-    134,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "your call",
   "eco": "alone",
   "rarity": "uncommon",
-  "alt": "autumn",
   "price": 300,
-  "rank": 11,
+  "rank": 13,
   "perch": {
    "trunk": [
-    256,
-    467
+    259,
+    452
    ],
    "crown": [
     324,
@@ -4875,37 +4492,16 @@
    132,
    134.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 255.0,
-     "cy": 328.0,
-     "eyeSpan": 87.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     5.04
-    ]
-   ],
-   "mist": [
-    208,
-    147,
-    14
-   ]
-  },
   "certainty": 9,
   "certaintyWhy": "unmistakable weeping willow",
   "eco": "pioneer",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
-  "rank": 9,
+  "rank": 16,
   "perch": {
    "trunk": [
     256,
-    433
+    430
    ],
    "crown": [
     438,
@@ -4966,7 +4562,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 7,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
@@ -5080,33 +4676,12 @@
    161,
    152.3
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 262.0,
-     "cy": 374.0,
-     "eyeSpan": 82.4
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     3.72
-    ]
-   ],
-   "mist": [
-    204,
-    154,
-    14
-   ]
-  },
   "certainty": 9,
   "certaintyWhy": "patchy camouflage bark",
   "eco": "common",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
-  "rank": 14,
+  "rank": 16,
   "perch": {
    "trunk": [
     256,
@@ -5172,37 +4747,16 @@
    231,
    85.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 256.0,
-     "cy": 429.0,
-     "eyeSpan": 66.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.18
-    ]
-   ],
-   "mist": [
-    202,
-    159,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "drawn as a walnut, nuts in the crown",
   "eco": "alone",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 11,
+  "rank": 13,
   "perch": {
    "trunk": [
     248,
-    336
+    358
    ],
    "crown": [
     468,
@@ -5335,26 +4889,6 @@
    202,
    67.3
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 261.0,
-     "cy": 311.0,
-     "eyeSpan": 66.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     5.49
-    ]
-   ],
-   "mist": [
-    205,
-    151,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "your file name; same drawing as the old crabapple, which I removed",
   "eco": "common",
@@ -5363,8 +4897,8 @@
   "rank": 6,
   "perch": {
    "trunk": [
-    259,
-    405
+    244,
+    358
    ],
    "crown": [
     462,
@@ -5390,9 +4924,9 @@
   "blurb": "Cacao flowers and pods grow straight out of the trunk. It is an understory tree that needs the shade of taller trees.",
   "faces": [
    {
-    "cx": 255.3,
-    "cy": 310.0,
-    "eyeSpan": 64.4
+    "cx": 257,
+    "cy": 446,
+    "eyeSpan": 111
    }
   ],
   "idle": {
@@ -5401,18 +4935,18 @@
    "faceOffsetB": [
     [
      0.0,
-     5.63
+     1.82
     ]
    ],
    "squash": 0.028
   },
   "bbox": [
-   24,
+   31,
    0,
-   488,
+   484,
    512
   ],
-  "baseX": 255.5,
+  "baseX": 257.0,
   "src": "cacao",
   "dir": "trees",
   "art": true,
@@ -5422,29 +4956,29 @@
   ],
   "fruit": "Cacao pod",
   "mist": [
-   311,
-   135,
-   96.8
+   256,
+   229,
+   86.5
   ],
   "certainty": 9,
   "certaintyWhy": "pods growing from the trunk",
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 0,
+  "rank": 2,
   "perch": {
    "trunk": [
-    238,
-    402
+    257,
+    328
    ],
    "crown": [
-    414,
-    240
+    342,
+    210
    ],
    "bark": [
-    208,
-    288,
-    213,
+    168,
+    344,
+    102,
     512
    ]
   }
@@ -5461,9 +4995,19 @@
   "blurb": "It stands in salt water on stilt roots. Its seeds sprout while still on the tree, then drop and float away.",
   "faces": [
    {
-    "cx": 255.5,
-    "cy": 342.2,
-    "eyeSpan": 85.1
+    "cx": 256,
+    "cy": 98,
+    "eyeSpan": 125
+   },
+   {
+    "cx": 107,
+    "cy": 240,
+    "eyeSpan": 124
+   },
+   {
+    "cx": 404,
+    "cy": 240,
+    "eyeSpan": 124
    }
   ],
   "idle": {
@@ -5472,7 +5016,15 @@
    "faceOffsetB": [
     [
      0.0,
-     4.73
+     11.56
+    ],
+    [
+     0.0,
+     7.59
+    ],
+    [
+     0.0,
+     7.59
     ]
    ],
    "squash": 0.028
@@ -5492,24 +5044,24 @@
    40
   ],
   "certainty": 9,
-  "certaintyWhy": "stilt roots, unmistakable",
+  "certaintyWhy": "your call; stands in the water on arched roots",
   "eco": "water",
-  "rarity": "rare",
-  "price": 600,
-  "rank": 3,
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 7,
   "perch": {
    "trunk": [
     256,
-    446
+    453
    ],
    "crown": [
-    456,
-    222
+    258,
+    216
    ],
    "bark": [
-    140,
-    371,
-    246,
+    102,
+    409,
+    412,
     512
    ]
   }
@@ -5561,37 +5113,16 @@
    178,
    57.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 257.0,
-     "cy": 410.0,
-     "eyeSpan": 67.51318359375
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.72
-    ]
-   ],
-   "mist": [
-    99,
-    154,
-    14
-   ]
-  },
   "certainty": 7,
   "certaintyWhy": "white cotton tufts in the crown",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 8,
+  "rank": 14,
   "perch": {
    "trunk": [
     256,
-    315
+    358
    ],
    "crown": [
     462,
@@ -5652,7 +5183,7 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 13,
+  "rank": 15,
   "perch": {
    "trunk": [
     256,
@@ -5717,7 +5248,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 3,
+  "rank": 4,
   "perch": {
    "trunk": [
     256,
@@ -5782,7 +5313,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 9,
+  "rank": 10,
   "perch": {
    "trunk": [
     260,
@@ -5896,7 +5427,7 @@
   "eco": "near:pricklypear",
   "rarity": "rare",
   "price": 600,
-  "rank": 6
+  "rank": 7
  },
  {
   "id": "cactus4",
@@ -5945,7 +5476,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 5
+  "rank": 6
  },
  {
   "id": "lemon",
@@ -6069,9 +5600,8 @@
   "certaintyWhy": "named oak; broad crown, stout hollow trunk",
   "eco": "common",
   "rarity": "common",
-  "fall": "rust",
   "price": 100,
-  "rank": 15,
+  "rank": 17,
   "perch": {
    "trunk": [
     256,
@@ -6140,9 +5670,8 @@
   "certaintyWhy": "named ash; nothing in the drawing contradicts it",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 9,
+  "rank": 12,
   "perch": {
    "trunk": [
     252,
@@ -6207,37 +5736,16 @@
    217,
    78.1
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 254.0,
-     "cy": 421.0,
-     "eyeSpan": 47.51319122314453
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.41
-    ]
-   ],
-   "mist": [
-    212,
-    154,
-    14
-   ]
-  },
   "certainty": 9,
   "certaintyWhy": "named birch, and it has the pale trunk",
   "eco": "pioneer",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
-  "rank": 8,
+  "rank": 10,
   "perch": {
    "trunk": [
     258,
-    337
+    358
    ],
    "crown": [
     462,
@@ -6298,37 +5806,16 @@
    203,
    71.5
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 253.0,
-     "cy": 313.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     5.43
-    ]
-   ],
-   "mist": [
-    182,
-    132,
-    14
-   ]
-  },
   "certainty": 5,
   "certaintyWhy": "named poplar; the open crown fits black poplar better than the column of a Lombardy poplar",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 7,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
-    395
+    358
    ],
    "crown": [
     420,
@@ -6389,37 +5876,16 @@
    242,
    73.4
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 253.0,
-     "cy": 335.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     4.82
-    ]
-   ],
-   "mist": [
-    160,
-    189,
-    14
-   ]
-  },
   "certainty": 7,
   "certaintyWhy": "named linden; the tidy dome with fanned branches suits it",
   "eco": "shade",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 13,
+  "rank": 16,
   "perch": {
    "trunk": [
     256,
-    417
+    358
    ],
    "crown": [
     438,
@@ -6481,38 +5947,17 @@
    68,
    60.2
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 257.0,
-     "cy": 414.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.6
-    ]
-   ],
-   "mist": [
-    203,
-    197,
-    14
-   ]
-  },
   "certainty": 8,
   "certaintyWhy": "named almond; pink blossom on bare branches",
   "eco": "common",
   "rarity": "common",
   "alt": "spring",
-  "fall": "gold",
   "price": 100,
   "rank": 5,
   "perch": {
    "trunk": [
     256,
-    332
+    358
    ],
    "crown": [
     462,
@@ -6587,7 +6032,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 8,
+  "rank": 10,
   "perch": {
    "trunk": [
     256,
@@ -6656,9 +6101,8 @@
   "certaintyWhy": "yellow trunk; your suggestion, and the bark colour backs it up",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 5,
+  "rank": 6,
   "perch": {
    "trunk": [
     254,
@@ -6728,9 +6172,8 @@
   "certaintyWhy": "named Japanese larch; reddish cones fit",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 9,
+  "rank": 11,
   "perch": {
    "trunk": [
     262,
@@ -6818,7 +6261,7 @@
   "role": "entity",
   "name": "Western Juniper",
   "sci": "Juniperus occidentalis",
-  "biome": "alpine",
+  "biome": "desert",
   "size": 0.85,
   "leaf": "evergreen",
   "native": "Mountains of western North America",
@@ -6866,7 +6309,7 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 6,
+  "rank": 14,
   "perch": {
    "trunk": [
     235,
@@ -6937,7 +6380,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 14,
+  "rank": 12,
   "perch": {
    "trunk": [
     256,
@@ -7008,7 +6451,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 12,
+  "rank": 10,
   "perch": {
    "trunk": [
     256,
@@ -7078,9 +6521,8 @@
   "certaintyWhy": "your call",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "fall": "gold",
   "price": 300,
-  "rank": 5,
+  "rank": 4,
   "perch": {
    "trunk": [
     256,
@@ -7103,7 +6545,7 @@
   "role": "entity",
   "name": "Giant Sequoia",
   "sci": "Sequoiadendron giganteum",
-  "biome": "alpine",
+  "biome": "forest",
   "size": 1.3,
   "leaf": "evergreen",
   "native": "Sierra Nevada, California",
@@ -7151,7 +6593,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 18,
+  "rank": 20,
   "perch": {
    "trunk": [
     256,
@@ -7216,7 +6658,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 2,
+  "rank": 5,
   "perch": {
    "trunk": [
     256,
@@ -7282,7 +6724,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 1,
+  "rank": 3,
   "perch": {
    "trunk": [
     256,
@@ -7352,7 +6794,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 9,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
@@ -7417,37 +6859,16 @@
    232,
    82.7
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 263.0,
-     "cy": 404.0,
-     "eyeSpan": 44.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.88
-    ]
-   ],
-   "mist": [
-    215,
-    130,
-    14
-   ]
-  },
   "certainty": 2,
   "certaintyWhy": "guess; the cool silvery green crown is the only clue",
   "eco": "pioneer",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
-  "rank": 12,
+  "rank": 14,
   "perch": {
    "trunk": [
     263,
-    322
+    358
    ],
    "crown": [
     390,
@@ -7508,37 +6929,16 @@
    258,
    56.8
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 256.0,
-     "cy": 425.0,
-     "eyeSpan": 108.7255859375
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.18
-    ]
-   ],
-   "mist": [
-    183,
-    220,
-    14
-   ]
-  },
   "certainty": 2,
   "certaintyWhy": "guess; one big ball with two smaller ones, stout trunk",
   "eco": "common",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
-  "rank": 10,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
-    340
+    357
    ],
    "crown": [
     432,
@@ -7659,7 +7059,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 5,
+  "rank": 9,
   "perch": {
    "trunk": [
     289,
@@ -7729,7 +7129,7 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 12,
+  "rank": 14,
   "perch": {
    "trunk": [
     256,
@@ -7795,31 +7195,10 @@
    240,
    76.0
   ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 256.0,
-     "cy": 437.0,
-     "eyeSpan": 86.0
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     1.96
-    ]
-   ],
-   "mist": [
-    195,
-    261,
-    14
-   ]
-  },
   "certainty": 7,
   "certaintyWhy": "now carries dark mulberries",
   "eco": "common",
   "rarity": "common",
-  "fall": "gold",
   "price": 100,
   "rank": 8,
   "perch": {
@@ -7882,7 +7261,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 10,
+  "rank": 11,
   "perch": {
    "trunk": [
     244,
@@ -7944,7 +7323,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 8
+  "rank": 9
  },
  {
   "id": "opuntia_austrina",
@@ -7989,7 +7368,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 1
+  "rank": 4
  },
  {
   "id": "angelswings",
@@ -8034,7 +7413,7 @@
   "eco": "near:polkadotcactus",
   "rarity": "rare",
   "price": 600,
-  "rank": 4
+  "rank": 5
  },
  {
   "id": "polkadotcactus",
@@ -8079,7 +7458,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7
+  "rank": 8
  },
  {
   "id": "bonkerhedgehog",
@@ -8215,7 +7594,1266 @@
   "rarity": "common",
   "kind": "Carnivore",
   "price": 100,
+  "rank": 1
+ },
+ {
+  "id": "blackmangrove",
+  "role": "entity",
+  "name": "Black Mangrove",
+  "sci": "Avicennia germinans",
+  "biome": "swamp",
+  "size": 1.0,
+  "leaf": "evergreen",
+  "native": "Coasts of the Americas and West Africa",
+  "blurb": "It drinks salt water and sweats the salt back out through its leaves. Hundreds of little breathing tubes stick out of the mud around it like straws.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 342.2,
+    "eyeSpan": 85.1
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     4.73
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "blackmangrove",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   254,
+   151,
+   134.0
+  ],
+  "certainty": 8,
+  "certaintyWhy": "your call",
+  "eco": "bank",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 12,
+  "perch": {
+   "trunk": [
+    256,
+    446
+   ],
+   "crown": [
+    456,
+    222
+   ],
+   "bark": [
+    140,
+    371,
+    246,
+    512
+   ]
+  }
+ },
+ {
+  "id": "whitemangrove",
+  "role": "entity",
+  "name": "White Mangrove",
+  "sci": "Laguncularia racemosa",
+  "biome": "swamp",
+  "size": 0.85,
+  "leaf": "evergreen",
+  "native": "Coasts of the Americas and West Africa",
+  "blurb": "Of the three mangroves it lives furthest from the water. Two tiny bumps at the bottom of every leaf ooze sweet nectar.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 148,
+    "eyeSpan": 149
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.74
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   15,
+   512,
+   497
+  ],
+  "baseX": 255.5,
+  "src": "whitemangrove",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   62,
+   195,
+   62.1
+  ],
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    260,
+    352
+   ],
+   "crown": [
+    468,
+    198
+   ],
+   "bark": [
+    222,
+    289,
+    295,
+    497
+   ]
+  }
+ },
+ {
+  "id": "bald-cypress",
+  "role": "entity",
+  "name": "Bald Cypress",
+  "sci": "Taxodium distichum",
+  "biome": "swamp",
+  "size": 1.15,
+  "leaf": "deciduous",
+  "native": "Southeastern United States",
+  "blurb": "A conifer that goes bald every winter. Knobbly wooden knees grow out of the water around it. Some of these trees are over 2,000 years old.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 43,
+    "eyeSpan": 50
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     13.08
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   84,
+   0,
+   430,
+   511
+  ],
+  "baseX": 256.0,
+  "src": "bald-cypress",
+  "dir": "trees",
+  "art": true,
+  "cone": true,
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "water",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 17,
+  "perch": {
+   "trunk": [
+    256,
+    428
+   ],
+   "crown": [
+    264,
+    168
+   ],
+   "bark": [
+    243,
+    269,
+    408,
+    511
+   ]
+  }
+ },
+ {
+  "id": "spanishmoss",
+  "role": "entity",
+  "name": "Spanish Moss",
+  "sci": "Tillandsia usneoides",
+  "biome": "swamp",
+  "size": 0.95,
+  "leaf": "evergreen",
+  "native": "Southeastern United States to Argentina",
+  "blurb": "Neither Spanish nor a moss. It is a cousin of the pineapple that hangs in trees without any roots and drinks rain and mist.",
+  "faces": [
+   {
+    "cx": 113,
+    "cy": 104,
+    "eyeSpan": 62
+   },
+   {
+    "cx": 418,
+    "cy": 290,
+    "eyeSpan": 56
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.4
+    ],
+    [
+     0.0,
+     6.19
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   5,
+   0,
+   509,
+   512
+  ],
+  "baseX": 256.0,
+  "src": "spanishmoss",
+  "dir": "trees",
+  "art": true,
+  "certainty": 10,
+  "certaintyWhy": "moss hanging from a tree",
+  "eco": "host",
+  "rarity": "rare",
+  "kind": "Air plant",
+  "price": 600,
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    354,
+    54
+   ],
+   "bark": [
+    171,
+    341,
+    102,
+    512
+   ]
+  }
+ },
+ {
+  "id": "watercress",
+  "role": "shrub",
+  "name": "Watercress",
+  "sci": "Nasturtium officinale",
+  "biome": "swamp",
+  "size": 0.42,
+  "leaf": "evergreen",
+  "native": "Europe and Asia",
+  "blurb": "It has hollow stems, so it floats. People have picked it for salad since ancient times, and it tastes peppery.",
+  "faces": [
+   {
+    "cx": 331,
+    "cy": 383,
+    "eyeSpan": 126
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.58
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 163.0,
+  "src": "watercress",
+  "dir": "trees",
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "your call",
+  "eco": "bank",
+  "rarity": "common",
+  "kind": "Water plant",
+  "price": 100,
+  "rank": 2
+ },
+ {
+  "id": "cattail",
+  "role": "shrub",
+  "name": "Cattail",
+  "sci": "Typha latifolia",
+  "biome": "swamp",
+  "size": 0.5,
+  "leaf": "evergreen",
+  "native": "Northern Hemisphere",
+  "blurb": "The brown sausage is made of seeds packed tight. One of them can hold more than 200,000, and they fly off as fluff.",
+  "faces": [
+   {
+    "cx": 302,
+    "cy": 186,
+    "eyeSpan": 96,
+    "tilt": 45
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.1
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   22,
+   0,
+   490,
+   512
+  ],
+  "baseX": 155.0,
+  "src": "cattail",
+  "dir": "trees",
+  "art": true,
+  "certainty": 10,
+  "certaintyWhy": "named by your file",
+  "eco": "bank",
+  "rarity": "common",
+  "kind": "Water plant",
+  "price": 100,
+  "rank": 3
+ },
+ {
+  "id": "moss",
+  "role": "shrub",
+  "name": "Sphagnum Moss",
+  "sci": "Sphagnum palustre",
+  "biome": "swamp",
+  "size": 0.4,
+  "leaf": "evergreen",
+  "native": "Wetlands around the world",
+  "blurb": "It can hold about 20 times its own weight in water. In the First World War it was used to dress wounds.",
+  "faces": [
+   {
+    "cx": 316,
+    "cy": 201,
+    "eyeSpan": 134
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.64
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   37,
+   512,
+   475
+  ],
+  "baseX": 255.5,
+  "src": "moss",
+  "dir": "trees",
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "your call",
+  "eco": "common",
+  "rarity": "common",
+  "kind": "Moss",
+  "price": 100,
   "rank": 0
+ },
+ {
+  "id": "lotus",
+  "role": "shrub",
+  "name": "Lotus",
+  "sci": "Nelumbo nucifera",
+  "biome": "zen",
+  "size": 0.42,
+  "leaf": "none",
+  "native": "Asia",
+  "blurb": "Water and dirt roll right off its leaves, so it stays clean in the muddiest pond. Seeds more than 1,000 years old have still sprouted.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 313,
+    "eyeSpan": 120
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     5.54
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "lotus",
+  "dir": "trees",
+  "art": true,
+  "certainty": 10,
+  "certaintyWhy": "unmistakable flower",
+  "eco": "water",
+  "rarity": "uncommon",
+  "kind": "Water plant",
+  "price": 300,
+  "rank": 1
+ },
+ {
+  "id": "windmillpalm",
+  "role": "entity",
+  "name": "Windmill Palm",
+  "sci": "Trachycarpus fortunei",
+  "biome": "zen",
+  "size": 0.85,
+  "leaf": "evergreen",
+  "native": "China",
+  "blurb": "One of the toughest palms there is. It survives frost and snow. In Japan its hairy trunk fibres are made into brooms and ropes.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 198,
+    "eyeSpan": 150
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.62
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   5,
+   512,
+   507
+  ],
+  "baseX": 255.5,
+  "src": "windmillpalm",
+  "dir": "trees",
+  "art": true,
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    256,
+    389
+   ],
+   "crown": [
+    444,
+    246
+   ],
+   "bark": [
+    193,
+    318,
+    369,
+    507
+   ]
+  }
+ },
+ {
+  "id": "butternuttree",
+  "role": "entity",
+  "name": "Butternut",
+  "sci": "Juglans cinerea",
+  "biome": "forest",
+  "size": 0.95,
+  "leaf": "deciduous",
+  "native": "Eastern North America",
+  "blurb": "Its nuts taste of butter. Like its cousin the walnut, it puts something into the soil that keeps neighbours away.",
+  "faces": [
+   {
+    "cx": 249,
+    "cy": 258,
+    "eyeSpan": 132
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.08
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "butternuttree",
+  "dir": "trees",
+  "art": true,
+  "fruit": "Butternut",
+  "mist": [
+   255,
+   63,
+   55.4
+  ],
+  "certainty": 8,
+  "certaintyWhy": "named by your file",
+  "eco": "alone",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 11,
+  "perch": {
+   "trunk": [
+    256,
+    387
+   ],
+   "crown": [
+    456,
+    144
+   ],
+   "bark": [
+    224,
+    287,
+    318,
+    512
+   ]
+  }
+ },
+ {
+  "id": "aspen",
+  "role": "entity",
+  "name": "Aspen",
+  "sci": "Populus tremula",
+  "biome": "alpine",
+  "size": 0.9,
+  "leaf": "deciduous",
+  "native": "Europe and Siberia",
+  "blurb": "Flat leaf stalks make its leaves shiver in the slightest breeze. A whole grove can be one single tree that keeps sending up new trunks.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 92,
+    "eyeSpan": 123
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.73
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "aspen",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   85,
+   106,
+   57.4
+  ],
+  "certainty": 8,
+  "certaintyWhy": "named by your file; pale trunk",
+  "eco": "pioneer",
+  "rarity": "common",
+  "price": 100,
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    462,
+    120
+   ],
+   "bark": [
+    238,
+    273,
+    306,
+    512
+   ]
+  }
+ },
+ {
+  "id": "ghostgum",
+  "role": "entity",
+  "name": "Ghost Gum",
+  "sci": "Corymbia aparrerinja",
+  "biome": "savannah",
+  "size": 1.0,
+  "leaf": "evergreen",
+  "native": "Central Australia",
+  "blurb": "Its smooth white bark glows in the moonlight. It can grow right out of a crack in a cliff.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 390,
+    "eyeSpan": 154
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.39
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   18,
+   0,
+   495,
+   512
+  ],
+  "baseX": 256.0,
+  "src": "ghostgum",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   256,
+   105,
+   101.1
+  ],
+  "certainty": 9,
+  "certaintyWhy": "named by your file; white trunk",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    286,
+    233
+   ],
+   "crown": [
+    444,
+    162
+   ],
+   "bark": [
+    129,
+    399,
+    200,
+    512
+   ]
+  }
+ },
+ {
+  "id": "hyparrhenia",
+  "role": "shrub",
+  "name": "Thatching Grass",
+  "sci": "Hyparrhenia hirta",
+  "biome": "savannah",
+  "size": 0.42,
+  "leaf": "none",
+  "native": "Africa and the Mediterranean",
+  "blurb": "Roofs all over southern Africa are made of grasses like this one. After a fire it comes back from its roots within weeks.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 337,
+    "eyeSpan": 84
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.56
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   47,
+   512,
+   465
+  ],
+  "baseX": 255.5,
+  "src": "hyparrhenia",
+  "dir": "trees",
+  "art": true,
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "pioneer",
+  "rarity": "common",
+  "kind": "Grass",
+  "price": 100,
+  "rank": 0
+ },
+ {
+  "id": "raisinbush",
+  "role": "shrub",
+  "name": "Raisin Bush",
+  "sci": "Grewia flava",
+  "biome": "savannah",
+  "size": 0.55,
+  "leaf": "deciduous",
+  "native": "Southern Africa",
+  "blurb": "Its small sweet berries are dried like raisins. In Botswana they are also brewed into a drink.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 331,
+    "eyeSpan": 131
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.36
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   59,
+   512,
+   453
+  ],
+  "baseX": 255.5,
+  "src": "raisinbush",
+  "dir": "trees",
+  "art": true,
+  "fruit": "Raisin berry",
+  "certainty": 8,
+  "certaintyWhy": "your call",
+  "eco": "pioneer",
+  "rarity": "common",
+  "price": 100,
+  "rank": 1
+ },
+ {
+  "id": "agave",
+  "role": "shrub",
+  "name": "Agave",
+  "sci": "Agave americana",
+  "biome": "desert",
+  "size": 0.45,
+  "leaf": "none",
+  "native": "Mexico",
+  "blurb": "It waits for ten years or more, sends up one flower stalk as tall as a house, and then dies.",
+  "faces": [
+   {
+    "cx": 213,
+    "cy": 392,
+    "eyeSpan": 74
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.33
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   2,
+   0,
+   509,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "agave",
+  "dir": "trees",
+  "art": true,
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "alone",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 4
+ },
+ {
+  "id": "yuccatree",
+  "role": "entity",
+  "name": "Soaptree Yucca",
+  "sci": "Yucca elata",
+  "biome": "desert",
+  "size": 0.8,
+  "leaf": "evergreen",
+  "native": "Deserts of the USA and Mexico",
+  "blurb": "Its roots foam up in water, so people washed their hair with them. A single kind of moth pollinates it.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 392,
+    "eyeSpan": 66
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.33
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   37,
+   0,
+   475,
+   512
+  ],
+  "baseX": 257.0,
+  "src": "yuccatree",
+  "dir": "trees",
+  "art": true,
+  "certainty": 7,
+  "certaintyWhy": "your file says yucca tree; this is the tall desert one",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 12,
+  "perch": {
+   "trunk": [
+    256,
+    298
+   ],
+   "crown": [
+    390,
+    156
+   ],
+   "bark": [
+    190,
+    321,
+    233,
+    512
+   ]
+  }
+ },
+ {
+  "id": "kapok",
+  "role": "entity",
+  "name": "Kapok",
+  "sci": "Ceiba pentandra",
+  "biome": "tropical",
+  "size": 1.25,
+  "leaf": "deciduous",
+  "native": "Tropical America and West Africa",
+  "blurb": "A giant that looks out over the whole rainforest. The fluff in its pods floats so well that it was used to fill life jackets.",
+  "faces": [
+   {
+    "cx": 236,
+    "cy": 128,
+    "eyeSpan": 128
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.72
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   38,
+   0,
+   474,
+   512
+  ],
+  "baseX": 235.5,
+  "src": "kapok",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   253,
+   264,
+   51.0
+  ],
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "alone",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 16,
+  "perch": {
+   "trunk": [
+    236,
+    358
+   ],
+   "crown": [
+    360,
+    252
+   ],
+   "bark": [
+    178,
+    292,
+    198,
+    512
+   ]
+  }
+ },
+ {
+  "id": "breadfruittree",
+  "role": "entity",
+  "name": "Breadfruit",
+  "sci": "Artocarpus altilis",
+  "biome": "tropical",
+  "size": 0.95,
+  "leaf": "evergreen",
+  "native": "New Guinea and the Pacific",
+  "blurb": "Baked breadfruit smells like fresh bread. One tree can carry 200 fruits in a year.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 104,
+    "eyeSpan": 70
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.4
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "breadfruittree",
+  "dir": "trees",
+  "art": true,
+  "fruit": "Breadfruit",
+  "mist": [
+   122,
+   189,
+   75.9
+  ],
+  "certainty": 9,
+  "certaintyWhy": "named by your file",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    456,
+    186
+   ],
+   "bark": [
+    219,
+    288,
+    247,
+    512
+   ]
+  }
+ },
+ {
+  "id": "papaya",
+  "role": "entity",
+  "name": "Papaya",
+  "sci": "Carica papaya",
+  "biome": "tropical",
+  "size": 0.8,
+  "leaf": "evergreen",
+  "native": "Central America",
+  "blurb": "Not really a tree but a giant herb. It can bear fruit before its first birthday.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 440,
+    "eyeSpan": 50
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     1.99
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "papaya",
+  "dir": "trees",
+  "art": true,
+  "fruit": "Papaya",
+  "certainty": 10,
+  "certaintyWhy": "papayas on the trunk",
+  "eco": "pioneer",
+  "rarity": "common",
+  "kind": "Herb",
+  "price": 100,
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    400
+   ],
+   "crown": [
+    450,
+    174
+   ],
+   "bark": [
+    220,
+    292,
+    380,
+    512
+   ]
+  }
+ },
+ {
+  "id": "pineappletree",
+  "role": "shrub",
+  "name": "Pineapple",
+  "sci": "Ananas comosus",
+  "biome": "tropical",
+  "size": 0.5,
+  "leaf": "evergreen",
+  "native": "South America",
+  "blurb": "Pineapples grow on the ground, not on trees. Each one is made of many berries that have grown together.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 322,
+    "eyeSpan": 125
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     5.29
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   66,
+   0,
+   446,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "pineappletree",
+  "dir": "trees",
+  "art": true,
+  "fruit": "Pineapple",
+  "certainty": 10,
+  "certaintyWhy": "unmistakable",
+  "eco": "pioneer",
+  "rarity": "common",
+  "kind": "Herb",
+  "price": 100,
+  "rank": 1
+ },
+ {
+  "id": "bromeliad",
+  "role": "shrub",
+  "name": "Bromeliad",
+  "sci": "Guzmania lingulata",
+  "biome": "tropical",
+  "size": 0.45,
+  "leaf": "evergreen",
+  "native": "Central and South America",
+  "blurb": "Its leaves form a cup that fills with rain. Tiny frogs raise their tadpoles in there, high up in the trees.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 395,
+    "eyeSpan": 129
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.25
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   18,
+   0,
+   494,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "bromeliad",
+  "dir": "trees",
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "named by your file; the species is my pick",
+  "eco": "host",
+  "rarity": "uncommon",
+  "kind": "Air plant",
+  "price": 300,
+  "rank": 0
+ },
+ {
+  "id": "Ficus_citrifolia",
+  "role": "entity",
+  "name": "Shortleaf Fig",
+  "sci": "Ficus citrifolia",
+  "biome": "tropical",
+  "size": 1.05,
+  "leaf": "evergreen",
+  "native": "Florida, the Caribbean and Central America",
+  "blurb": "Every kind of fig has its own tiny wasp. Without that wasp this tree could never make seeds, and without the fig the wasp has no home.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 171,
+    "eyeSpan": 187
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.46
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   2,
+   512,
+   510
+  ],
+  "baseX": 255.5,
+  "src": "Ficus_citrifolia",
+  "dir": "trees",
+  "art": true,
+  "fruit": "Fig",
+  "certainty": 9,
+  "certaintyWhy": "named by your file; hanging roots",
+  "eco": "host",
+  "rarity": "rare",
+  "price": 600,
+  "rank": 14,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    468,
+    210
+   ],
+   "bark": [
+    182,
+    329,
+    299,
+    510
+   ]
+  }
  },
  {
   "id": "reforestation_6968217",
@@ -10012,6 +10650,46 @@
   "art": true
  },
  {
+  "id": "tumbleweed",
+  "role": "weed",
+  "name": "Tumbleweed",
+  "sci": "Salsola tragus",
+  "biome": "any",
+  "size": 0.42,
+  "leaf": "none",
+  "native": "Russia and Central Asia",
+  "blurb": "When it dries out it snaps off and rolls away with the wind. One plant can drop 200,000 seeds on its trip.",
+  "faces": [
+   {
+    "cx": 319,
+    "cy": 234,
+    "eyeSpan": 175,
+    "tilt": 45
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.7
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   2,
+   512,
+   510
+  ],
+  "baseX": 238.0,
+  "src": "tumbleweed",
+  "dir": "weeds",
+  "art": true
+ },
+ {
   "id": "want:holly",
   "role": "wanted",
   "name": "Holly",
@@ -10060,14 +10738,6 @@
   "art": false
  },
  {
-  "id": "want:bald-cypress",
-  "role": "wanted",
-  "name": "Bald Cypress",
-  "sci": "Taxodium distichum",
-  "biome": "swamp",
-  "art": false
- },
- {
   "id": "want:nipa-palm",
   "role": "wanted",
   "name": "Nipa Palm",
@@ -10084,22 +10754,6 @@
   "art": false
  },
  {
-  "id": "want:red-maple",
-  "role": "wanted",
-  "name": "Red Maple",
-  "sci": "Acer rubrum",
-  "biome": "swamp",
-  "art": false
- },
- {
-  "id": "want:cattail",
-  "role": "wanted",
-  "name": "Cattail",
-  "sci": "Typha latifolia",
-  "biome": "swamp",
-  "art": false
- },
- {
   "id": "want:dragon-s-blood-tree",
   "role": "wanted",
   "name": "Dragon's Blood Tree",
@@ -10112,14 +10766,6 @@
   "role": "wanted",
   "name": "Palo Verde",
   "sci": "Parkinsonia florida",
-  "biome": "desert",
-  "art": false
- },
- {
-  "id": "want:agave",
-  "role": "wanted",
-  "name": "Agave",
-  "sci": "Agave americana",
   "biome": "desert",
   "art": false
  },
@@ -10196,14 +10842,6 @@
   "art": false
  },
  {
-  "id": "want:quaking-aspen",
-  "role": "wanted",
-  "name": "Quaking Aspen",
-  "sci": "Populus tremuloides",
-  "biome": "alpine",
-  "art": false
- },
- {
   "id": "want:monkey-puzzle",
   "role": "wanted",
   "name": "Monkey Puzzle",
@@ -10217,22 +10855,6 @@
   "name": "Alpine Rose",
   "sci": "Rhododendron ferrugineum",
   "biome": "alpine",
-  "art": false
- },
- {
-  "id": "want:papaya",
-  "role": "wanted",
-  "name": "Papaya",
-  "sci": "Carica papaya",
-  "biome": "tropical",
-  "art": false
- },
- {
-  "id": "want:kapok",
-  "role": "wanted",
-  "name": "Kapok",
-  "sci": "Ceiba pentandra",
-  "biome": "tropical",
   "art": false
  },
  {

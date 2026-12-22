@@ -311,7 +311,49 @@ WINTER_SKIP-={'pine3'}; WINTER_SKIP|={'pine3'}
 # colours through the year: ALT = the drawn sheet is kept for that season, FALL = how the leaves turn
 ALT={**{k:'autumn' for k in ('bitternut-hickory_7160227','honey-locust_7160090','tree_1662720','tree_1662753','tree_5415090','pine_2069275','tree_1662762')},
      **{k:'spring' for k in ('cherry-blossom_7160065','sakura_14950958','jacaranda_7160062','peacock_7160193','tree_7284239','almond','wisteria_7160176')}}
-FALL={**{k:'gold' for k in ('tree_2036009','birch','poplar','tree_1662764','tree2','linden','tree_2880298','tree_3195842','tree3','ashtree','japaneselarch','pine3','tree_9113212','willow','cottonwood','tree7','london','walnut','tree_1662746','almond','tree_7284239')},
+FALL={**{k:'gold' for k in ('birch','poplar','tree_1662764','tree2','linden','tree_2880298','tree_3195842','tree3','ashtree','japaneselarch','pine3','tree_9113212','willow','cottonwood','tree7','london','walnut','tree_1662746','almond','tree_7284239')},
       **{k:'rust' for k in ('oak','oak_7160149','tree_7239884','tree_7650988','tree_1662738','baobab_3974443','baobab_7160131','boab-tree_3519698','savannah_5855077','bottle_2424259','tree_9702660')}}
 KIND={'venusflytrap':'Carnivore'}
 WANT['forest']=[w for w in WANT['forest'] if w[0]!='Sugar Maple']; WANT['zen']=[w for w in WANT['zen'] if w[0]!='Ginkgo']
+# ---- round 12: new plants, every plant in a biome it really fits, seasons removed ----
+move('forest','sequoia','christmas-tree_1301856','tree_6248040')      # mountains with mild air, not the far north
+move('desert','juniper')                                              # dry, open high desert
+move('orchard','flower_2595920','palm-tree_874939')                   # the mimosa of the Riviera, and the palm of the Canary Islands
+ren('tree_1662720','Red Maple','Acer rubrum','swamp',native='Eastern North America',blurb='Also called swamp maple, because it does not mind wet feet. Something on it is red all year. First the flowers, then the seeds, the leaf stalks and at last the leaves.')
+RARE_OVR['tree_1662720']='common'; ECO['tree_1662720']='common'
+S['blackmangrove']=S['mangrove']
+ren('blackmangrove','Black Mangrove','Avicennia germinans',native='Coasts of the Americas and West Africa',blurb='It drinks salt water and sweats the salt back out through its leaves. Hundreds of little breathing tubes stick out of the mud around it like straws.',size=1.0)
+rate('mangrove',9,'your call; stands in the water on arched roots'); rate('blackmangrove',8,'your call')
+NEW12={  # id: role, name, latin, biome, size, leaf, native, blurb, sprouts, rarity, certainty, why, type
+ 'whitemangrove':(E,'White Mangrove','Laguncularia racemosa','swamp',0.85,'evergreen','Coasts of the Americas and West Africa','Of the three mangroves it lives furthest from the water. Two tiny bumps at the bottom of every leaf ooze sweet nectar.','common','common',9,'named by your file',None),
+ 'bald-cypress':(E,'Bald Cypress','Taxodium distichum','swamp',1.15,'deciduous','Southeastern United States','A conifer that goes bald every winter. Knobbly wooden knees grow out of the water around it. Some of these trees are over 2,000 years old.','water','uncommon',9,'named by your file',None),
+ 'spanishmoss':(E,'Spanish Moss','Tillandsia usneoides','swamp',0.95,'evergreen','Southeastern United States to Argentina','Neither Spanish nor a moss. It is a cousin of the pineapple that hangs in trees without any roots and drinks rain and mist.','host','rare',10,'moss hanging from a tree','Air plant'),
+ 'watercress':('shrub','Watercress','Nasturtium officinale','swamp',0.42,'evergreen','Europe and Asia','It has hollow stems, so it floats. People have picked it for salad since ancient times, and it tastes peppery.','bank','common',8,'your call','Water plant'),
+ 'cattail':('shrub','Cattail','Typha latifolia','swamp',0.5,'evergreen','Northern Hemisphere','The brown sausage is made of seeds packed tight. One of them can hold more than 200,000, and they fly off as fluff.','bank','common',10,'named by your file','Water plant'),
+ 'moss':('shrub','Sphagnum Moss','Sphagnum palustre','swamp',0.4,'evergreen','Wetlands around the world','It can hold about 20 times its own weight in water. In the First World War it was used to dress wounds.','common','common',8,'your call','Moss'),
+ 'lotus':('shrub','Lotus','Nelumbo nucifera','zen',0.42,'none','Asia','Water and dirt roll right off its leaves, so it stays clean in the muddiest pond. Seeds more than 1,000 years old have still sprouted.','water','uncommon',10,'unmistakable flower','Water plant'),
+ 'windmillpalm':(E,'Windmill Palm','Trachycarpus fortunei','zen',0.85,'evergreen','China','One of the toughest palms there is. It survives frost and snow. In Japan its hairy trunk fibres are made into brooms and ropes.','common','common',9,'named by your file',None),
+ 'butternuttree':(E,'Butternut','Juglans cinerea','forest',0.95,'deciduous','Eastern North America','Its nuts taste of butter. Like its cousin the walnut, it puts something into the soil that keeps neighbours away.','alone','uncommon',8,'named by your file',None),
+ 'aspen':(E,'Aspen','Populus tremula','alpine',0.9,'deciduous','Europe and Siberia','Flat leaf stalks make its leaves shiver in the slightest breeze. A whole grove can be one single tree that keeps sending up new trunks.','pioneer','common',8,'named by your file; pale trunk',None),
+ 'ghostgum':(E,'Ghost Gum','Corymbia aparrerinja','savannah',1.0,'evergreen','Central Australia','Its smooth white bark glows in the moonlight. It can grow right out of a crack in a cliff.','common','common',9,'named by your file; white trunk',None),
+ 'hyparrhenia':('shrub','Thatching Grass','Hyparrhenia hirta','savannah',0.42,'none','Africa and the Mediterranean','Roofs all over southern Africa are made of grasses like this one. After a fire it comes back from its roots within weeks.','pioneer','common',9,'named by your file','Grass'),
+ 'raisinbush':('shrub','Raisin Bush','Grewia flava','savannah',0.55,'deciduous','Southern Africa','Its small sweet berries are dried like raisins. In Botswana they are also brewed into a drink.','pioneer','common',8,'your call',None),
+ 'agave':('shrub','Agave','Agave americana','desert',0.45,'none','Mexico','It waits for ten years or more, sends up one flower stalk as tall as a house, and then dies.','alone','uncommon',9,'named by your file',None),
+ 'yuccatree':(E,'Soaptree Yucca','Yucca elata','desert',0.8,'evergreen','Deserts of the USA and Mexico','Its roots foam up in water, so people washed their hair with them. A single kind of moth pollinates it.','common','common',7,'your file says yucca tree; this is the tall desert one',None),
+ 'kapok':(E,'Kapok','Ceiba pentandra','tropical',1.25,'deciduous','Tropical America and West Africa','A giant that looks out over the whole rainforest. The fluff in its pods floats so well that it was used to fill life jackets.','alone','uncommon',9,'named by your file',None),
+ 'breadfruittree':(E,'Breadfruit','Artocarpus altilis','tropical',0.95,'evergreen','New Guinea and the Pacific','Baked breadfruit smells like fresh bread. One tree can carry 200 fruits in a year.','common','common',9,'named by your file',None),
+ 'papaya':(E,'Papaya','Carica papaya','tropical',0.8,'evergreen','Central America','Not really a tree but a giant herb. It can bear fruit before its first birthday.','pioneer','common',10,'papayas on the trunk','Herb'),
+ 'pineappletree':('shrub','Pineapple','Ananas comosus','tropical',0.5,'evergreen','South America','Pineapples grow on the ground, not on trees. Each one is made of many berries that have grown together.','pioneer','common',10,'unmistakable','Herb'),
+ 'bromeliad':('shrub','Bromeliad','Guzmania lingulata','tropical',0.45,'evergreen','Central and South America','Its leaves form a cup that fills with rain. Tiny frogs raise their tadpoles in there, high up in the trees.','host','uncommon',8,'named by your file; the species is my pick','Air plant'),
+ 'Ficus_citrifolia':(E,'Shortleaf Fig','Ficus citrifolia','tropical',1.05,'evergreen','Florida, the Caribbean and Central America','Every kind of fig has its own tiny wasp. Without that wasp this tree could never make seeds, and without the fig the wasp has no home.','host','rare',9,'named by your file; hanging roots',None),
+}
+for k,(role,name,sci,biome,size,leaf,native,blurb,eco,rar,cert,why,kind) in NEW12.items():
+  S[k]=(role,name,sci,biome,size,leaf,native,blurb); ECO[k]=eco; RARE_OVR[k]=rar; rate(k,cert,why)
+  if role=='shrub': SHRUB.add(k)
+  if kind: KIND[k]=kind
+RARE_OVR.update({'mangrove':'uncommon','blackmangrove':'uncommon'}); ECO['blackmangrove']='bank'
+OTHER['tumbleweed']=(W,'Tumbleweed','Salsola tragus','any',0.42,'none','Russia and Central Asia','When it dries out it snaps off and rolls away with the wind. One plant can drop 200,000 seeds on its trip.')
+NO_MISTLETOE|=(set(NEW12)-{'whitemangrove','aspen','butternuttree','ghostgum','kapok','breadfruittree'})
+FRUIT.update({'papaya':'Papaya','pineappletree':'Pineapple','breadfruittree':'Breadfruit','butternuttree':'Butternut','raisinbush':'Raisin berry','Ficus_citrifolia':'Fig'})
+WANT={b:[w for w in l if w[0] not in ('Bald Cypress','Red Maple','Cattail','Agave','Quaking Aspen','Papaya','Kapok')] for b,l in WANT.items()}
+ALT={k:v for k,v in ALT.items() if v=='spring'}   # these wear their blossoms all year

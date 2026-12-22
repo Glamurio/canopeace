@@ -21,7 +21,6 @@ async function pixels(url, crop) {
   x.drawImage(i, crop ? -crop.x : 0, crop ? -crop.y : 0); return x.getImageData(0, 0, w, h)
 }
 const summerBody = (s) => pixels(`/art/bodies/${s.id}.png`)
-const winterBody = (s) => (s.e.winter ? pixels(`/art/idle-winter/${s.id}.png`, { x: s.e.idle.pad, y: s.e.idle.pad, w: s.e.idle.frame - 2 * s.e.idle.pad, h: s.e.idle.frame - 2 * s.e.idle.pad }) : null)
 const svgImage = (svg) => image('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg))
 
 /** the two idle frames, drawn fresh from the vectors: frame B is squashed onto the same base line */
@@ -45,8 +44,6 @@ async function post(url, body) {
 export async function saveSprite(s, recipe) {
   const o = { ...recipe, master: MASTER }
   const svg = toSVG(segment(await summerBody(s), o), { title: s.name }), body = { id: s.id, recipe, svg, sheet: await sheet(svg, s) }
-  const w = await winterBody(s)
-  if (w) { body.svgWinter = toSVG(segment(w, o), { title: s.name + ', winter' }); body.winter = await sheet(body.svgWinter, s) }
   await post('save', body); saved[s.id] = { ...recipe }
 }
 

@@ -1,14 +1,13 @@
 // A tree sprite: 2-frame idle body + swappable face(s) + a status slot (top right) + optional mistletoe.
 // Geometry is in percentages of the idle frame, so the element can be any size.
-import { seasonSheet } from './seasons.js'
 import { grooveFrame } from './beat.js'
 import { loadSheet, paintFrame, paintSnow, watchPixels, unwatchPixels } from './raster.js'
 import normalized from '../data/normalized.json'
 
 /** sprite sheet of an entry; the normalised one if it was saved from the Palette tab */
-export const sheetUrl = (id, winter) => normalized[id] ? `/art/norm/${id}${winter ? '.winter' : ''}.png?v=${normalized[id].rev}` : `/art/${winter ? 'idle-winter' : 'idle'}/${id}.png`
+export const sheetUrl = (id) => normalized[id] ? `/art/norm/${id}.png?v=${normalized[id].rev}` : `/art/idle/${id}.png`
 
-/** the sheet a tree was drawn with, for the season it was drawn in (autumn leaves or blossoms) */
+/** trees that are known for their flowers wear the sheet they were drawn with, in full bloom */
 export const altUrl = (id) => `/art/alt/${id}.png?v=${normalized[id]?.rev ?? 0}`
 
 export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead', 'scared']
@@ -26,8 +25,8 @@ export const STATUS_ICON = { thirsty: '/art/icons/water.png', snow: '/art/icons/
 
 // ---- alpha masks for pixel-accurate picking (frame A, 1/4 resolution) ----
 const masks = new Map()
-export function alphaMask(entry, winter = false) {
-  const key = entry.id + (winter ? '|w' : '')
+export function alphaMask(entry) {
+  const key = entry.id
   if (masks.has(key)) return masks.get(key)
   const m = { ready: false }
   masks.set(key, m)
@@ -40,12 +39,12 @@ export function alphaMask(entry, winter = false) {
     const d = ctx.getImageData(0, 0, w, w).data
     m.w = w; m.a = new Uint8Array(w * w); for (let i = 0; i < w * w; i++) m.a[i] = d[i * 4 + 3]; m.ready = true
   }
-  img.src = sheetUrl(entry.id, winter)
+  img.src = sheetUrl(entry.id)
   return m
 }
 /** u,v in 0..1 of the sprite frame → is there paint? */
-export function hitAlpha(entry, u, v, winter = false) {
-  const m = alphaMask(entry, winter); if (!m.ready) return u > 0.25 && u < 0.75 && v > 0.2 && v < 0.98
+export function hitAlpha(entry, u, v) {
+  const m = alphaMask(entry); if (!m.ready) return u > 0.25 && u < 0.75 && v > 0.2 && v < 0.98
   const x = Math.floor(u * m.w), y = Math.floor(v * m.w)
   return x >= 0 && y >= 0 && x < m.w && y < m.w && m.a[y * m.w + x] > 40
 }
@@ -85,7 +84,7 @@ export function fitToBox(t, box, { fill = 0.9, maxScale = 1.6 } = {}) {
 
 const live = new Set()
 
-export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0, silhouette = false, ui = false } = {}) {
+export function makeTree(entry, { expr = 'neutral', phase = 0, silhouette = false, ui = false } = {}) {
   const N = entry.idle.frame, pad = entry.idle.pad, pc = (v) => (v / N) * 100 + '%'
   const sq = entry.idle.squash ?? 0.028, baseY = entry.bbox[3] + pad
   const yAt = (y, k) => (k ? baseY - (baseY - y) * (1 - sq) : y)          // where a point sits in frame k
@@ -102,7 +101,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
   watchPixels(body, (v) => { if (v !== px) { px = v; paint() } })
   el.append(body)
 
-  // faces (re-anchored for leafless winter art)
+  // faces
   let faces = []
   const setFaces = (list, offB) => {
     faces.forEach((d) => d.remove())
@@ -111,6 +110,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       const s = f.eyeSpan / FACE.span, [bx, by] = offB[i] ?? [0, 0]
       d._pos = [[f.cx + pad - FACE.ox * s, f.cy + pad - FACE.oy * s], [f.cx + pad + bx - FACE.ox * s, f.cy + pad + by - FACE.oy * s]]
       d.style.width = pc(FACE.w * s); d.style.height = pc(FACE.h * s)
+      if (f.tilt) d.style.transform = `rotate(${f.tilt}deg)`
       el.append(d); return d
     })
   }
@@ -125,9 +125,9 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
   const mist = document.createElement('img'); mist.className = 'mistletoe'; mist.alt = ''; mist.src = '/art/weeds/mistletoe.png'
   el.append(mist)
 
-  const t = { entry, el, body, status, expr: null, frame: -1, zzFrame: -1, season: null, statuses: [], frozen: false, phase, ui, winter: false, mistOn: false }
+  const t = { entry, el, body, status, expr: null, frame: -1, zzFrame: -1, statuses: [], frozen: false, phase, ui, mistOn: false }
   const placeMist = () => {
-    const a = (t.winter && entry.winter?.mist) || entry.mist
+    const a = entry.mist
     if (!a) { mist.style.display = 'none'; return }
     const bw = entry.bbox[2] - entry.bbox[0], S = Math.max(Math.min(2.4 * a[2], 0.32 * bw), 0.18 * bw)
     mist._pos = [a[0] + pad - S / 2, a[1] + pad - S * 0.3]
@@ -155,20 +155,6 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
   t.setSnow = (n) => { if (n !== snow) { snow = n; paint() } }
   t.setMistletoe = (on) => { t.mistOn = on; placeMist() }
   t.setSilhouette = (on) => el.classList.toggle('silhouette', on)
-  t.setSeason = async (s) => {
-    t.season = s
-    const w = s === 'winter' && !!entry.winter
-    if (w !== t.winter || !faces.length) {
-      t.winter = w
-      setFaces(w ? entry.winter.faces : entry.faces, w ? entry.winter.faceOffsetB : entry.idle.faceOffsetB)
-      const e = t.expr; t.expr = null; t.setExpr(e ?? 'neutral'); placeMist()
-    }
-    const url = w ? sheetUrl(entry.id, true) : entry.alt === s ? altUrl(entry.id) : await seasonSheet(sheetUrl(entry.id), s, entry.leaf, entry.fall)
-    if (t.season !== s || t.url === url) return
-    t.url = url
-    const got = await loadSheet(url)
-    if (t.url === url) { sheet = got; paint() }
-  }
   t.setFrame = (k) => {
     if (k === t.frame) return; t.frame = k
     body.classList.toggle('b', k === 1)
@@ -184,7 +170,8 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
     }
   }
   t.destroy = () => { unwatchPixels(body); live.delete(t); status.remove(); el.remove() }
-  t.setSeason(season); t.setExpr(expr); t.setFrame(0)
+  setFaces(entry.faces, entry.idle.faceOffsetB); placeMist(); t.setExpr(expr);
+  loadSheet(entry.alt === 'spring' ? altUrl(entry.id) : sheetUrl(entry.id)).then((got) => { sheet = got; paint() }); t.setFrame(0)
   live.add(t)
   return t
 }

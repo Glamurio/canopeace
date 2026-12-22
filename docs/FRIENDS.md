@@ -15,7 +15,7 @@
 | Earthworm | ground | start | | a visited plant grows twice as fast for 45 seconds |
 | Butterfly | air | start | | a visited grown tree drops sap twice as often for 45 seconds |
 | Stag Beetle | trunk | start | 3 | twice the wood from dead trees |
-| Woodlouse | trunk | 5 | 2 | leaf mulch needs one leaf less (needs Leaf mulch) |
+| Woodlouse | trunk | 5 | 2 | brings Leaf mulch to the workshop. Leaf mulch needs one leaf less |
 | Cicada | trunk | 2 | | every tree drops sap every 40 seconds |
 | Goose | ground | 1 | | eats weeds |
 | Eurasian Jay | ground | 3 | 2 | buries a Mystery Seed about once a minute, up to 28 plants |

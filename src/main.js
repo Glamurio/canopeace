@@ -5,7 +5,6 @@ import sfx from './data/sfx.json'
 import { makeTree, tickAll, loadFaces, EXPRESSIONS } from './engine/tree.js'
 import { beatNow } from './engine/beat.js'
 import { BIOMES, BIOME_IDS } from './engine/biomes.js'
-import { SEASONS } from './engine/seasons.js'
 import { play, playMusic, stopMusic, setMusicVolume, settings, musicCredits } from './engine/audio.js'
 
 await loadFaces()
@@ -16,7 +15,7 @@ const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty'
 const ROLE_ORDER = ['entity', 'shrub', 'weed', 'wanted', 'wanted-shrub', 'seedling', 'sapling', 'unassigned', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'weather-icon', 'status-icon', 'biome-icon', 'ui-icon']
 
 // ---------- filter bar ----------
-const filt = { biomes: new Set(), role: 'plants', season: 'summer', night: false, idle: true, orig: false, q: '' }
+const filt = { biomes: new Set(), role: 'plants', night: false, idle: true, orig: false, q: '' }
 // trees and shrubs together are 'plants', so nothing that grows is hidden by default
 const roleOk = (e) => filt.role === 'all' || (filt.role === 'plants' ? e.role === 'entity' || e.role === 'shrub' : e.role === filt.role)
 const biomeBar = document.getElementById('biomefilter')
@@ -32,9 +31,6 @@ roleSel.append(new Option('all plants', 'plants'), new Option('everything', 'all
 ROLE_ORDER.forEach((r) => roleSel.append(new Option({ entity: 'trees only', shrub: 'shrubs only' }[r] ?? r, r)))
 roleSel.value = filt.role
 roleSel.onchange = () => { filt.role = roleSel.value; apply() }
-const seasonSel = document.getElementById('season')
-SEASONS.forEach((s) => seasonSel.append(new Option(s, s))); seasonSel.value = 'summer'
-seasonSel.onchange = () => { filt.season = seasonSel.value; trees.forEach((t) => t.setSeason(filt.season)) }
 document.getElementById('night').onchange = (ev) => { filt.night = ev.target.checked; trees.forEach((t) => { t.setExpr(filt.night ? 'sleepy' : 'neutral'); t.setStatus(filt.night ? ['sleep'] : []) }) }
 document.getElementById('idle').onchange = (ev) => { filt.idle = ev.target.checked }
 document.getElementById('orig').onchange = (ev) => { filt.orig = ev.target.checked; grid.classList.toggle('show-orig', filt.orig) }
@@ -60,7 +56,7 @@ for (const e of ordered) {
   const wrap = document.createElement('div'); wrap.className = 'stage'
   let t = null
   if (e.art) {
-    t = makeTree(e, { season: filt.season, phase: trees.length % 2 })
+    t = makeTree(e, { phase: trees.length % 2 })
     // scale each sprite to its world size so relative sizes are visible (oak = 1.0)
     t.el.style.width = Math.min(100, e.size * 80) + '%'
     t.el.style.transform = `translateY(${((e.idle.frame - e.bbox[3] - e.idle.pad) / e.idle.frame) * 100}%)`

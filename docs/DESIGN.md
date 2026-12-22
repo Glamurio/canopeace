@@ -347,3 +347,16 @@ This replaces what older rounds say about the axe, wood, unlocks, prices and the
 - **Tips** make the plant they talk about blink.
 - **Orchard** is called Mediterranean.
 - **Bot check (one run each):** Temperate goal after 8.4 minutes with seeds only, 7.0 when breeding the priciest tree. Mediterranean 5.2, Swamp 9.9. Mediterranean is too quick now.
+
+---
+
+## Round 12 (implemented)
+This replaces what older rounds say about seasons, winter art, backgrounds and leaf mulch.
+- **Seasons are gone.** No autumn colours, no bare trees, no season setting. Snow only falls in the Taiga. Trees known for their flowers wear them all year, all other deciduous trees are green. The old code and winter art are in git, last in commit `5a67bd5`.
+- **Leaf mulch** arrives in the workshop together with the Woodlouse (level 5).
+- **Waterside:** new need, for plants that only sprout on the wet ground around a pool. Red Mangrove in the water, Black Mangrove beside it, White Mangrove on dry land, as on a real coast.
+- **Zen Garden** has one pond, for the lotus.
+- **Tumbleweed** rolls in from the side and plops down, in Desert and Savannah.
+- **Backgrounds** are drawn by `src/engine/backdrop.js` as SVG at screen size. Mountains, houses, water and ground are drawn by the script, all plants are our own sprites without faces. A haze tints them, so only plants in the garden have black outlines. One landmark per place has a small face. Drawn after photos: Bieszczady, Alhama de Granada, Everglades, Picacho Peak, Ryoan-ji, Ergaki, Taman Negara. Kilimanjaro and Fuji are from memory.
+- **Tropical** is a Malayan rainforest with a tea-coloured river, and its stop on the map is Malaysia. The first version, a beach with a volcano island, is kept in the script as `beach` for a later coast biome.
+- **Decided:** the spray gun stays without a tank, friend picks stay one per grown tree, no resin.

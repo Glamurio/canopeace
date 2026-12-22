@@ -13,3 +13,4 @@ The Palette tab saves to `public/art/norm`, `assets/svg` and `src/data/normalize
 - `critters.py`: round 10 animals (rats, slugs without shell, moths, grubs, eggs, birds with feet and drawn wings, cat, hive, bees, ivy strands).
 - `perches.py`: run after `build_catalog.py`. Finds trunk and crown of every tree and applies faces placed by hand (Joshua tree, bamboo).
 - `round11.py`: cuts the faces of the round 11 cacti, adds berries, turns deciduous trees green. The drawn colours are kept in `public/art/alt`.
+- `round12.py`: cuts the faces of the round 12 plants, sets faces on those drawn without one, turns the aspen green.

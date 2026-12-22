@@ -4,8 +4,6 @@ exec(open('species2.py').read())
 anch=json.load(open('out/face-anchors.json'));idle=json.load(open('out/idle-meta.json'))
 B=['forest','orchard','swamp','desert','savannah','zen','alpine','tropical']
 import os,cv2
-wa=json.load(open('out_w/face-anchors.json')); wmeta=json.load(open('out_w/idle-meta.json')) if os.path.exists('out_w/idle-meta.json') else {}
-wmist=json.load(open('out_w/mist.json')) if os.path.exists('out_w/mist.json') else {}
 ICONDIR={'biome-icon','event-icon','season-icon','ui-icon','decor','weather-icon','status-icon'}
 def base_x(k):
   a=np.array(Image.open(f'out/bodies/{k}.png'))[:,:,3]>40
@@ -23,14 +21,14 @@ def mist_anchor(k,faces):
   return [int(x),int(y),round(float(d[y,x]),1)]
 def nocolon(t):  # player-facing text: no colons
   return re.sub(r':\s+(\w)',lambda m:'. '+m.group(1).upper(),t)
-RAR={'common':'common','pioneer':'uncommon','shade':'uncommon','alone':'uncommon','host':'rare','water':'rare','rare':'legendary'}
+RAR={'common':'common','pioneer':'uncommon','shade':'uncommon','alone':'uncommon','host':'rare','water':'rare','bank':'uncommon','rare':'legendary'}
 PRICE=dict(common=100,uncommon=300,rare=600,legendary=1000)   # a sap drop is worth a tenth of this
 out=[]
 for k,v in list(S.items())+list(OTHER.items()):
   role,name,sci,biome,size,leaf,native,blurb=v
   if k in SHRUB: role='shrub'
   e=dict(id=k,role=role,name=name,sci=sci,biome=biome,size=size,leaf=leaf,native=native,blurb=nocolon(blurb),
-    faces=[{kk:f[kk] for kk in ('cx','cy','eyeSpan')} for f in anch[k]],idle=idle[k],bbox=list(Image.open(f'out/bodies/{k}.png').getbbox()),baseX=base_x(k),
+    faces=[{kk:f[kk] for kk in ('cx','cy','eyeSpan','tilt') if kk in f} for f in anch[k]],idle=idle[k],bbox=list(Image.open(f'out/bodies/{k}.png').getbbox()),baseX=base_x(k),
     src=k.rsplit('_',1)[0] if k.endswith(('_a','_b')) else k,dir='icons' if role in ICONDIR else 'trees',art=True)
   if k in TEMP: e['temp']=list(TEMP[k])
   if role in ('entity','shrub'):
@@ -43,15 +41,12 @@ for k,v in list(S.items())+list(OTHER.items()):
     for f in e['faces']: f['cy']+=tw['dy']; f['eyeSpan']*=tw['scale']
   if role=='weed': e['dir']='weeds'
   if role in ('entity','shrub') and k not in NO_MISTLETOE: e['mist']=mist_anchor(k,e['faces'])
-  if leaf=='deciduous' and k in wa and k in wmeta and k not in WINTER_SKIP:
-    e['winter']=dict(faces=[{kk:f[kk] for kk in ('cx','cy','eyeSpan')} for f in wa[k]],faceOffsetB=wmeta[k]['faceOffsetB'],mist=wmist.get(k))
   if k in CERT: e['certainty']=CERT[k]; e['certaintyWhy']=WHY.get(k,'named by the file')
   if k in ECO:
     e['eco']=ECO[k]; t=ECO[k]
     e['rarity']='legendary' if t.startswith('age:') else 'rare' if t.startswith('near:') else RAR.get(t,'common')
     if k in RARE_OVR: e['rarity']=RARE_OVR[k]
   if k in ALT: e['alt']=ALT[k]
-  if k in FALL: e['fall']=FALL[k]
   if k in KIND: e['kind']=KIND[k]
   out.append(e)
 for b,lst in WANT.items():

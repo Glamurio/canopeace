@@ -18,14 +18,14 @@ export default function artSaver() {
           const m = JSON.parse(body)
           if (!/^[\w-]+$/.test(m.id ?? '')) return send(res, 400, { error: 'bad id' })
           const png = path.join(root, 'public', 'art', 'norm'), svg = path.join(root, 'assets', 'svg')
-          const files = { sheet: path.join(png, m.id + '.png'), winter: path.join(png, m.id + '.winter.png'), svg: path.join(svg, m.id + '.svg'), svgWinter: path.join(svg, m.id + '.winter.svg') }
+          const files = { sheet: path.join(png, m.id + '.png'), svg: path.join(svg, m.id + '.svg') }
           if (req.url.startsWith('/remove')) {
             for (const f of Object.values(files)) if (fs.existsSync(f)) fs.unlinkSync(f)
             delete map[m.id]
           } else if (req.url.startsWith('/save')) {
             fs.mkdirSync(png, { recursive: true }); fs.mkdirSync(svg, { recursive: true })
-            for (const k of ['sheet', 'winter']) if (m[k]) fs.writeFileSync(files[k], Buffer.from(m[k].split(',')[1], 'base64'))
-            for (const k of ['svg', 'svgWinter']) if (m[k]) fs.writeFileSync(files[k], m[k])
+            if (m.sheet) fs.writeFileSync(files.sheet, Buffer.from(m.sheet.split(',')[1], 'base64'))
+            if (m.svg) fs.writeFileSync(files.svg, m.svg)
             map[m.id] = { ...m.recipe, rev: (map[m.id]?.rev ?? 0) + 1 }
           } else return send(res, 404, { error: 'unknown endpoint' })
           fs.writeFileSync(file, JSON.stringify(Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n')

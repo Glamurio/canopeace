@@ -1,4 +1,13 @@
 {
+ "agave": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "almond": {
   "k": 16,
   "mode": "kmeans",
@@ -36,6 +45,24 @@
   "rev": 1
  },
  "ashtree": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "aspen": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "bald-cypress": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -116,6 +143,15 @@
   "map": {},
   "rev": 2
  },
+ "blackmangrove": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "boab-tree_3519698": {
   "k": 16,
   "mode": "kmeans",
@@ -144,6 +180,24 @@
   "rev": 1
  },
  "bottle_2424259": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "breadfruittree": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "bromeliad": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -188,7 +242,7 @@
   "map": {},
   "rev": 1
  },
- "cacao": {
+ "butternuttree": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -196,6 +250,15 @@
   "snap": false,
   "map": {},
   "rev": 1
+ },
+ "cacao": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 2
  },
  "cactus_7160075": {
   "k": 16,
@@ -243,6 +306,15 @@
   "rev": 1
  },
  "candelabra": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "cattail": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -350,6 +422,15 @@
   "map": {},
   "rev": 1
  },
+ "Ficus_citrifolia": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "flower_2595920": {
   "k": 16,
   "mode": "kmeans",
@@ -377,6 +458,15 @@
   "map": {},
   "rev": 1
  },
+ "ghostgum": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "honey-locust_7160090": {
   "k": 16,
   "mode": "kmeans",
@@ -385,6 +475,15 @@
   "snap": false,
   "map": {},
   "rev": 2
+ },
+ "hyparrhenia": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
  },
  "jacaranda_7160062": {
   "k": 16,
@@ -422,6 +521,15 @@
   "map": {},
   "rev": 1
  },
+ "kapok": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "lemon": {
   "k": 16,
   "mode": "kmeans",
@@ -449,6 +557,15 @@
   "map": {},
   "rev": 1
  },
+ "lotus": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "mango_7160095": {
   "k": 16,
   "mode": "kmeans",
@@ -465,9 +582,18 @@
   "darkL": 38,
   "snap": false,
   "map": {},
-  "rev": 1
+  "rev": 2
  },
  "moneytree": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "moss": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -575,6 +701,15 @@
   "map": {},
   "rev": 1
  },
+ "papaya": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "peach": {
   "k": 16,
   "mode": "kmeans",
@@ -665,6 +800,15 @@
   "map": {},
   "rev": 2
  },
+ "pineappletree": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "polkadotcactus": {
   "k": 16,
   "mode": "kmeans",
@@ -684,6 +828,15 @@
   "rev": 1
  },
  "pricklypear": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "raisinbush": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -729,6 +882,15 @@
   "rev": 1
  },
  "sequoia": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "spanishmoss": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -1061,6 +1223,15 @@
   "map": {},
   "rev": 2
  },
+ "tumbleweed": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "venusflytrap": {
   "k": 16,
   "mode": "kmeans",
@@ -1079,7 +1250,34 @@
   "map": {},
   "rev": 1
  },
+ "watercress": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "whitemangrove": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "willow": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "windmillpalm": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -1096,5 +1294,14 @@
   "snap": false,
   "map": {},
   "rev": 2
+ },
+ "yuccatree": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
  }
 }
