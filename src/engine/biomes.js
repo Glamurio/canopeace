@@ -7,17 +7,17 @@ export const BIOMES = {
   desert:   { label: 'Desert',     icon: 'oasis_5808378',    hills: ['#f6dfa6', '#efcd86'], grass: '#e8c06e', soil: ['#e0a96a', '#d39a5c'], pebble: '#f3cf95', shape: 'dunes', seed: 110 },
   savannah: { label: 'Savannah',   icon: 'savannah',         hills: ['#f3e3a8', '#e6cf86'], grass: '#e2c25e', soil: ['#c9825a', '#b8724d'], pebble: '#e3b48f', shape: 'savanna', seed: 130 },
   zen:      { label: 'Zen Garden', icon: 'fuji_4128307',     hills: ['#d4e8c8', '#bcdcb0'], grass: '#a8d49a', soil: ['#e8e1d0', '#dcd3bf'], pebble: '#c9bfa8', shape: 'zen', seed: 160 },
-  alpine:   { label: 'Alpine',     icon: 'forest_3105535',   hills: ['#e9eefc', '#c9d6f2'], grass: '#8fcf93', soil: ['#9a7b6b', '#8a6c5d'], pebble: '#c7b3a6', shape: 'peaks', seed: 200 },
+  alpine:   { label: 'Taiga',      icon: 'forest_3105535',   hills: ['#e9eefc', '#c9d6f2'], grass: '#8fcf93', soil: ['#9a7b6b', '#8a6c5d'], pebble: '#c7b3a6', shape: 'peaks', seed: 200 },
   tropical: { label: 'Tropical',   icon: 'beach',            hills: ['#9fe3c4', '#6fd3a8'], grass: '#4fc98e', soil: ['#8f5f4b', '#7d5242'], pebble: '#b98a70', shape: 'rolling', seed: 250 },
 }
 /** The journey: finish one place to open the next. goal = sap to collect in one run. */
 export const ROUTE = [
-  { id: 'forest', goal: 3000, place: 'Central Europe' },
+  { id: 'forest', goal: 3000, place: 'Eastern Europe' },
   { id: 'orchard', goal: 4000, place: 'Spain' },
   { id: 'savannah', goal: 5000, place: 'East Africa' },
   { id: 'tropical', goal: 6000, place: 'Indonesia' },
   { id: 'zen', goal: 7000, place: 'Japan' },
-  { id: 'alpine', goal: 8000, place: 'Rocky Mountains' },
+  { id: 'alpine', goal: 8000, place: 'Siberia' },
   { id: 'desert', goal: 6000, place: 'Sonoran Desert' },
   { id: 'swamp', goal: 10000, place: 'Everglades' },
 ]

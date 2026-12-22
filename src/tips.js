@@ -6,14 +6,15 @@ const TIPS = {
   thirsty: ['/art/icons/water.png', 'A water drop means thirsty. Give that plant some water.'],
   snow: ['/art/icons/snow.png', 'Snow is piling up. Shake it off with the glove before a branch snaps.'],
   sand: ['/art/icons/sandstorm.png', 'Sand hurts plants in the open. They are safe next to a grown tree.'],
-  plague: ['/art/bugs/locust-icon.png', 'Swat the pests with the glove. Three hits each.'],
+  sleep: ['/art/zz/zz2.svg', 'Shh. Your trees sleep at night. This heals them if they are damaged.'],
+  ivy: ['/art/weeds/ivy.png', 'Ivy keeps this young tree from growing. Pull it off with the glove.'],
   goal: ['/art/ui/sap.png', 'Fill the bar at the top to finish this place. Spending sap does not set you back.'],
   weed: ['/art/weeds/dandelion.png', 'Weeds stop young plants from growing. Pull them out with the glove.'],
   mistletoe: ['/art/weeds/mistletoe.png', 'Mistletoe steals from its tree. Pull it off with the glove.'],
   dead: ['/art/tools/axe.png', 'This plant died. Fell it with the axe to make room.'],
   wood: ['/art/icons/wood.png', 'You keep wood forever. Spend it on better tools in the main menu.'],
   mulch: ['/art/tools/mulch.png', 'The mulch tool is full. Use it on a tree to keep its soil wet.'],
-  friend: ['/art/friends/wormy.png', 'Your first fully grown tree! Now a friend can move in. Pick one on the right.'],
+  friend: ['/art/friends/goose.png', 'Right click a friend or a tree to read about it.'],
 }
 const SECONDS = 9
 export function createTips({ box, store, play, paused }) {

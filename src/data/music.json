@@ -33,7 +33,7 @@
   "biome.alpine": {
    "track": "Christmas Rap.mp3",
    "vol": 1,
-   "note": "Alpine"
+   "note": "Taiga"
   },
   "biome.desert": {
    "track": "Desert of Lost Souls.mp3",
@@ -59,6 +59,21 @@
    "track": "Rhinoceros.mp3",
    "vol": 0.83,
    "note": "Plague of Aphids"
+  },
+  "plague.slugs": {
+   "track": "Nano Hoedown.mp3",
+   "vol": 1,
+   "note": "Plague of Slugs"
+  },
+  "plague.rats": {
+   "track": "Ready Aim Fire.mp3",
+   "vol": 0.82,
+   "note": "Plague of Rats"
+  },
+  "plague.moths": {
+   "track": "Reformat.mp3",
+   "vol": 1,
+   "note": "Plague of Moths"
   }
  },
  "tracks": {
@@ -88,7 +103,7 @@
   },
   "Burn The World Waltz .mp3": {
    "title": "Burn the World Waltz",
-   "artist": "Alexander Nakarada",
+   "artist": "Kevin MacLeod",
    "file": "music/burn-the-world-waltz.mp3",
    "bpm": 175.0,
    "offset": 0.056,
@@ -212,6 +227,30 @@
    "file": "music/space-jazz.mp3",
    "bpm": 89.0,
    "offset": 0.059,
+   "start": 0
+  },
+  "Nano Hoedown.mp3": {
+   "title": "Nano Hoedown",
+   "artist": "Kevin MacLeod",
+   "file": "music/nano-hoedown.mp3",
+   "bpm": 151,
+   "offset": 0.35,
+   "start": 0
+  },
+  "Ready Aim Fire.mp3": {
+   "title": "Ready Aim Fire",
+   "artist": "Kevin MacLeod",
+   "file": "music/ready-aim-fire.mp3",
+   "bpm": 172,
+   "offset": 0.324,
+   "start": 0
+  },
+  "Reformat.mp3": {
+   "title": "Reformat",
+   "artist": "Kevin MacLeod",
+   "file": "music/reformat.mp3",
+   "bpm": 140,
+   "offset": 0.061,
    "start": 0
   }
  }

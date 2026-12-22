@@ -75,6 +75,6 @@ export function play(event, vol = 1, gap = 0) {
   if (gap) { const n = performance.now(); if (n - (lastAt[event] ?? -1e9) < gap) return; lastAt[event] = n }
   log?.postMessage({ event, source: s.source, t: Date.now() })
   const a = (pool[event] ??= new Audio('/' + s.file + (s.rev ? '?v=' + s.rev : ''))).cloneNode()
-  a.volume = Math.min(1, vol * (s.vol ?? 1) * settings.sound); a.playbackRate = event === 'plague.alarm' ? 1 : 0.94 + Math.random() * 0.12
+  a.volume = Math.min(1, vol * (s.vol ?? 1) * settings.sound); a.playbackRate = event.startsWith('plague.') ? 1 : 0.94 + Math.random() * 0.12
   a.play().catch(() => {})
 }

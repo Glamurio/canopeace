@@ -36,7 +36,8 @@ def staggle(im):
     a[y0:y1, x0:x1, :3] = out
     return Image.fromarray(a.astype(np.uint8), 'RGBA').rotate(180)
 
-for f in sorted(os.listdir(SRC)):
+ONLY = ('anton', 'arachne', 'cady', 'lousel', 'staggle', 'wormy')      # the others are made by bugs.py and critters.py
+for f in [n + '.png' for n in ONLY]:
     im = Image.open(SRC + f).convert('RGBA'); n = f[:-4]
     if n == 'staggle': im = staggle(im)
     im = im.crop(im.getbbox()); k = 304 / max(im.size)

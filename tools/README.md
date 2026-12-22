@@ -9,3 +9,6 @@ Run from `tools/` with Python 3 + `opencv-python` + `pillow` (+ `cairosvg` for c
 
 ## Normalised sprites
 The Palette tab saves to `public/art/norm`, `assets/svg` and `src/data/normalized.json`. The Python pipeline never writes there, so re-running it cannot undo a saved palette. Re-save a sprite if its source art changed.
+
+- `critters.py`: round 10 animals (rats, slugs without shell, moths, grubs, eggs, birds with feet and drawn wings, cat, hive, bees, ivy strands).
+- `perches.py`: run after `build_catalog.py`. Finds trunk and crown of every tree and applies faces placed by hand (Joshua tree, bamboo).

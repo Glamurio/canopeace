@@ -51,7 +51,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 13
+  "rank": 13,
+  "perch": {
+   "trunk": [
+    272,
+    358
+   ],
+   "crown": [
+    432,
+    192
+   ],
+   "bark": [
+    185,
+    327,
+    270,
+    512
+   ]
+  }
  },
  {
   "id": "oak_7160149",
@@ -105,7 +121,23 @@
   "eco": "age:oak",
   "rarity": "legendary",
   "price": 500,
-  "rank": 22
+  "rank": 22,
+  "perch": {
+   "trunk": [
+    290,
+    251
+   ],
+   "crown": [
+    468,
+    174
+   ],
+   "bark": [
+    143,
+    368,
+    144,
+    512
+   ]
+  }
  },
  {
   "id": "bitternut-hickory_7160227",
@@ -179,7 +211,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 10
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    256,
+    445
+   ],
+   "crown": [
+    444,
+    252
+   ],
+   "bark": [
+    238,
+    273,
+    263,
+    512
+   ]
+  }
  },
  {
   "id": "sassafras_7160239",
@@ -253,7 +301,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    390,
+    222
+   ],
+   "bark": [
+    238,
+    274,
+    383,
+    512
+   ]
+  }
  },
  {
   "id": "honey-locust_7160090",
@@ -327,7 +391,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 8
+  "rank": 8,
+  "perch": {
+   "trunk": [
+    256,
+    324
+   ],
+   "crown": [
+    462,
+    168
+   ],
+   "bark": [
+    238,
+    273,
+    261,
+    512
+   ]
+  }
  },
  {
   "id": "tree_2880298",
@@ -401,7 +481,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    468,
+    186
+   ],
+   "bark": [
+    214,
+    298,
+    356,
+    512
+   ]
+  }
  },
  {
   "id": "forest_9507676",
@@ -455,7 +551,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 20
+  "rank": 20,
+  "perch": {
+   "trunk": [
+    270,
+    358
+   ],
+   "crown": [
+    468,
+    204
+   ],
+   "bark": [
+    201,
+    316,
+    295,
+    512
+   ]
+  }
  },
  {
   "id": "tree_7239884",
@@ -529,7 +641,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 15
+  "rank": 15,
+  "perch": {
+   "trunk": [
+    250,
+    332
+   ],
+   "crown": [
+    438,
+    180
+   ],
+   "bark": [
+    178,
+    317,
+    187,
+    512
+   ]
+  }
  },
  {
   "id": "tree_3195842",
@@ -603,7 +731,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    256,
+    329
+   ],
+   "crown": [
+    468,
+    216
+   ],
+   "bark": [
+    233,
+    280,
+    183,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662738",
@@ -677,7 +821,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 16
+  "rank": 16,
+  "perch": {
+   "trunk": [
+    256,
+    431
+   ],
+   "crown": [
+    450,
+    228
+   ],
+   "bark": [
+    189,
+    324,
+    114,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662720",
@@ -731,7 +891,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 13
+  "rank": 13,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    396,
+    252
+   ],
+   "bark": [
+    249,
+    264,
+    155,
+    511
+   ]
+  }
  },
  {
   "id": "tree_1628740",
@@ -805,7 +981,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 0
+  "rank": 0,
+  "perch": {
+   "trunk": [
+    256,
+    328
+   ],
+   "crown": [
+    372,
+    252
+   ],
+   "bark": [
+    209,
+    303,
+    227,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662764",
@@ -859,7 +1051,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 21
+  "rank": 21,
+  "perch": {
+   "trunk": [
+    256,
+    384
+   ],
+   "crown": [
+    366,
+    204
+   ],
+   "bark": [
+    220,
+    290,
+    452,
+    512
+   ]
+  }
  },
  {
   "id": "tree_2036009",
@@ -933,7 +1141,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    256,
+    374
+   ],
+   "crown": [
+    426,
+    252
+   ],
+   "bark": [
+    243,
+    268,
+    234,
+    512
+   ]
+  }
  },
  {
   "id": "bush_3974451",
@@ -1170,7 +1394,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    256,
+    276
+   ],
+   "crown": [
+    426,
+    198
+   ],
+   "bark": [
+    167,
+    344,
+    256,
+    512
+   ]
+  }
  },
  {
   "id": "fruit-tree_5892753",
@@ -1245,7 +1485,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 10
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    450,
+    234
+   ],
+   "bark": [
+    175,
+    336,
+    374,
+    512
+   ]
+  }
  },
  {
   "id": "olive_7160078",
@@ -1309,7 +1565,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    254,
+    358
+   ],
+   "crown": [
+    258,
+    48
+   ],
+   "bark": [
+    186,
+    287,
+    203,
+    512
+   ]
+  }
  },
  {
   "id": "tree_7650988",
@@ -1384,7 +1656,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 15
+  "rank": 15,
+  "perch": {
+   "trunk": [
+    256,
+    381
+   ],
+   "crown": [
+    450,
+    252
+   ],
+   "bark": [
+    203,
+    309,
+    233,
+    512
+   ]
+  }
  },
  {
   "id": "tree_3974447",
@@ -1440,7 +1728,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 11
+  "rank": 11,
+  "perch": {
+   "trunk": [
+    255,
+    358
+   ],
+   "crown": [
+    468,
+    162
+   ],
+   "bark": [
+    233,
+    277,
+    207,
+    512
+   ]
+  }
  },
  {
   "id": "cypress_7160172_a",
@@ -1495,7 +1799,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 14
+  "rank": 14,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    336,
+    234
+   ],
+   "bark": [
+    183,
+    329,
+    102,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662760",
@@ -1652,7 +1972,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    282,
+    358
+   ],
+   "crown": [
+    258,
+    240
+   ],
+   "bark": [
+    160,
+    352,
+    102,
+    512
+   ]
+  }
  },
  {
   "id": "palm-tree_874939",
@@ -1702,7 +2038,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    449
+   ],
+   "crown": [
+    444,
+    102
+   ],
+   "bark": [
+    158,
+    352,
+    315,
+    494
+   ]
+  }
  },
  {
   "id": "bottle_2424259",
@@ -1756,7 +2108,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 0
+  "rank": 0,
+  "perch": {
+   "trunk": [
+    252,
+    234
+   ],
+   "crown": [
+    432,
+    186
+   ],
+   "bark": [
+    153,
+    358,
+    160,
+    512
+   ]
+  }
  },
  {
   "id": "baobab_3974443",
@@ -1811,7 +2179,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    248,
+    467
+   ],
+   "crown": [
+    468,
+    186
+   ],
+   "bark": [
+    190,
+    328,
+    227,
+    512
+   ]
+  }
  },
  {
   "id": "baobab_7160131",
@@ -1866,7 +2250,23 @@
   "eco": "near:baobab_3974443",
   "rarity": "rare",
   "price": 300,
-  "rank": 9
+  "rank": 9,
+  "perch": {
+   "trunk": [
+    256,
+    450
+   ],
+   "crown": [
+    366,
+    90
+   ],
+   "bark": [
+    154,
+    357,
+    119,
+    512
+   ]
+  }
  },
  {
   "id": "boab-tree_3519698",
@@ -1920,7 +2320,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 2
+  "rank": 2,
+  "perch": {
+   "trunk": [
+    292,
+    449
+   ],
+   "crown": [
+    444,
+    156
+   ],
+   "bark": [
+    179,
+    394,
+    205,
+    512
+   ]
+  }
  },
  {
   "id": "savannah_5855077",
@@ -1974,7 +2390,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    321,
+    268
+   ],
+   "crown": [
+    450,
+    96
+   ],
+   "bark": [
+    318,
+    390,
+    151,
+    383
+   ]
+  }
  },
  {
   "id": "flower_2595920",
@@ -2028,7 +2460,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 1
+  "rank": 1,
+  "perch": {
+   "trunk": [
+    252,
+    357
+   ],
+   "crown": [
+    456,
+    252
+   ],
+   "bark": [
+    209,
+    305,
+    318,
+    508
+   ]
+  }
  },
  {
   "id": "cherry-blossom_7160065",
@@ -2102,7 +2550,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    304
+   ],
+   "crown": [
+    456,
+    186
+   ],
+   "bark": [
+    218,
+    293,
+    268,
+    512
+   ]
+  }
  },
  {
   "id": "sakura_14950958",
@@ -2176,7 +2640,23 @@
   "eco": "near:cherry-blossom_7160065",
   "rarity": "rare",
   "price": 300,
-  "rank": 10
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    260,
+    353
+   ],
+   "crown": [
+    468,
+    252
+   ],
+   "bark": [
+    201,
+    342,
+    258,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662742",
@@ -2231,7 +2711,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    231,
+    358
+   ],
+   "crown": [
+    450,
+    168
+   ],
+   "bark": [
+    105,
+    299,
+    230,
+    511
+   ]
+  }
  },
  {
   "id": "tree_1662753",
@@ -2305,7 +2801,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 1
+  "rank": 1,
+  "perch": {
+   "trunk": [
+    191,
+    301
+   ],
+   "crown": [
+    468,
+    252
+   ],
+   "bark": [
+    213,
+    328,
+    217,
+    511
+   ]
+  }
  },
  {
   "id": "tree_2676978",
@@ -2360,7 +2872,23 @@
   "eco": "near:tree_1662742",
   "rarity": "rare",
   "price": 300,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    256,
+    431
+   ],
+   "crown": [
+    384,
+    114
+   ],
+   "bark": [
+    159,
+    352,
+    389,
+    512
+   ]
+  }
  },
  {
   "id": "wisteria_7160176",
@@ -2414,7 +2942,23 @@
   "eco": "host",
   "rarity": "rare",
   "price": 300,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    256,
+    359
+   ],
+   "crown": [
+    462,
+    234
+   ],
+   "bark": [
+    238,
+    273,
+    331,
+    512
+   ]
+  }
  },
  {
   "id": "tree_877700",
@@ -2468,7 +3012,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 2
+  "rank": 2,
+  "perch": {
+   "trunk": [
+    252,
+    363
+   ],
+   "crown": [
+    414,
+    114
+   ],
+   "bark": [
+    190,
+    316,
+    343,
+    512
+   ]
+  }
  },
  {
   "id": "tree_5415090",
@@ -2543,7 +3103,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8
+  "rank": 8,
+  "perch": {
+   "trunk": [
+    256,
+    419
+   ],
+   "crown": [
+    468,
+    252
+   ],
+   "bark": [
+    202,
+    309,
+    226,
+    512
+   ]
+  }
  },
  {
   "id": "balsam-fir_7160072",
@@ -2598,7 +3174,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 9
+  "rank": 9,
+  "perch": {
+   "trunk": [
+    256,
+    325
+   ],
+   "crown": [
+    282,
+    336
+   ],
+   "bark": [
+    156,
+    356,
+    102,
+    512
+   ]
+  }
  },
  {
   "id": "cedar_7160241",
@@ -2653,7 +3245,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 16
+  "rank": 16,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    270,
+    204
+   ],
+   "bark": [
+    225,
+    286,
+    446,
+    512
+   ]
+  }
  },
  {
   "id": "christmas-tree_1301856",
@@ -2708,7 +3316,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    256,
+    445
+   ],
+   "crown": [
+    372,
+    252
+   ],
+   "bark": [
+    201,
+    311,
+    425,
+    512
+   ]
+  }
  },
  {
   "id": "christmas-tree_2387196",
@@ -2763,7 +3387,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 10
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    248,
+    384
+   ],
+   "crown": [
+    348,
+    162
+   ],
+   "bark": [
+    195,
+    302,
+    456,
+    512
+   ]
+  }
  },
  {
   "id": "pine-tree_1447903",
@@ -2818,7 +3458,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    256,
+    419
+   ],
+   "crown": [
+    282,
+    72
+   ],
+   "bark": [
+    222,
+    287,
+    399,
+    512
+   ]
+  }
  },
  {
   "id": "pine-tree_3632765",
@@ -2873,7 +3529,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 14
+  "rank": 14,
+  "perch": {
+   "trunk": [
+    256,
+    411
+   ],
+   "crown": [
+    366,
+    192
+   ],
+   "bark": [
+    161,
+    354,
+    385,
+    512
+   ]
+  }
  },
  {
   "id": "pine_2069275",
@@ -2928,7 +3600,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 12
+  "rank": 12,
+  "perch": {
+   "trunk": [
+    256,
+    421
+   ],
+   "crown": [
+    312,
+    90
+   ],
+   "bark": [
+    188,
+    324,
+    322,
+    512
+   ]
+  }
  },
  {
   "id": "pine_6248093",
@@ -2983,7 +3671,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 1
+  "rank": 1,
+  "perch": {
+   "trunk": [
+    256,
+    448
+   ],
+   "crown": [
+    354,
+    186
+   ],
+   "bark": [
+    192,
+    319,
+    428,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1208508",
@@ -3038,7 +3742,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 15
+  "rank": 15,
+  "perch": {
+   "trunk": [
+    256,
+    434
+   ],
+   "crown": [
+    306,
+    120
+   ],
+   "bark": [
+    225,
+    286,
+    414,
+    512
+   ]
+  }
  },
  {
   "id": "tree_4881633",
@@ -3093,7 +3813,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 17
+  "rank": 17,
+  "perch": {
+   "trunk": [
+    256,
+    440
+   ],
+   "crown": [
+    264,
+    78
+   ],
+   "bark": [
+    220,
+    291,
+    420,
+    512
+   ]
+  }
  },
  {
   "id": "tree_9113200",
@@ -3148,7 +3884,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8
+  "rank": 8,
+  "perch": {
+   "trunk": [
+    256,
+    455
+   ],
+   "crown": [
+    372,
+    210
+   ],
+   "bark": [
+    192,
+    319,
+    432,
+    512
+   ]
+  }
  },
  {
   "id": "tree_9113212",
@@ -3222,7 +3974,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    256,
+    252
+   ],
+   "crown": [
+    456,
+    204
+   ],
+   "bark": [
+    133,
+    378,
+    136,
+    512
+   ]
+  }
  },
  {
   "id": "tree_6248040",
@@ -3296,7 +4064,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    234,
+    463
+   ],
+   "crown": [
+    432,
+    102
+   ],
+   "bark": [
+    196,
+    273,
+    290,
+    512
+   ]
+  }
  },
  {
   "id": "bush_9113299",
@@ -3404,7 +4188,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 11
+  "rank": 11,
+  "perch": {
+   "trunk": [
+    256,
+    350
+   ],
+   "crown": [
+    468,
+    252
+   ],
+   "bark": [
+    173,
+    340,
+    308,
+    492
+   ]
+  }
  },
  {
   "id": "mango_7160095",
@@ -3459,7 +4259,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8
+  "rank": 8,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    462,
+    222
+   ],
+   "bark": [
+    213,
+    298,
+    248,
+    512
+   ]
+  }
  },
  {
   "id": "palm-tree_1861749",
@@ -3509,7 +4325,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    462,
+    180
+   ],
+   "bark": [
+    170,
+    341,
+    263,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662722",
@@ -3559,7 +4391,23 @@
   "eco": "near:banana",
   "rarity": "rare",
   "price": 300,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    256,
+    382
+   ],
+   "crown": [
+    462,
+    132
+   ],
+   "bark": [
+    177,
+    334,
+    362,
+    512
+   ]
+  }
  },
  {
   "id": "jacaranda_7160062",
@@ -3613,7 +4461,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    444,
+    210
+   ],
+   "bark": [
+    218,
+    293,
+    281,
+    512
+   ]
+  }
  },
  {
   "id": "peacock_7160193",
@@ -3667,7 +4531,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    462,
+    228
+   ],
+   "bark": [
+    228,
+    283,
+    183,
+    512
+   ]
+  }
  },
  {
   "id": "tree_3195838",
@@ -3721,7 +4601,23 @@
   "eco": "host",
   "rarity": "rare",
   "price": 300,
-  "rank": 9
+  "rank": 9,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    468,
+    186
+   ],
+   "bark": [
+    233,
+    278,
+    183,
+    512
+   ]
+  }
  },
  {
   "id": "tree_9702660",
@@ -3776,7 +4672,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    350
+   ],
+   "crown": [
+    468,
+    204
+   ],
+   "bark": [
+    189,
+    324,
+    280,
+    491
+   ]
+  }
  },
  {
   "id": "tree_7284239",
@@ -3830,7 +4742,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 2
+  "rank": 2,
+  "perch": {
+   "trunk": [
+    262,
+    358
+   ],
+   "crown": [
+    468,
+    252
+   ],
+   "bark": [
+    173,
+    337,
+    336,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662762",
@@ -3884,7 +4812,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    259,
+    452
+   ],
+   "crown": [
+    324,
+    168
+   ],
+   "bark": [
+    206,
+    305,
+    381,
+    512
+   ]
+  }
  },
  {
   "id": "willow",
@@ -3958,7 +4902,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    256,
+    433
+   ],
+   "crown": [
+    438,
+    252
+   ],
+   "bark": [
+    202,
+    309,
+    235,
+    512
+   ]
+  }
  },
  {
   "id": "bamboo",
@@ -3972,9 +4932,9 @@
   "blurb": "Bamboo is a giant grass, not a tree. At its peak Moso bamboo can shoot up about a metre in a single day.",
   "faces": [
    {
-    "cx": 255.4,
-    "cy": 382.7,
-    "eyeSpan": 54.0
+    "cx": 255.6,
+    "cy": 206,
+    "eyeSpan": 62
    }
   ],
   "idle": {
@@ -3982,8 +4942,8 @@
    "frame": 536,
    "faceOffsetB": [
     [
-     0.0,
-     3.59
+     0,
+     8.57
     ]
    ],
    "squash": 0.028
@@ -4007,7 +4967,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    256,
+    376
+   ],
+   "crown": [
+    348,
+    72
+   ],
+   "bark": [
+    214,
+    333,
+    356,
+    512
+   ]
+  }
  },
  {
   "id": "aloe",
@@ -4056,7 +5032,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 0
+  "rank": 0,
+  "perch": {
+   "trunk": [
+    256,
+    316
+   ],
+   "crown": [
+    216,
+    198
+   ],
+   "bark": [
+    145,
+    366,
+    102,
+    512
+   ]
+  }
  },
  {
   "id": "london",
@@ -4130,7 +5122,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 18
+  "rank": 18,
+  "perch": {
+   "trunk": [
+    256,
+    267
+   ],
+   "crown": [
+    450,
+    228
+   ],
+   "bark": [
+    221,
+    303,
+    247,
+    512
+   ]
+  }
  },
  {
   "id": "walnut",
@@ -4205,7 +5213,23 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 12
+  "rank": 12,
+  "perch": {
+   "trunk": [
+    248,
+    336
+   ],
+   "crown": [
+    468,
+    252
+   ],
+   "bark": [
+    213,
+    299,
+    265,
+    512
+   ]
+  }
  },
  {
   "id": "orange",
@@ -4260,7 +5284,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 2
+  "rank": 2,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    456,
+    252
+   ],
+   "bark": [
+    209,
+    297,
+    292,
+    512
+   ]
+  }
  },
  {
   "id": "peach",
@@ -4335,7 +5375,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    259,
+    405
+   ],
+   "crown": [
+    462,
+    216
+   ],
+   "bark": [
+    218,
+    293,
+    234,
+    512
+   ]
+  }
  },
  {
   "id": "cacao",
@@ -4390,7 +5446,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 0
+  "rank": 0,
+  "perch": {
+   "trunk": [
+    238,
+    402
+   ],
+   "crown": [
+    414,
+    240
+   ],
+   "bark": [
+    208,
+    288,
+    213,
+    512
+   ]
+  }
  },
  {
   "id": "mangrove",
@@ -4439,7 +5511,23 @@
   "eco": "water",
   "rarity": "rare",
   "price": 300,
-  "rank": 2
+  "rank": 2,
+  "perch": {
+   "trunk": [
+    256,
+    446
+   ],
+   "crown": [
+    456,
+    222
+   ],
+   "bark": [
+    140,
+    371,
+    246,
+    512
+   ]
+  }
  },
  {
   "id": "cottonwood",
@@ -4513,7 +5601,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    256,
+    315
+   ],
+   "crown": [
+    462,
+    192
+   ],
+   "bark": [
+    213,
+    298,
+    233,
+    512
+   ]
+  }
  },
  {
   "id": "joshua",
@@ -4527,9 +5631,9 @@
   "blurb": "Not a true tree but a giant yucca. It depends on one tiny moth to pollinate its flowers.",
   "faces": [
    {
-    "cx": 254.5,
-    "cy": 286.5,
-    "eyeSpan": 52.0
+    "cx": 255.7,
+    "cy": 233,
+    "eyeSpan": 80
    }
   ],
   "idle": {
@@ -4537,8 +5641,8 @@
    "frame": 536,
    "faceOffsetB": [
     [
-     0.0,
-     6.29
+     0,
+     7.81
     ]
    ],
    "squash": 0.028
@@ -4562,7 +5666,23 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    256,
+    340
+   ],
+   "crown": [
+    456,
+    186
+   ],
+   "bark": [
+    228,
+    284,
+    260,
+    512
+   ]
+  }
  },
  {
   "id": "candelabra",
@@ -4611,7 +5731,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    256,
+    319
+   ],
+   "crown": [
+    258,
+    240
+   ],
+   "bark": [
+    194,
+    319,
+    299,
+    512
+   ]
+  }
  },
  {
   "id": "cactus1",
@@ -4660,7 +5796,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    260,
+    387
+   ],
+   "crown": [
+    468,
+    180
+   ],
+   "bark": [
+    209,
+    327,
+    102,
+    512
+   ]
+  }
  },
  {
   "id": "cactus2",
@@ -4863,7 +6015,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 9
+  "rank": 9,
+  "perch": {
+   "trunk": [
+    252,
+    358
+   ],
+   "crown": [
+    444,
+    252
+   ],
+   "bark": [
+    207,
+    304,
+    189,
+    512
+   ]
+  }
  },
  {
   "id": "oak",
@@ -4917,7 +6085,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 19
+  "rank": 19,
+  "perch": {
+   "trunk": [
+    256,
+    369
+   ],
+   "crown": [
+    444,
+    246
+   ],
+   "bark": [
+    171,
+    339,
+    349,
+    512
+   ]
+  }
  },
  {
   "id": "ashtree",
@@ -4971,7 +6155,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 12
+  "rank": 12,
+  "perch": {
+   "trunk": [
+    252,
+    358
+   ],
+   "crown": [
+    462,
+    126
+   ],
+   "bark": [
+    171,
+    341,
+    246,
+    512
+   ]
+  }
  },
  {
   "id": "birch",
@@ -5045,7 +6245,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    258,
+    337
+   ],
+   "crown": [
+    462,
+    210
+   ],
+   "bark": [
+    223,
+    288,
+    249,
+    512
+   ]
+  }
  },
  {
   "id": "poplar",
@@ -5119,7 +6335,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 11
+  "rank": 11,
+  "perch": {
+   "trunk": [
+    256,
+    395
+   ],
+   "crown": [
+    420,
+    198
+   ],
+   "bark": [
+    238,
+    273,
+    178,
+    512
+   ]
+  }
  },
  {
   "id": "linden",
@@ -5193,7 +6425,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 17
+  "rank": 17,
+  "perch": {
+   "trunk": [
+    256,
+    417
+   ],
+   "crown": [
+    438,
+    234
+   ],
+   "bark": [
+    238,
+    273,
+    262,
+    512
+   ]
+  }
  },
  {
   "id": "almond",
@@ -5268,7 +6516,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    256,
+    332
+   ],
+   "crown": [
+    462,
+    84
+   ],
+   "bark": [
+    228,
+    283,
+    298,
+    512
+   ]
+  }
  },
  {
   "id": "eucalyptus",
@@ -5331,7 +6595,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 8
+  "rank": 8,
+  "perch": {
+   "trunk": [
+    256,
+    363
+   ],
+   "crown": [
+    456,
+    252
+   ],
+   "bark": [
+    214,
+    299,
+    165,
+    512
+   ]
+  }
  },
  {
   "id": "tree_1662746",
@@ -5385,7 +6665,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 5
+  "rank": 5,
+  "perch": {
+   "trunk": [
+    254,
+    461
+   ],
+   "crown": [
+    468,
+    114
+   ],
+   "bark": [
+    138,
+    358,
+    199,
+    512
+   ]
+  }
  },
  {
   "id": "japaneselarch",
@@ -5440,7 +6736,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 9
+  "rank": 9,
+  "perch": {
+   "trunk": [
+    262,
+    429
+   ],
+   "crown": [
+    276,
+    66
+   ],
+   "bark": [
+    238,
+    285,
+    409,
+    495
+   ]
+  }
  },
  {
   "id": "bonsai",
@@ -5489,7 +6801,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 0
+  "rank": 0,
+  "perch": {
+   "trunk": [
+    256,
+    353
+   ],
+   "crown": [
+    390,
+    162
+   ],
+   "bark": [
+    102,
+    409,
+    320,
+    512
+   ]
+  }
  },
  {
   "id": "juniper",
@@ -5544,7 +6872,23 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 6
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    235,
+    358
+   ],
+   "crown": [
+    456,
+    246
+   ],
+   "bark": [
+    170,
+    273,
+    263,
+    512
+   ]
+  }
  },
  {
   "id": "pine",
@@ -5599,7 +6943,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 13
+  "rank": 13,
+  "perch": {
+   "trunk": [
+    256,
+    412
+   ],
+   "crown": [
+    390,
+    252
+   ],
+   "bark": [
+    182,
+    329,
+    392,
+    512
+   ]
+  }
  },
  {
   "id": "pine2",
@@ -5654,7 +7014,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 11
+  "rank": 11,
+  "perch": {
+   "trunk": [
+    256,
+    438
+   ],
+   "crown": [
+    294,
+    90
+   ],
+   "bark": [
+    134,
+    377,
+    132,
+    512
+   ]
+  }
  },
  {
   "id": "pine3",
@@ -5709,7 +7085,23 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 2
+  "rank": 2,
+  "perch": {
+   "trunk": [
+    256,
+    420
+   ],
+   "crown": [
+    306,
+    114
+   ],
+   "bark": [
+    177,
+    334,
+    400,
+    512
+   ]
+  }
  },
  {
   "id": "sequoia",
@@ -5764,7 +7156,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 18
+  "rank": 18,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    456,
+    210
+   ],
+   "bark": [
+    192,
+    317,
+    194,
+    512
+   ]
+  }
  },
  {
   "id": "moneytree",
@@ -5813,7 +7221,23 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 1
+  "rank": 1,
+  "perch": {
+   "trunk": [
+    256,
+    295
+   ],
+   "crown": [
+    462,
+    168
+   ],
+   "bark": [
+    161,
+    350,
+    258,
+    512
+   ]
+  }
  },
  {
   "id": "banana",
@@ -5863,7 +7287,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 1
+  "rank": 1,
+  "perch": {
+   "trunk": [
+    256,
+    296
+   ],
+   "crown": [
+    456,
+    222
+   ],
+   "bark": [
+    176,
+    335,
+    263,
+    512
+   ]
+  }
  },
  {
   "id": "tree1",
@@ -5917,7 +7357,23 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 10
+  "rank": 10,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    468,
+    240
+   ],
+   "bark": [
+    222,
+    285,
+    233,
+    512
+   ]
+  }
  },
  {
   "id": "tree2",
@@ -5991,7 +7447,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 9
+  "rank": 9,
+  "perch": {
+   "trunk": [
+    263,
+    322
+   ],
+   "crown": [
+    390,
+    168
+   ],
+   "bark": [
+    245,
+    280,
+    210,
+    512
+   ]
+  }
  },
  {
   "id": "tree3",
@@ -6065,7 +7537,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 14
+  "rank": 14,
+  "perch": {
+   "trunk": [
+    256,
+    340
+   ],
+   "crown": [
+    432,
+    252
+   ],
+   "bark": [
+    190,
+    321,
+    320,
+    509
+   ]
+  }
  },
  {
   "id": "tree4",
@@ -6120,7 +7608,23 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 7
+  "rank": 7,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    438,
+    228
+   ],
+   "bark": [
+    214,
+    298,
+    183,
+    512
+   ]
+  }
  },
  {
   "id": "tree5",
@@ -6174,7 +7678,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 3
+  "rank": 3,
+  "perch": {
+   "trunk": [
+    289,
+    318
+   ],
+   "crown": [
+    384,
+    144
+   ],
+   "bark": [
+    200,
+    317,
+    249,
+    512
+   ]
+  }
  },
  {
   "id": "tree6",
@@ -6228,7 +7748,23 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 11
+  "rank": 11,
+  "perch": {
+   "trunk": [
+    256,
+    467
+   ],
+   "crown": [
+    468,
+    180
+   ],
+   "bark": [
+    153,
+    358,
+    296,
+    512
+   ]
+  }
  },
  {
   "id": "tree7",
@@ -6303,7 +7839,23 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8
+  "rank": 8,
+  "perch": {
+   "trunk": [
+    262,
+    425
+   ],
+   "crown": [
+    456,
+    252
+   ],
+   "bark": [
+    198,
+    308,
+    360,
+    512
+   ]
+  }
  },
  {
   "id": "reforestation_6968217",
@@ -7583,6 +9135,34 @@
   ],
   "baseX": 255.5,
   "src": "mistletoe",
+  "dir": "weeds",
+  "art": true
+ },
+ {
+  "id": "ivy",
+  "role": "weed",
+  "name": "Common Ivy",
+  "sci": "Hedera helix",
+  "biome": "any",
+  "size": 0.3,
+  "leaf": "evergreen",
+  "native": "Europe and Western Asia",
+  "blurb": "Ivy holds on with tiny sticky rootlets and does not drink from its host. A big tree hardly notices, but a young one gets smothered in shade.",
+  "faces": [],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [],
+   "squash": 0.028
+  },
+  "bbox": [
+   14,
+   0,
+   498,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "ivy",
   "dir": "weeds",
   "art": true
  },

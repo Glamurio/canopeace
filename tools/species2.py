@@ -81,6 +81,7 @@ WEED={
  'nettle':(W,'Stinging Nettle','Urtica dioica','any',0.42,'none','Europe','Tiny glass-like hairs break off when touched and inject an itchy mix. Young nettle leaves are edible once cooked.'),
  'mistletoe':(W,'Mistletoe','Viscum album','any',0.2,'evergreen','Europe','A half parasite that grows on branches and taps the tree for water. Birds spread the sticky seeds from tree to tree.'),
 }
+WEED['ivy']=(W,'Common Ivy','Hedera helix','any',0.3,'evergreen','Europe and Western Asia','Ivy holds on with tiny sticky rootlets and does not drink from its host. A big tree hardly notices, but a young one gets smothered in shade.')
 OTHER.update(WEED)
 for k in ['oasis_5808378','fuji_4128307','swamp']: OTHER[k]=('biome-icon',{'oasis_5808378':'Desert','fuji_4128307':'Zen Garden','swamp':'Swamp'}[k],'','-',1,'none','','')
 for k,n in [('rain','Rain'),('snow','Snow'),('storm','Storm'),('sun','Heat wave'),('sandstorm','Sandstorm')]: OTHER[k]=('weather-icon',n,'','-',1,'none','','')

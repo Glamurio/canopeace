@@ -180,7 +180,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       if (z !== t.zzFrame) { t.zzFrame = z; const i = status.querySelector('.sleep'); if (i) i.src = ZZ[z] }
     }
   }
-  t.destroy = () => { unwatchPixels(body); live.delete(t); el.remove() }
+  t.destroy = () => { unwatchPixels(body); live.delete(t); status.remove(); el.remove() }
   t.setSeason(season); t.setExpr(expr); t.setFrame(0)
   live.add(t)
   return t

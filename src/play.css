@@ -331,3 +331,25 @@ body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
 .pin.done .disc { background: var(--leaf); } .pin.next .disc { background: #ffd56b; } .pin:hover { z-index: 3; }
 .pin.locked { cursor: default; } .pin.locked .disc { background: #cdd8d6; } .pin.locked img { filter: brightness(0); opacity: .35; } .pin.locked .lb { background: #dfe5e0; }
 .pin.up { translate: -50% -58%; } .pin.up .lb { order: -1; margin: 0 0 -6px; }
+
+/* --- round 10: pick a friend, status layer, bits, credits --- */
+.status { z-index: 4000; }
+#shop .card .pic { margin-top: 2px; }
+#tools button.barred { filter: grayscale(1); opacity: .45; cursor: not-allowed; }
+.card.entry .tags { gap: 9px; margin: 10px 0 12px; } .card.entry .tag { font-size: 18px; padding: 4px 14px 5px; border-radius: 13px; }
+.panel.pick { width: min(1040px, 95vw) !important; padding: 18px 24px 26px; } .panel.pick .lead { text-align: center; font-size: 19px; margin-bottom: 14px; }
+.panel.pick.intro { width: min(680px, 94vw) !important; } .newline.red { background: #ff8a7a; } .pick .say { font-size: 24px; font-weight: 700; margin: 0 0 8px; }
+.modal .panel .newline { border-radius: 20px 20px 0 0; }
+.offers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.modal .offers button { display: flex; flex-direction: column; align-items: center; gap: 6px; background: #fff; padding: 16px 16px 18px; border-radius: 24px; text-align: center; position: relative; }
+.modal .offers button:hover { background: #fff3c4; } .offers img { width: 150px; height: 150px; object-fit: contain; } .offers b { font-size: 25px; } .offers span { font-size: 17px; font-weight: 500; line-height: 1.3; }
+.offers small { position: absolute; right: 10px; top: 10px; font-size: 14px; background: #ffe27a; border: 3px solid var(--ink); border-radius: 10px; padding: 0 8px; }
+/* friends on a tree get a white edge so they stand out from the bark */
+.friend.sit > img { filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff); }
+.friend.sit .web + img { filter: none; }
+.bit { position: absolute; width: 24px; height: 24px; margin: -12px; opacity: 0; animation: bit 1.5s linear forwards; z-index: 4400; } .bit svg { display: block; width: 100%; height: 100%; }
+.bit.pollen { width: 13px; height: 13px; } .bit.bloom { width: 27px; height: 27px; animation-name: bloom; } .bit.sing { width: 30px; height: 30px; }
+@keyframes bit { 0% { opacity: 0; transform: translate(0, 0) rotate(-14deg) } 12% { opacity: 1 } 50% { transform: translate(var(--dx), calc(var(--dy) * .5)) rotate(16deg) } 75% { opacity: 1 } 100% { opacity: 0; transform: translate(0, var(--dy)) rotate(-14deg) } }
+@keyframes bloom { 0% { opacity: 0; transform: scale(0) } 18% { opacity: 1; transform: scale(1.25) } 30%, 75% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(.6) } }
+#unlockgrid { display: grid; grid-template-columns: 1fr 1fr; } #unlockgrid .ushead { grid-column: 1 / -1; margin: 6px 0 0; } @media (max-width: 900px) { #unlockgrid { grid-template-columns: 1fr; } }
+.creditsbox { max-height: 88vh; overflow-y: auto; } .creditsbox h3 { margin: 14px 0 4px; } .creditsbox p { margin: 0 0 6px; } .creditsbox .music { white-space: pre-line; line-height: 1.45; }

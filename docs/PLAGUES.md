@@ -1,50 +1,51 @@
 # Plagues
 
-Trees get scared, needs and the clock stand still, tools turn angry. The music fades, the alarm rings three times, the text appears, then the swarm comes in from every side with its own song. New pests stop after 30 seconds. When the last one is gone the biome's song fades back in.
+**Order of events:** the music fades, the alarm rings three times, the choir sings with "Ye who stands in defiance of God...", and the swarm breaks out on its last note. New pests arrive for 30 seconds. The plague ends as soon as no pest is left, even if more were on their way. Then the song fades back and a new pest gets its discovery card.
 
-| Plague | How they move | Damage | Song |
-|---|---|---|---|
-| Locusts | fly in droves, flutter around crowns, switch trees every few seconds | 0.25 every 0.3 s each | Killers |
-| Termites | crawl on the ground, hang on to trunks | 1.55 every 0.95 s each | Burn the World Waltz |
-| Aphids | hop in, stick to a tree, jiggle, multiply every 2 to 3 s | 0.45 every 0.8 s each | Rhinoceros |
+| Plague | Where | Hits | What they do | Song |
+|---|---|---|---|---|
+| Locusts | everywhere | 3 | fly to a tree in droves and nibble its crown | Killers |
+| Termites | Desert, Savannah, Tropical | 3 | crawl to a trunk and bite | Burn the World Waltz |
+| Aphids | Temperate, Orchard | 3 | hop on and double about every 1.3 seconds | Rhinoceros |
+| Slugs | Temperate, Orchard | 6 | slow, eat every tree, seedling and weed they touch | Nano Hoedown |
+| Rats | everywhere else | 3 | four waves, spread over many trees, eat seedlings in one bite | Ready Aim Fire |
+| Desert rats | Desert, Savannah | 3 | the same, also called Plague of Rats | Ready Aim Fire |
+| Moths | everywhere, only at night | 3 | land, lay eggs, fly on. Eggs (1 hit) hatch after 3 seconds into three grubs (2 hits) | Reformat |
 
-- **When:** first one once 4 trees are alive and one is nearly grown. The gap shrinks from about 3 minutes to 70 seconds as the garden fills up.
-- **How many:** grows with the number and size of trees, plus 14 percent for every plague survived in this run.
-- **Glove:** three hits each, and it hits everything under it. **Spray gun** (60 wood): one puff.
-- **Arachne** catches whatever comes near her tree. Butters does not fight.
-- A destroyed tree makes termites and aphids bounce off to the next one.
-- Reloading does not help. The same plague starts again.
+- **First plague:** needs 5 living trees, 3 of them big, and 250 sap collected. The very first one ever also stops the game and explains itself.
+- **After that:** needs 4 trees, 2 of them big. The pause is 75 to 195 seconds, plus 20 seconds for every tree lost, so a wounded garden can recover.
+- **Tools:** only the glove and the spray gun work. The spray gun needs one puff, two for slugs.
 
-Numbers live in `src/pests.js`. Sprites come from `assets/pests` through `tools/bugs.py`, angry tools from `tools/angry.py`.
+Numbers live at the top of `src/pests.js`.
 
-## Bot results (18 minutes, not a playtest with people)
-- The first two or three plagues cost 0 trees. From the fourth on, a careful bot with the glove loses 1 to 7 trees a time, a sloppy one up to a whole garden.
-- Goals took 8 to 13 minutes in Temperate, Orchard, Tropical, Alpine and Swamp. Savannah and Zen Garden were not tried. The Desert missed its old goal of 9,000 (5,400 sap after 15 minutes), so the goal is now 6,000. That new number was not re-run.
+## Bot results
+Average trees lost per plague, no friends, glove only. The bot sees everything and never panics, so people will lose more.
 
-## More pests, easiest art first
-| Pest | How it could play | Art |
+| Garden | Locusts | Termites | Aphids | Slugs | Rats | Moths |
+|---|---|---|---|---|---|---|
+| 6 trees, first plague, fair player | 0 | 0.5 | 0.5 | 0.3 | 0.5 | 0 |
+| 10 trees, third plague, fair player | 4.5 | 2.8 | 3.8 | 3.8 | 6.3 | 5.8 |
+| 10 trees, third plague, good player | 1 | 1.3 | 1.8 | 0 | 0 | 0 |
+| 10 trees, third plague, near perfect | 0 | 0 | 0 | 0 | 0 | 0 |
+| 16 trees, sixth plague, good player | 5.5 | 3.3 | 4 | 4.5 | 1.3 | 2.5 |
+
+With the spray gun the same bot lost nothing.
+
+## More pests, by biome (ideas)
+| Biome | Pest | How it could play |
 |---|---|---|
-| Caterpillar | slow, eats a growing hole into one crown, turns into a butterfly if ignored | very easy |
-| Snail or slug | slow and tough, eats sprouts only | very easy |
-| Mosquito | does nothing to trees, steals sap drops | very easy |
-| Bark beetle | burrows into conifers, only shows when it comes out | easy, any beetle |
-| Mole | pops up and throws young plants out of the ground | easy |
-| Crow | takes seeds and sap drops from the ground | easy |
-| Squirrel | steals cones and fruit | easy |
-| Goat or deer | one big visitor with lots of health, eats sprouts | easy |
-| Stink bug | leaves a cloud that hides trees | medium |
-| Spider mite | tiny red dots, only in Heat | hard, too small to read |
+| Swamp | Mosquitoes | leave trees alone but steal sap drops |
+| Swamp | Beaver | one big animal with lots of health, fells a tree if nobody stops it |
+| Taiga | Bark beetles | hide inside conifers, only hittable when they come out |
+| Taiga | Moose | walks through and eats young trees |
+| Zen Garden | Deer | bow first, then eat blossoms. Leave when swatted once |
+| Zen Garden | Japanese beetles | drop from the sky onto one tree and strip it |
+| Tropical | Leafcutter ants | walk in one long line and carry leaves away. Break the line to stop them |
+| Tropical | Monkeys | steal fruit and throw it at the glove |
+| Savannah | Elephant | a boss. Pushes over a tree unless hit very often |
+| Desert | Scorpions | sting the glove, it stops working for a second |
+| Orchard | Crows | steal seeds and sap from the ground |
+| Everywhere | Caterpillar | slow, eats one crown, turns into a butterfly if left alone |
 
-## What wood could be for
-| Idea | What it does | Real thing |
-|---|---|---|
-| Duck pond | ducks snap up pests nearby | ducks were proposed against the 2020 locust outbreak |
-| Nesting box | a great tit picks off one pest every second | general knowledge |
-| Frog log | a frog catches pests in reach with its tongue | general knowledge |
-| Sticky band | wrapped around a trunk, stops the next 10 crawlers | general knowledge |
-| Net | covers one tree, locusts cannot land | netting gives some protection |
-| Sprinkler | waters everything near it | |
-| Beehive | more sap from trees in bloom | |
-| Bigger glove, longer spray | permanent upgrades | |
-
-Suggested split: permanent upgrades in the main menu, buildings placed during a run. Both paid with wood, so felling a tree becomes a choice.
+## What wood could still be for (ideas)
+Duck pond, frog log, nets against locusts, sticky bands against crawlers, sprinkler, tool upgrades.

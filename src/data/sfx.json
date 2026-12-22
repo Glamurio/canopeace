@@ -331,12 +331,6 @@
   "note": "A friend moves in",
   "vol": 0.3
  },
- "friend.leave": {
-  "file": "sfx/vocal-cute-pop-01.ogg",
-  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Pop 01.ogg",
-  "note": "A friend leaves because its tree was felled",
-  "vol": 0.4
- },
  "friend.worm": {
   "file": "sfx/splat-short-03.ogg",
   "source": "SPLATS - SQUELCHES - (36)/SPLAT Short 03.ogg",
@@ -413,5 +407,76 @@
   "source": "FOOTSTEPS - WALKING - RUNNING - (93)/FOOTSTEPS Walk Single Step Crunch Wood 10.ogg",
   "note": "A branch snaps under the snow",
   "vol": 0.6
+ },
+ "plague.choir": {
+  "file": "sfx/freesound-community-dark-choir-01-87395.mp3",
+  "note": "with the text before a plague, which breaks out on the last note",
+  "vol": 0.9
+ },
+ "pest.lay": {
+  "file": "sfx/splat-short-01.ogg",
+  "source": "SPLATS - SQUELCHES - (36)/SPLAT Short 01.ogg",
+  "note": "a moth lays eggs",
+  "vol": 0.35
+ },
+ "pest.hatch": {
+  "file": "sfx/pop-sucker-04.ogg",
+  "source": "POPS - BURSTS - (26)/POP Sucker 04.ogg",
+  "note": "grubs hatch",
+  "vol": 0.5
+ },
+ "pest.slime": {
+  "file": "sfx/splat-squelch-long-01.ogg",
+  "source": "SPLATS - SQUELCHES - (36)/SPLAT Squelch Long 01.ogg",
+  "note": "a slug eats",
+  "vol": 0.3
+ },
+ "pest.gobble": {
+  "file": "sfx/vocal-evil-grunt-chomp-02.ogg",
+  "source": "VOCAL EVIL - HITS - DEATHS - GROANS - (86)/VOCAL EVIL Grunt Chomp 02.ogg",
+  "note": "a seedling is eaten in one bite",
+  "vol": 0.4
+ },
+ "friend.pick": {
+  "file": "sfx/success-tune-happy-sticks-upwards-02.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Upwards 02.ogg",
+  "note": "pick one of three friends",
+  "vol": 0.5
+ },
+ "friend.hop": {
+  "file": "sfx/bounce-twang-spring-05.ogg",
+  "source": "BOUNCES - SPRINGS - TWANGS - (47)/BOUNCE Twang Spring 05.ogg",
+  "note": "a friend hops to another tree",
+  "vol": 0.3
+ },
+ "friend.munch": {
+  "file": "sfx/vocal-cute-slurp-02.ogg",
+  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Slurp 02.ogg",
+  "note": "the goose eats a weed",
+  "vol": 0.3
+ },
+ "friend.honk": {
+  "file": "sfx/vocal-cute-call-angry-01.ogg",
+  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Angry 01.ogg",
+  "note": "the goose finds a weed",
+  "vol": 0.25
+ },
+ "friend.bury": {
+  "file": "sfx/impact-digging-shovel-metal-clang-short-01.ogg",
+  "source": "IMPACTS - HITS - (50)/IMPACT Digging Shovel Metal Clang Short 01.ogg",
+  "note": "the jay buries a seed",
+  "vol": 0.25
+ },
+ "friend.bee": {
+  "file": "sfx/success-chime-ascending-sparkle-05.ogg",
+  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Ascending Sparkle 05.ogg",
+  "note": "a bee pollinates a tree",
+  "vol": 0.15
+ },
+ "friend.pounce": {
+  "file": "sfx/swipe-whoosh-hit-02.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh Hit 02.ogg",
+  "note": "a guard hits a pest",
+  "vol": 0.35
  }
 }

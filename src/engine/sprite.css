@@ -6,8 +6,8 @@
 .sprite .body.b canvas + canvas { visibility: visible; }
 .sprite .face { position: absolute; pointer-events: none; }
 .sprite .face svg { width: 100%; height: 100%; display: block; overflow: visible; }
-.sprite .status { position: absolute; display: flex; flex-direction: row-reverse; gap: 2%; pointer-events: none; }
-.sprite .status img { height: 100%; aspect-ratio: 1; display: block; }
+.status { position: absolute; display: flex; flex-direction: row-reverse; gap: 2%; pointer-events: none; }
+.status img { height: 100%; aspect-ratio: 1; display: block; }
 .sprite .mistletoe { position: absolute; display: none; pointer-events: none; }
 .sprite.dead .body, .sprite.dead .mistletoe { filter: saturate(0.35) brightness(0.9); }
 .sprite.silhouette .body, .sprite.silhouette .mistletoe { filter: brightness(0) opacity(0.82); }
@@ -16,3 +16,4 @@
 .sprite.flash .face, .sprite.flash .status { display: none; }
 .sprite.hover .body { filter: drop-shadow(0 0 0 #fff) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff); }
 .sprite.hover.chop .body { filter: drop-shadow(3px 0 0 #ff6f86) drop-shadow(-3px 0 0 #ff6f86) drop-shadow(0 3px 0 #ff6f86) drop-shadow(0 -3px 0 #ff6f86); }
+.sprite .ivy { position: absolute; inset: 0; pointer-events: none; } .sprite .ivy img { position: absolute; width: auto; }

@@ -1,33 +1,47 @@
 # Friends
 
-**One rule:** one fully grown tree has room for one friend.
+**One rule:** whenever a tree is fully grown, you pick one of three friends. It is free.
 
-- Each friend exists once. That keeps them characters, and stops stacking.
-- Homebodies sit on a random free grown tree. Fell it and they leave.
-- Wanderers walk the ground. They need a grown tree as a home too. If it is felled they move to another free one, and only leave if there is none.
-- Shrubs do not count as trees.
+- The three are drawn at random from all unlocked friends. The same animal can come more than once.
+- Ant, earthworm, butterfly and stag beetle are there from the start. The others are unlocked with wood.
+- There is one friend per grown tree at most. If you lose trees, you get no new pick until you have more grown trees than friends.
+- Friends that live on a tree hop to the next free one if it goes. If there is none they drop to the ground and wiggle until one is free.
+- Boosts show as leaves (growth), gold dust (more sap) and blossoms (pollinated), never as text.
+- Right click a friend or a tree to read about it.
 
-| Friend | Animal | Form | Sap | What they do |
+| Friend | Lives | Wood | At most | What it does |
 |---|---|---|---|---|
-| Anton | Red wood ant | Wanderer | 150 | picks up sap |
-| Wormy | Earthworm | Wanderer | 200 | a visited plant grows twice as fast for 45 seconds |
-| Lousel | Woodlouse | Homebody | 150 | mulch needs 2 leaves, not 3 (only shown once Leaf mulch is unlocked) |
-| Staggle | Stag beetle | Homebody | 200 | twice the wood from felled trees |
-| Cady | Cicada | Homebody | 250 | sings every 40 seconds, every tree drops sap |
-| Butters | Butterfly | Wanderer, flies | 250 | a visited grown tree drops double sap for 45 seconds |
-| Arachne | Spider | Homebody | 300 | pests that come near her tree get stuck in her web |
+| Red Wood Ant | ground | free | | picks up sap |
+| Earthworm | ground | free | | a visited plant grows twice as fast for 45 seconds |
+| Butterfly | air | free | | a visited grown tree drops sap twice as often for 45 seconds |
+| Stag Beetle | trunk | free | 3 | more wood from felled trees |
+| Woodlouse | trunk | 15 | 2 | leaf mulch needs one leaf less (needs Leaf mulch) |
+| Cicada | trunk | 20 | | every tree drops sap every 40 seconds |
+| Goose | ground | 25 | | eats weeds |
+| Eurasian Jay | ground | 30 | 2 | buries a Mystery Seed about once a minute, up to 28 plants |
+| Garden Spider | crown | 30 | | guards its tree, pests stick to the web |
+| Beehive | crown | 35 | | three bees, a pollinated tree's next sap drop is doubled |
+| Woodpecker | trunk | 40 | | hunts aphids, termites, grubs and eggs |
+| Common Starling | ground | 45 | | hunts locusts and moths in the air |
+| Cat | ground | 45 | | hunts rats, slugs and termites |
 
-Numbers live in `src/friends.js`. Sprites come from `assets/friends` through `tools/friends.py`.
+Numbers live in `src/friends.js`. Sprites come from `tools/friends.py`, `tools/bugs.py` and `tools/critters.py`. Trunk and crown spots of every tree come from `tools/perches.py`.
 
 ## Ideas, not built
 | Role | Animal | What it would do | Real reason |
 |---|---|---|---|
 | Sandstorms | Camel, wanderer | lies down in a storm, plants behind it are safe | camels sit out sandstorms (general knowledge) |
-| Locusts | Duck, wanderer | eats pests on the ground | one duck can eat more than 200 locusts a day, according to a Chinese researcher in 2020 |
-| Weeds | Goose, wanderer | eats weeds, but sometimes tramples a sprout | geese have weeded crops and orchards since the 1950s. Dandelions are among their favourites, and in one trial they trampled up to 47 percent of tree seedlings |
 | Weeds | Ground beetle, wanderer | stops weeds from spreading | ground beetles eat large numbers of weed seeds |
-| Healer | Woodpecker, homebody | slowly heals the weakest tree | picks beetle larvae out of the wood. One study found up to 85 percent fewer in the trees |
-| Revive | Eurasian jay, wanderer | when a plant dies and is cleared, plants a free seed in its place | buries acorns for winter, forgotten ones sprout. Nothing brings a dead tree back, so this is the honest version |
+| Swamp | Frog, homebody at the water | snaps flying pests near its pool | frogs eat insects |
+| Swamp | Duck, wanderer | eats slugs and locusts on the ground | ducks are used against slugs, and one can eat more than 200 locusts a day, according to a Chinese researcher in 2020 |
+| Taiga | Owl, homebody in the crown | only awake at night, hunts rats and moths | owls hunt at night |
+| Zen Garden | Koi pond, building | heals trees next to it | none, pure mood |
+| Tropical | Sloth, homebody | its tree takes half the damage | none, just very relaxed |
+| Tropical | Toucan, wanderer | spreads rare seeds | toucans spread seeds of big fruit |
+| Savannah | Meerkat, wanderer | stands up and warns ten seconds earlier | meerkats post guards |
+| Savannah | Secretary bird, wanderer | stomps ground pests | it kills snakes by stomping |
+| Orchard | Hedgehog, wanderer | eats slugs at night | hedgehogs eat slugs and beetles |
+| Everywhere | Ladybird, wanderer | eats aphids | eats them by the hundred |
 
 ## Sources
 - Ducks: https://www.pressreader.com/uae/gulf-news/20200228/281526523092363

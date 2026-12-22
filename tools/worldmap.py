@@ -37,6 +37,6 @@ def smooth(co):
     for i in range(n): a, b = p[i], p[(i + 1) % n]; d += f'Q{a[0]:.1f} {a[1]:.1f} {(a[0]+b[0])/2:.1f} {(a[1]+b[1])/2:.1f}'
     return d + 'Z'
 path = lambda g: ''.join(smooth(q.exterior.coords) + ''.join(smooth(r.coords) for r in q.interiors if Polygon(r).area > 80) for q in (g.geoms if isinstance(g, MultiPolygon) else [g]) if q.area > 40)
-PINS = dict(forest=(13, 52), orchard=(-4, 38), savannah=(35, -4), tropical=(113, 0), zen=(138, 36), alpine=(-118, 55), desert=(-111, 28), swamp=(-82, 28))
+PINS = dict(forest=(29, 51), orchard=(-4, 39), savannah=(35, -4), tropical=(113, 0), zen=(138, 36), alpine=(100, 62), desert=(-111, 28), swamp=(-82, 28))
 json.dump(dict(w=W, h=H, land=path(L), pins={k: [round(v) for v in xy(*p)] for k, p in PINS.items()}), open('src/data/world.json', 'w'))
 print({k: [round(v) for v in xy(*p)] for k, p in PINS.items()}, len(path(L)))

@@ -312,9 +312,22 @@ Apple, Crabapple, Lemon, Orange, Peach, Cherry, Olive, Walnut, Chestnut, Mango, 
 ## Round 9 (implemented)
 - **Plagues:** see PLAGUES.md.
 - **Goal:** collect a set amount of sap in one run. Spending it does not set you back. Finishing a place opens the next stop on the world map and pays wood.
-- **Route:** Temperate (Central Europe) 3,000, Orchard (Spain) 4,000, Savannah (East Africa) 5,000, Tropical (Indonesia) 6,000, Zen Garden (Japan) 7,000, Alpine (Rocky Mountains) 8,000, Desert (Sonora) 6,000 (sap comes slower there), Swamp (Everglades) 10,000.
+- **Route:** Temperate (Central Europe) 3,000, Orchard (Spain) 4,000, Savannah (East Africa) 5,000, Tropical (Indonesia) 6,000, Zen Garden (Japan) 7,000, Alpine (Rocky Mountains) 8,000, Desert (Sonora) 9,000, Swamp (Everglades) 10,000.
 - **Temperature is gone.** Heat dries the soil 1.8 times as fast. Succulents need half the water. Sandstorms only hurt plants that are not next to a grown tree and not mulched. In the Alpine biome snow piles up on trees, breaks a branch if ignored, and waters the roots when shaken off with the glove.
 - **Music:** one song per biome, menu and plague, set in the sound editor (`src/data/music.json`). Songs come from `/music` and are copied to `public/music` when Vite starts.
 - **Friends:** Butters makes grown trees drop double sap for 45 seconds. Arachne guards her tree.
 - **Asset lab:** sort by certainty, filter to doubtful names.
 - **Wood** now buys Chainsaw, Leaf mulch and Spray gun.
+
+---
+
+## Round 10 (implemented)
+- **Plagues:** slugs, rats, desert rats and moths added, pests tied to biomes, tools locked, plague ends early when all pests are gone. See PLAGUES.md.
+- **Friends:** pick one of three for every grown tree, no names, 13 animals, unlocked with wood. See FRIENDS.md.
+- **Route:** Temperate (Eastern Europe), Orchard (Spain), Savannah (East Africa), Tropical (Indonesia), Zen Garden (Japan), Taiga (Siberia, was Alpine), Desert (Sonora), Swamp (Everglades). The start sap is 100 plus 50 for every further stop.
+- **Sleep** heals 2.5 times as fast. Any plant without a problem sleeps at night.
+- **Ivy** (Temperate, Orchard, Swamp, Zen Garden) climbs the bark. It stops trees below stage 5 from growing, bigger ones do not mind.
+- **Discovery:** weeds, ivy and mistletoe are discovered when the player removes them, pests after their first plague.
+- **Status icons** live in a layer above all sprites and never cover their own tree's eyes.
+- **Credits** are on the main menu.
+- **Shop cards** show only the picture and the price.

@@ -20,7 +20,7 @@
       <div id="fx"></div>
       <header id="hud">
         <div class="res">
-          <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Starts at 100 every run."><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
+          <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Every further place starts you with 50 more."><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
             <div class="pill" id="wood" data-tip="Wood. Kept between runs, spent in the unlock menu."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
             <div class="pill" id="cones" data-tip="Pine cones. Dropped by conifers." hidden><img src="/art/icons/pinecone.png" alt="Pine cones" /><span>0</span></div>
         </div>
@@ -35,11 +35,11 @@
         </div>
       </header>
       <div id="tools"></div>
-      <div id="friends" hidden></div>
       <div id="goal" data-tip="Collect this much sap to finish the biome. Spending it does not set you back."><img src="/art/ui/sap.png" alt="" /><div class="bar"><i></i><span></span></div></div>
       <div id="hint" hidden></div>
       <div id="plague" hidden></div>
       <div id="victory" class="modal hidden"></div>
+      <div id="pick" class="modal hidden"></div>
       <div id="lexicon" class="modal hidden"></div>
       <div id="glossary" class="modal hidden"></div>
       <div id="codex" class="modal hidden"></div>
@@ -56,6 +56,7 @@
             <button id="mmlex">Lexicon</button>
             <button id="mmgloss">Glossary</button>
             <button id="mmopts">Options</button>
+            <button id="mmcredits">Credits</button>
           </div>
         </div>
       </div>
@@ -69,7 +70,7 @@
       <div id="unlocks" class="screen hidden">
         <div class="panel wide">
           <div class="lexhead"><h2>Unlocks</h2><span class="woodtag big"><img src="/art/icons/wood.png" alt="" /><b id="ulwood">0</b></span><button class="back">Back</button></div>
-          <p class="lead">Wood from felled trees is kept between runs. Spend it here on better tools.</p>
+          <p class="lead">Wood from felled trees is kept between runs. Spend it here on better tools and new friends.</p>
           <div id="unlockgrid"></div>
         </div>
       </div>
