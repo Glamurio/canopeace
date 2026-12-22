@@ -10,30 +10,31 @@ export const BIOMES = {
   alpine:   { label: 'Alpine',     icon: 'forest_3105535',   hills: ['#e9eefc', '#c9d6f2'], grass: '#8fcf93', soil: ['#9a7b6b', '#8a6c5d'], pebble: '#c7b3a6', shape: 'peaks', seed: 200 },
   tropical: { label: 'Tropical',   icon: 'beach',            hills: ['#9fe3c4', '#6fd3a8'], grass: '#4fc98e', soil: ['#8f5f4b', '#7d5242'], pebble: '#b98a70', shape: 'rolling', seed: 250 },
 }
-/** Daytime air temperature (deg C) per season; null season = no seasons in this biome. night = drop after dark. */
-export const CLIMATE = {
-  forest:   { spring: 12, summer: 22, autumn: 11, winter: -2, night: 6 },
-  orchard:  { spring: 14, summer: 26, autumn: 14, winter: 3, night: 6 },
-  swamp:    { spring: 16, summer: 28, autumn: 18, winter: 5, night: 4 },
-  desert:   { all: 33, night: 16 },
-  savannah: { all: 30, night: 10 },
-  zen:      { spring: 14, summer: 27, autumn: 16, winter: 4, night: 6 },
-  alpine:   { spring: 5, summer: 15, autumn: 4, winter: -10, night: 7 },
-  tropical: { all: 28, night: 4 },
-}
+/** The journey: finish one place to open the next. goal = sap to collect in one run. */
+export const ROUTE = [
+  { id: 'forest', goal: 3000, place: 'Central Europe' },
+  { id: 'orchard', goal: 4000, place: 'Spain' },
+  { id: 'savannah', goal: 5000, place: 'East Africa' },
+  { id: 'tropical', goal: 6000, place: 'Indonesia' },
+  { id: 'zen', goal: 7000, place: 'Japan' },
+  { id: 'alpine', goal: 8000, place: 'Rocky Mountains' },
+  { id: 'desert', goal: 9000, place: 'Sonoran Desert' },
+  { id: 'swamp', goal: 10000, place: 'Everglades' },
+]
+export const NO_SEASONS = ['desert', 'savannah', 'tropical']
+/** seasons cold enough for snow instead of rain */
+export const SNOWY = { forest: ['winter'], orchard: ['winter'], zen: ['winter'], alpine: ['autumn', 'winter', 'spring'] }
 /** Weather odds per biome. Snow only happens when it is cold enough; otherwise it counts as rain. */
 export const WEATHER = {
   forest:   { clear: 45, sun: 15, rain: 28, storm: 8, snow: 0 },
   orchard:  { clear: 45, sun: 22, rain: 25, storm: 8 },
   swamp:    { clear: 30, sun: 12, rain: 40, storm: 18 },
-  desert:   { clear: 55, sun: 28, sandstorm: 14, rain: 3 },
+  desert:   { clear: 50, sun: 26, sandstorm: 18, rain: 6 },
   savannah: { clear: 50, sun: 25, storm: 15, rain: 10 },
   zen:      { clear: 45, sun: 15, rain: 30, storm: 10 },
-  alpine:   { clear: 40, sun: 12, rain: 15, snow: 28, storm: 5 },
+  alpine:   { clear: 38, sun: 10, rain: 12, snow: 34, storm: 6 },
   tropical: { clear: 30, sun: 5, rain: 45, storm: 20 },
 }
-/** How each weather changes the air (deg C) */
-export const WEATHER_TEMP = { clear: 0, sun: 9, rain: -3, storm: -4, snow: -7, sandstorm: 4 }
 export const BIOME_IDS = Object.keys(BIOMES)
 
 /** y-range (fractions of screen height) where tree bases may be planted */

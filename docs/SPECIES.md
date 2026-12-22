@@ -159,17 +159,19 @@ Suggested next: Papaya, Kapok, Rubber Tree, Rainbow Eucalyptus, Traveller's Palm
 
 Suggested shrubs: Fern, Blackberry, Heather, Lavender.
 
-## Unnamed files, waiting for your call
+## Added in round 9 by best guess
 
-| File | Best guess | Certainty | Why | Would go in |
-|---|---|---|---|---|
-| `tree1` | Chinese Banyan (*Ficus microcarpa*) | 5 | wide layered crown, props and strands hanging down on both sides | Tropical |
-| `tree2` | White Poplar (*Populus alba*) | 2 | cool silvery green crown on a thin trunk | Temperate |
-| `tree3` | English Elm (*Ulmus minor*) | 2 | one big ball with two smaller ones, stout trunk | Temperate |
-| `tree4` | Strawberry Tree (*Arbutus unedo*) | 3 | the smooth red trunk is the only real clue | Orchard |
-| `tree5` | Magnolia (*Magnolia grandiflora*) | 4 | big overlapping glossy leaves, bare side twigs | Temperate or Swamp |
-| `tree6` | Camphor Tree (*Cinnamomum camphora*) | 3 | enormous trunk under a billowing crown, like the giant shrine trees of Japan | Zen Garden |
-| `tree7` | Mulberry (*Morus nigra*) | 1 | generic round crown on a reddish trunk | Orchard |
+Review them in the asset lab with "least certain first".
+
+| Tree | Latin | Certainty | Why | File | Biome |
+|---|---|---|---|---|---|
+| Chinese Banyan | *Ficus microcarpa* | 5 | guess; wide layered crown with strands hanging down on both sides | `tree1` | tropical |
+| White Poplar | *Populus alba* | 2 | guess; the cool silvery green crown is the only clue | `tree2` | forest |
+| English Elm | *Ulmus minor* | 2 | guess; one big ball with two smaller ones, stout trunk | `tree3` | forest |
+| Strawberry Tree | *Arbutus unedo* | 3 | guess; the smooth red trunk is the only real clue | `tree4` | orchard |
+| Southern Magnolia | *Magnolia grandiflora* | 4 | guess; big overlapping glossy leaves and bare side twigs | `tree5` | swamp |
+| Camphor Tree | *Cinnamomum camphora* | 3 | guess; enormous trunk under a billowing crown, like the shrine trees of Japan | `tree6` | zen |
+| Black Mulberry | *Morus nigra* | 1 | pure guess; generic round crown on a reddish trunk | `tree7` | orchard |
 
 ## Changed in this round
 

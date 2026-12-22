@@ -1,10 +1,11 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'node:path'
 import sfxEditor from './tools/sfx-plugin.js'
+import musicEditor from './tools/music-plugin.js'
 import artSaver from './tools/art-plugin.js'
 
 export default defineConfig({
-  plugins: [sfxEditor(), artSaver()],
+  plugins: [sfxEditor(), musicEditor(), artSaver()],
   server: {
     open: '/play.html',
     watch: { ignored: ['**/src/data/normalized.json', '**/assets/svg/**'] },

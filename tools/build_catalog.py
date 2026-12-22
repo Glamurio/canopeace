@@ -36,6 +36,8 @@ for k,v in list(S.items())+list(OTHER.items()):
   if role in ('entity','shrub'):
     if sci.split()[0] in CONIFER_GENERA: e['cone']=True
     if k in FRUIT: e['fruit']=FRUIT[k]
+  if k in FACE_ADD and not e['faces']:
+    e['faces']=[dict(FACE_ADD[k])]; by=e['bbox'][3]; e['idle']['faceOffsetB']=[[0,round((by-FACE_ADD[k]['cy'])*0.028,1)]]
   if k in FACE_TWEAK and e.get('faces'):
     tw=FACE_TWEAK[k]
     for f in e['faces']: f['cy']+=tw['dy']; f['eyeSpan']*=tw['scale']

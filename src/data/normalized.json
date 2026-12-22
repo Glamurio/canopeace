@@ -935,6 +935,69 @@
   "map": {},
   "rev": 1
  },
+ "tree1": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "tree2": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "tree3": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "tree4": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "tree5": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "tree6": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "tree7": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "walnut": {
   "k": 16,
   "mode": "kmeans",

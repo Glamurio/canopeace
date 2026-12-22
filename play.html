@@ -15,6 +15,8 @@
       <div id="night"></div>
       <canvas id="weather"></canvas>
       <div id="flash"></div>
+      <canvas id="swarm"></canvas>
+      <div id="dread"></div>
       <div id="fx"></div>
       <header id="hud">
         <div class="res">
@@ -34,7 +36,10 @@
       </header>
       <div id="tools"></div>
       <div id="friends" hidden></div>
+      <div id="goal" data-tip="Collect this much sap to finish the biome. Spending it does not set you back."><img src="/art/ui/sap.png" alt="" /><div class="bar"><i></i><span></span></div></div>
       <div id="hint" hidden></div>
+      <div id="plague" hidden></div>
+      <div id="victory" class="modal hidden"></div>
       <div id="lexicon" class="modal hidden"></div>
       <div id="glossary" class="modal hidden"></div>
       <div id="codex" class="modal hidden"></div>
@@ -55,16 +60,16 @@
         </div>
       </div>
       <div id="biomesel" class="screen hidden">
-        <div class="panel wide">
-          <div class="lexhead"><h2>Choose a biome</h2><button class="back">Back</button></div>
-          <p class="lead" id="biomelead">Every run starts with 100 sap and an empty plot. The trees you discover stay in your lexicon.</p>
-          <div id="biomegrid"></div>
+        <div class="panel atlas">
+          <div class="lexhead"><h2>Where to?</h2><button class="back">Back</button></div>
+          <p class="lead" id="biomelead"></p>
+          <div id="map"></div>
         </div>
       </div>
       <div id="unlocks" class="screen hidden">
         <div class="panel wide">
           <div class="lexhead"><h2>Unlocks</h2><span class="woodtag big"><img src="/art/icons/wood.png" alt="" /><b id="ulwood">0</b></span><button class="back">Back</button></div>
-          <p class="lead">Wood from felled trees is kept between runs. Spend it here on new biomes and better tools.</p>
+          <p class="lead">Wood from felled trees is kept between runs. Spend it here on better tools.</p>
           <div id="unlockgrid"></div>
         </div>
       </div>

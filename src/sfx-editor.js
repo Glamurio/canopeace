@@ -92,7 +92,49 @@ async function save() {
   if (!dirty) return
   $('#status').textContent = 'Saving'
   const r = await fetch('/__sfx/map', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(map) }).then((r) => r.json())
+  if (musicDirty) { const m = await fetch('/__music/map', { method: 'POST', body: JSON.stringify(mus) }).then((x) => x.json()); if (!m.ok) { $('#status').textContent = 'Music was not saved. ' + m.error; return } musicDirty = false }
   if (r.ok) { setDirty(false); $('#status').textContent = `Saved ${r.count} events` } else $('#status').textContent = 'Save failed: ' + r.error
 }
+// ---- music: one song per place, with tempo and start point ----
+let mus = null, musicDirty = false, nowSlot = null, taps = []
+const song = new Audio(); song.loop = true
+const SLOT_NAME = (k) => (k === 'menu' ? 'Main menu' : mus.slots[k].note || k)
+async function loadMusic() {
+  mus = await fetch('/__music/map').then((r) => r.json())
+  for (const n of mus.songs) mus.tracks[n] ??= { title: n.replace(/\.[^.]+$/, '').trim(), artist: '', bpm: 100, offset: 0, start: 0 }
+  renderMusic()
+}
+function touchMusic() { musicDirty = true; setDirty(true) }
+function stopSong() { song.pause(); nowSlot = null; taps = [] }
+function renderMusic() {
+  const box = $('#slots'); box.innerHTML = ''
+  for (const [k, s] of Object.entries(mus.slots)) {
+    const t = mus.tracks[s.track] ?? {}, row = document.createElement('div'); row.className = 'slot'
+    row.innerHTML = `<button class="pl">${nowSlot === k ? 'Stop' : 'Play'}</button><b>${SLOT_NAME(k)}</b>
+      <select>${Object.keys(mus.tracks).sort().map((n) => `<option ${n === s.track ? 'selected' : ''} value="${n.replace(/"/g, '&quot;')}">${n.replace(/\.[^.]+$/, '').trim()}</option>`).join('')}</select>
+      <label>Volume <input type="range" class="v" min="0" max="1" step="0.05" value="${s.vol ?? 1}"></label>
+      <label>Start at <input class="n st" type="number" step="0.5" min="0" value="${t.start ?? 0}"></label>
+      <label>Beats per minute <input class="n bpm" type="number" step="0.01" min="30" value="${t.bpm ?? 100}"></label>
+      <label>First beat <input class="n off" type="number" step="0.01" min="0" value="${t.offset ?? 0}"></label>
+      <button class="tap" ${nowSlot === k ? '' : 'disabled'}>Tap</button>${t.artist ? '' : '<label>Artist <input class="art" placeholder="for the credits"></label>'}`
+    const q = (c) => row.querySelector(c)
+    q('.pl').onclick = () => { if (nowSlot === k) stopSong(); else { stopSong(); nowSlot = k; song.src = '/__music/file/' + encodeURIComponent(s.track); song.volume = Math.min(1, (s.vol ?? 1) * previewVol); song.currentTime = t.start || 0; song.play().catch(() => {}) } renderMusic() }
+    q('select').onchange = (e) => { s.track = e.target.value; touchMusic(); if (nowSlot === k) stopSong(); renderMusic() }
+    q('.v').oninput = (e) => { s.vol = +e.target.value; if (nowSlot === k) song.volume = Math.min(1, s.vol * previewVol); touchMusic() }
+    q('.st').onchange = (e) => { t.start = +e.target.value; touchMusic() }
+    q('.bpm').onchange = (e) => { t.bpm = +e.target.value; touchMusic() }
+    q('.off').onchange = (e) => { t.offset = +e.target.value; touchMusic() }
+    if (q('.art')) q('.art').onchange = (e) => { t.artist = e.target.value; touchMusic() }
+    q('.tap').onclick = () => {
+      const now = song.currentTime; if (taps.length && (now - taps.at(-1) > 2 || now < taps.at(-1))) taps = []
+      taps.push(now); if (taps.length < 5) return
+      const n = taps.length - 1, beat = (taps[n] - taps[0]) / n                       // average gap, then the average position inside the beat
+      const ph = taps.reduce((a, x, i) => a + (x - i * beat), 0) / taps.length
+      t.bpm = Math.round(6000 / beat) / 100; t.offset = Math.round((((ph % beat) + beat) % beat) * 1000) / 1000
+      q('.bpm').value = t.bpm; q('.off').value = t.offset; touchMusic()
+    }
+    box.append(row)
+  }
+}
 $('#save').onclick = save
-load()
+load(); loadMusic()

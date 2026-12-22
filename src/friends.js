@@ -17,10 +17,22 @@ export const FRIENDS = [
   { id: 'cady', name: 'Cady', kind: 'Cicada', sci: 'Cicadoidea', price: 250, form: 'stay', w: 0.078, short: 'Sings, and every tree drops sap.',
     text: 'Sings now and then, and every tree drops sap at once.', native: 'warm places all over the world',
     blurb: 'Young cicadas live underground for years and sip sap from tree roots. Grown males sing by clicking tiny drums on their bellies.' },
+  { id: 'butters', name: 'Butters', kind: 'Butterfly', sci: 'Polyommatus icarus', price: 250, form: 'roam', fly: true, w: 0.082, short: 'Grown trees drop double sap after a visit.',
+    text: 'Flutters from tree to tree. Whichever grown tree she visits drops sap twice as often for a while.', native: 'Europe and Asia',
+    blurb: 'Butterflies carry pollen on their legs while they sip nectar. They taste with their feet, so landing on a flower is already the first bite.' },
+  { id: 'arachne', name: 'Arachne', kind: 'Spider', sci: 'Araneus diadematus', price: 300, form: 'stay', web: true, w: 0.08, short: 'Pests get stuck in her web.',
+    text: 'Guards the tree she sits on. Pests that come close get stuck in her web.', native: 'Europe',
+    blurb: 'A garden spider spins a new web almost every night and eats the old one. Insects avoid leaves with spider silk on them, even when the spider is gone.' },
 ].map((f) => ({ ...f, img: `/art/friends/${f.id}.png` }))
 /** lexicon entries */
 export const FRIEND_ENTRIES = FRIENDS.map((f) => ({ id: 'friend:' + f.id, role: 'friend', art: true, friend: f, name: f.name, sci: f.kind + ', ' + f.sci, native: f.native, blurb: f.blurb, img: f.img }))
 
+const WEB = (() => {                                        // a round web behind Arachne
+  const P = (r, i) => { const a = i / 8 * Math.PI * 2 + 0.2; return `${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}` }
+  let d = ''; for (let i = 0; i < 8; i++) d += `M0 0L${P(96, i)}`
+  for (const r of [30, 56, 84]) for (let i = 0; i < 8; i++) d += `M${P(r, i)}Q${P(r * 0.78, i + 0.5)} ${P(r, i + 1)}`
+  return `<svg class="web" viewBox="-100 -100 200 200"><path d="${d}" stroke="#000" stroke-width="7"/><path d="${d}" stroke="#fff" stroke-width="3"/></svg>`
+})()
 const SING_EVERY = 40, BOOST = 45, STAY = 5
 export const GROWN = 5
 
@@ -36,9 +48,9 @@ export function createFriends(G) {
   function add(id, home, at) {
     const def = FRIENDS.find((d) => d.id === id), { W, H } = G.size()
     const el = document.createElement('div'); el.className = 'friend ' + def.form
-    el.innerHTML = `<img src="${def.img}" alt="" ${def.form === 'roam' ? 'data-base' : ''}>`
-    const img = el.firstChild; img.dataset.bop = def.form === 'stay' ? home.t.phase : 0
-    const f = { id, def, home, el, img, x: at?.x ?? home.x, y: at?.y ?? Math.min(G.plot.bottom, home.y + 0.03), dir: 1, wait: 0.6, goal: null, singIn: 12 }
+    el.innerHTML = `${def.web ? WEB : ''}<img src="${def.img}" alt="" ${def.form === 'roam' ? 'data-base' : ''}>`
+    const img = el.querySelector('img'); img.dataset.bop = def.fly ? 'x' : def.form === 'stay' ? home.t.phase : 0
+    const f = { id, def, home, el, img, x: at?.x ?? home.x, y: at?.y ?? Math.min(G.plot.bottom, home.y + 0.03), dir: 1, wait: 0.6, goal: null, singIn: 12, lift: 0.1, flap: 0 }
     G.world.append(el); list().push(f); place(f)
     return f
   }
@@ -89,7 +101,8 @@ export function createFriends(G) {
       const t = f.home, k = t.rect.w / t.entry.idle.frame, key = t.t.winter + '|' + t.entry.id + '|' + G.maskReady(t.entry, t.t.winter)
       if (f.key !== key) { f.key = key; f.at = perch(t, w / 2 / k) }
       x = t.rect.x + (f.at[0] + t.entry.idle.pad) * k - w / 2; y = t.rect.y + (f.at[1] + t.entry.idle.pad) * k - h / 2; z = Math.round(t.y * 1000)
-    } else { x = f.x * W - w / 2; y = f.y * H - h; z = Math.round(f.y * 1000) }
+    } else if (f.def.fly) { x = f.x * W - w / 2; y = (f.y - f.lift) * H - h / 2 + Math.sin(f.flap * 3) * H * 0.012; z = 1900 }
+    else { x = f.x * W - w / 2; y = f.y * H - h; z = Math.round(f.y * 1000) }
     f.box = { x, y, w, h }
     Object.assign(f.el.style, { width: w + 'px', height: h + 'px', transform: `translate(${Math.round(x)}px, ${Math.round(y)}px)${f.dir < 0 ? ' scaleX(-1)' : ''}`, zIndex: z })
   }
@@ -137,13 +150,26 @@ export function createFriends(G) {
       if (walk(f, f.goal.x, f.goal.y, 0.06 * pulse, dt)) { f.goal = null; f.wait = rand(1, 3) }
     }
   }
+  function stepButters(f, dt) {
+    f.flap += dt; const open = Math.floor(f.flap * (f.wait > 0 ? 3 : 9)) % 2
+    if (open !== f.open) { f.open = open; f.img.src = open ? f.def.img : '/art/friends/butters-2.png' }
+    if ((f.wait -= dt) > 0) return
+    if (f.plant && (!G.garden().includes(f.plant) || !grown(f.plant))) f.plant = null
+    if (!f.plant) f.plant = G.garden().filter((t) => grown(t) && (t.pollenUntil ?? 0) < G.state.time + 12).sort((a, b) => (a.pollenUntil ?? 0) - (b.pollenUntil ?? 0) || G.dist(a, f) - G.dist(b, f))[0] ?? null
+    const H = G.size().H, up = f.plant ? (f.plant.box.y1 - f.plant.box.y0) / H * 0.75 : 0.14
+    f.lift += (up - f.lift) * Math.min(1, dt * 1.5)
+    if (f.plant) {
+      f.goal = null
+      if (walk(f, f.plant.x, f.plant.y, 0.2, dt)) { f.plant.pollenUntil = G.state.time + BOOST; G.puff(centre(f)); G.play('friend.pollen'); G.float(...centre(f), 'Double sap', '#ffe27a'); f.plant = null; f.wait = 3.5 }
+    } else { f.goal ??= wander(); if (walk(f, f.goal.x, f.goal.y, 0.11, dt)) { f.goal = null; f.wait = rand(0.5, 1.5) } }
+  }
   function stepCady(f, dt) {
     if ((f.singIn -= dt) > 0) return
     f.singIn = SING_EVERY; G.play('friend.sing')
     f.el.classList.remove('sing'); void f.el.offsetWidth; f.el.classList.add('sing')
     for (const t of G.garden()) if (t.kind === 'tree' && t.t.expr !== 'dead' && !t.morph) G.dropSap(t)
   }
-  const STEP = { anton: stepAnton, wormy: stepWormy, cady: stepCady }
+  const STEP = { anton: stepAnton, wormy: stepWormy, cady: stepCady, butters: stepButters }
   return {
     has, slots, shown, buy, treeGone, grown,
     step(dt) { for (const f of [...list()]) { STEP[f.id]?.(f, dt); place(f) } },

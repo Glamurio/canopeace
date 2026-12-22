@@ -2,13 +2,13 @@
 // Geometry is in percentages of the idle frame, so the element can be any size.
 import { seasonSheet } from './seasons.js'
 import { grooveFrame } from './beat.js'
-import { loadSheet, paintFrame, watchPixels, unwatchPixels } from './raster.js'
+import { loadSheet, paintFrame, paintSnow, watchPixels, unwatchPixels } from './raster.js'
 import normalized from '../data/normalized.json'
 
 /** sprite sheet of an entry; the normalised one if it was saved from the Palette tab */
 export const sheetUrl = (id, winter) => normalized[id] ? `/art/norm/${id}${winter ? '.winter' : ''}.png?v=${normalized[id].rev}` : `/art/${winter ? 'idle-winter' : 'idle'}/${id}.png`
 
-export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead']
+export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead', 'scared']
 const FACE = { w: 260, h: 140, ox: 130, oy: 70, span: 125 }
 // unhappy faces sit a bit higher on these sprites (source pixels)
 const EXPR_SHIFT = {}
@@ -18,7 +18,7 @@ export async function loadFaces() {
   await Promise.all(EXPRESSIONS.map(async (e) => { svgText[e] = await (await fetch(`/art/expressions/${e}.svg`)).text() }))
 }
 const ZZ = ['/art/zz/zz0.svg', '/art/zz/zz1.svg', '/art/zz/zz2.svg']
-export const STATUS_ICON = { thirsty: '/art/icons/water.png', cold: '/art/icons/tempcold.png', hot: '/art/icons/temphot.png' }
+export const STATUS_ICON = { thirsty: '/art/icons/water.png', snow: '/art/icons/snow.png', sand: '/art/icons/sandstorm.png' }
 ;[...ZZ, ...Object.values(STATUS_ICON), '/art/weeds/mistletoe.png'].forEach((u) => { const i = new Image(); i.src = u })
 
 // ---- alpha masks for pixel-accurate picking (frame A, 1/4 resolution) ----
@@ -90,7 +90,12 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
   const body = document.createElement('div'); body.className = 'body'
   const frames = [0, 1].map(() => body.appendChild(document.createElement('canvas')))
   let sheet = null, px = 0
-  const paint = () => { if (sheet && px > 0) frames.forEach((c, k) => paintFrame(c, sheet, k, px)) }
+  let snow = 0                                              // snow lying on the crown, 0 to 3
+  const paint = () => {
+    if (!sheet || px <= 0) return
+    frames.forEach((c, k) => paintFrame(c, sheet, k, px))
+    if (snow) frames.forEach((c) => paintSnow(c, snow))
+  }
   watchPixels(body, (v) => { if (v !== px) { px = v; paint() } })
   el.append(body)
 
@@ -133,7 +138,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
     el.classList.toggle('dead', e === 'dead')
     t.frame = -1
   }
-  /** statuses: any of 'sleep', 'thirsty', 'cold', 'hot' (most urgent first) */
+  /** statuses: any of 'sleep', 'thirsty', 'snow', 'sand' (most urgent first) */
   t.setStatus = (list) => {
     const key = list.join(',')
     if (key === t.statuses.join(',')) return
@@ -144,6 +149,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       status.append(i)
     }
   }
+  t.setSnow = (n) => { if (n !== snow) { snow = n; paint() } }
   t.setMistletoe = (on) => { t.mistOn = on; placeMist() }
   t.setSilhouette = (on) => el.classList.toggle('silhouette', on)
   t.setSeason = async (s) => {

@@ -26,6 +26,8 @@
           <input id="q" type="search" placeholder="search name / latin / file" />
           <select id="role"></select>
           <select id="season"></select>
+          <select id="sort"><option value="">sorted by biome</option><option value="cert">least certain first</option></select>
+          <select id="cert"><option value="0">any certainty</option><option value="3">certainty 3 or less</option><option value="6">certainty 6 or less</option></select>
           <label><input type="checkbox" id="night" /> night</label>
           <label><input type="checkbox" id="idle" checked /> idle</label>
           <label><input type="checkbox" id="orig" /> original art</label>
@@ -33,7 +35,7 @@
           <span id="count"></span>
         </div>
       </div>
-      <p class="hint">Click a tree to cycle its face. Sprites are drawn at their in-game size, where an oak is 1.0. The idle bops on the beat at 100 BPM, and the music button syncs it to the track.</p>
+      <p class="hint">Click a tree to cycle its face. Sprites are drawn at their in-game size, where an oak is 1.0. Certainty says how sure the name is, with the reason below it. The idle bops on the beat of the song.</p>
       <div id="grid"></div>
       <p class="hint" id="credit"></p>
     </section>

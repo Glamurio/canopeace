@@ -1,0 +1,218 @@
+{
+ "slots": {
+  "menu": {
+   "track": "Magic Scout - Cottages.mp3",
+   "vol": 1,
+   "note": "Main menu and world map"
+  },
+  "biome.forest": {
+   "track": "Blippy Trance.mp3",
+   "vol": 0.68,
+   "note": "Temperate"
+  },
+  "biome.orchard": {
+   "track": "Master of the Feast.mp3",
+   "vol": 1,
+   "note": "Orchard"
+  },
+  "biome.savannah": {
+   "track": "Arid Foothills.mp3",
+   "vol": 1,
+   "note": "Savannah"
+  },
+  "biome.tropical": {
+   "track": "Space Jazz.mp3",
+   "vol": 1,
+   "note": "Tropical"
+  },
+  "biome.zen": {
+   "track": "Ishikari Lore.mp3",
+   "vol": 1,
+   "note": "Zen Garden"
+  },
+  "biome.alpine": {
+   "track": "Christmas Rap.mp3",
+   "vol": 1,
+   "note": "Alpine"
+  },
+  "biome.desert": {
+   "track": "Desert of Lost Souls.mp3",
+   "vol": 1,
+   "note": "Desert"
+  },
+  "biome.swamp": {
+   "track": "Funin and Sunin.mp3",
+   "vol": 0.61,
+   "note": "Swamp"
+  },
+  "plague.locusts": {
+   "track": "Killers.mp3",
+   "vol": 1,
+   "note": "Plague of Locusts"
+  },
+  "plague.termites": {
+   "track": "Burn The World Waltz .mp3",
+   "vol": 1,
+   "note": "Plague of Termites"
+  },
+  "plague.aphids": {
+   "track": "Rhinoceros.mp3",
+   "vol": 0.83,
+   "note": "Plague of Aphids"
+  }
+ },
+ "tracks": {
+  "Allada.mp3": {
+   "title": "Allada",
+   "artist": "Kevin MacLeod",
+   "file": "music/allada.mp3",
+   "bpm": 100.0,
+   "offset": 0.188,
+   "start": 0
+  },
+  "Arid Foothills.mp3": {
+   "title": "Arid Foothills",
+   "artist": "Kevin MacLeod",
+   "file": "music/arid-foothills.mp3",
+   "bpm": 85.0,
+   "offset": 0.044,
+   "start": 0
+  },
+  "Blippy Trance.mp3": {
+   "title": "Blippy Trance",
+   "artist": "Kevin MacLeod",
+   "file": "music/blippy-trance.mp3",
+   "bpm": 100.0,
+   "offset": 0.035,
+   "start": 0
+  },
+  "Burn The World Waltz .mp3": {
+   "title": "Burn the World Waltz",
+   "artist": "Alexander Nakarada",
+   "file": "music/burn-the-world-waltz.mp3",
+   "bpm": 175.0,
+   "offset": 0.056,
+   "start": 3.0
+  },
+  "Christmas Rap.mp3": {
+   "title": "Christmas Rap",
+   "artist": "Kevin MacLeod",
+   "file": "music/christmas-rap.mp3",
+   "bpm": 90.0,
+   "offset": 0.042,
+   "start": 0
+  },
+  "Desert of Lost Souls.mp3": {
+   "title": "Desert of Lost Souls",
+   "artist": "Kevin MacLeod",
+   "file": "music/desert-of-lost-souls.mp3",
+   "bpm": 67.0,
+   "offset": 0.728,
+   "start": 0
+  },
+  "Fretless.mp3": {
+   "title": "Fretless",
+   "artist": "Kevin MacLeod",
+   "file": "music/fretless.mp3",
+   "bpm": 100.0,
+   "offset": 0.052,
+   "start": 0
+  },
+  "Funin and Sunin.mp3": {
+   "title": "Funin and Sunin",
+   "artist": "Kevin MacLeod",
+   "file": "music/funin-and-sunin.mp3",
+   "bpm": 108.0,
+   "offset": 0.049,
+   "start": 0
+  },
+  "Fuzzball Parade.mp3": {
+   "title": "Fuzzball Parade",
+   "artist": "Kevin MacLeod",
+   "file": "music/fuzzball-parade.mp3",
+   "bpm": 98.0,
+   "offset": 0.375,
+   "start": 0
+  },
+  "Glitter Blast.mp3": {
+   "title": "Glitter Blast",
+   "artist": "Kevin MacLeod",
+   "file": "music/glitter-blast.mp3",
+   "bpm": 100.0,
+   "offset": 0.487,
+   "start": 0
+  },
+  "Guzheng City.mp3": {
+   "title": "Guzheng City",
+   "artist": "Kevin MacLeod",
+   "file": "music/guzheng-city.mp3",
+   "bpm": 87.5,
+   "offset": 0.06,
+   "start": 0
+  },
+  "Ishikari Lore.mp3": {
+   "title": "Ishikari Lore",
+   "artist": "Kevin MacLeod",
+   "file": "music/ishikari-lore.mp3",
+   "bpm": 82.0,
+   "offset": 0.046,
+   "start": 0
+  },
+  "Killers.mp3": {
+   "title": "Killers",
+   "artist": "Kevin MacLeod",
+   "file": "music/killers.mp3",
+   "bpm": 105.0,
+   "offset": 0.064,
+   "start": 3.5
+  },
+  "Magic Scout - Cottages.mp3": {
+   "title": "Magic Scout - Cottages",
+   "artist": "Kevin MacLeod",
+   "file": "music/magic-scout-cottages.mp3",
+   "bpm": 78.0,
+   "offset": 0.029,
+   "start": 0
+  },
+  "Master of the Feast.mp3": {
+   "title": "Master of the Feast",
+   "artist": "Kevin MacLeod",
+   "file": "music/master-of-the-feast.mp3",
+   "bpm": 122.0,
+   "offset": 0.055,
+   "start": 0
+  },
+  "Newer Wave.mp3": {
+   "title": "Newer Wave",
+   "artist": "Kevin MacLeod",
+   "file": "music/newer-wave.mp3",
+   "bpm": 110.0,
+   "offset": 0.048,
+   "start": 0
+  },
+  "Nonstop.mp3": {
+   "title": "Nonstop",
+   "artist": "Kevin MacLeod",
+   "file": "music/nonstop.mp3",
+   "bpm": 128.0,
+   "offset": 0.064,
+   "start": 0
+  },
+  "Rhinoceros.mp3": {
+   "title": "Rhinoceros",
+   "artist": "Kevin MacLeod",
+   "file": "music/rhinoceros.mp3",
+   "bpm": 126.0,
+   "offset": 0.054,
+   "start": 0
+  },
+  "Space Jazz.mp3": {
+   "title": "Space Jazz",
+   "artist": "Kevin MacLeod",
+   "file": "music/space-jazz.mp3",
+   "bpm": 89.0,
+   "offset": 0.059,
+   "start": 0
+  }
+ }
+}

@@ -51,7 +51,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 11
+  "rank": 13
  },
  {
   "id": "oak_7160149",
@@ -105,7 +105,7 @@
   "eco": "age:oak",
   "rarity": "legendary",
   "price": 500,
-  "rank": 20
+  "rank": 22
  },
  {
   "id": "bitternut-hickory_7160227",
@@ -179,7 +179,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 9
+  "rank": 10
  },
  {
   "id": "sassafras_7160239",
@@ -455,7 +455,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 18
+  "rank": 20
  },
  {
   "id": "tree_7239884",
@@ -529,7 +529,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 13
+  "rank": 15
  },
  {
   "id": "tree_3195842",
@@ -677,7 +677,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 14
+  "rank": 16
  },
  {
   "id": "tree_1662720",
@@ -731,7 +731,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 12
+  "rank": 13
  },
  {
   "id": "tree_1628740",
@@ -859,7 +859,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 19
+  "rank": 21
  },
  {
   "id": "tree_2036009",
@@ -1245,7 +1245,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8
+  "rank": 10
  },
  {
   "id": "olive_7160078",
@@ -1384,7 +1384,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 13
+  "rank": 15
  },
  {
   "id": "tree_3974447",
@@ -1440,7 +1440,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 9
+  "rank": 11
  },
  {
   "id": "cypress_7160172_a",
@@ -1495,7 +1495,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 12
+  "rank": 14
  },
  {
   "id": "tree_1662760",
@@ -3404,7 +3404,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 500,
-  "rank": 10
+  "rank": 11
  },
  {
   "id": "mango_7160095",
@@ -3958,7 +3958,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 4
+  "rank": 5
  },
  {
   "id": "bamboo",
@@ -4130,7 +4130,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 16
+  "rank": 18
  },
  {
   "id": "walnut",
@@ -4205,7 +4205,7 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 10
+  "rank": 12
  },
  {
   "id": "orange",
@@ -4513,7 +4513,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 3
+  "rank": 4
  },
  {
   "id": "joshua",
@@ -4863,7 +4863,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7
+  "rank": 9
  },
  {
   "id": "oak",
@@ -4917,7 +4917,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 17
+  "rank": 19
  },
  {
   "id": "ashtree",
@@ -4971,7 +4971,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 11
+  "rank": 12
  },
  {
   "id": "birch",
@@ -5119,7 +5119,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 10
+  "rank": 11
  },
  {
   "id": "linden",
@@ -5193,7 +5193,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 15
+  "rank": 17
  },
  {
   "id": "almond",
@@ -5864,6 +5864,446 @@
   "rarity": "common",
   "price": 100,
   "rank": 1
+ },
+ {
+  "id": "tree1",
+  "role": "entity",
+  "name": "Chinese Banyan",
+  "sci": "Ficus microcarpa",
+  "biome": "tropical",
+  "size": 1.05,
+  "leaf": "evergreen",
+  "native": "Tropical Asia",
+  "blurb": "Roots hang from its branches like a beard. When one reaches the ground it thickens into a new trunk.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 125.0,
+    "eyeSpan": 123.8
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.81
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "tree1",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   3,
+   40
+  ],
+  "mist": [
+   99,
+   211,
+   71.3
+  ],
+  "certainty": 5,
+  "certaintyWhy": "guess; wide layered crown with strands hanging down on both sides",
+  "eco": "shade",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 10
+ },
+ {
+  "id": "tree2",
+  "role": "entity",
+  "name": "White Poplar",
+  "sci": "Populus alba",
+  "biome": "forest",
+  "size": 0.95,
+  "leaf": "deciduous",
+  "native": "Europe and Central Asia",
+  "blurb": "The leaves are white and woolly underneath, so the whole tree flickers silver in the wind.",
+  "faces": [
+   {
+    "cx": 262.8,
+    "cy": 91.8,
+    "eyeSpan": 116.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.74
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   79,
+   0,
+   433,
+   512
+  ],
+  "baseX": 263.0,
+  "src": "tree2",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -34,
+   38
+  ],
+  "mist": [
+   164,
+   232,
+   82.7
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 263.0,
+     "cy": 404.0,
+     "eyeSpan": 44.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.88
+    ]
+   ],
+   "mist": [
+    215,
+    130,
+    14
+   ]
+  },
+  "certainty": 2,
+  "certaintyWhy": "guess; the cool silvery green crown is the only clue",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 9
+ },
+ {
+  "id": "tree3",
+  "role": "entity",
+  "name": "English Elm",
+  "sci": "Ulmus minor",
+  "biome": "forest",
+  "size": 1.0,
+  "leaf": "deciduous",
+  "native": "Europe",
+  "blurb": "Elms once lined roads all over Europe. A fungus spread by beetles killed most of the big ones within a few decades.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 169.5,
+    "eyeSpan": 143.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.48
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   4,
+   512,
+   509
+  ],
+  "baseX": 255.5,
+  "src": "tree3",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -30,
+   38
+  ],
+  "mist": [
+   412,
+   258,
+   56.8
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 425.0,
+     "eyeSpan": 108.7255859375
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.18
+    ]
+   ],
+   "mist": [
+    183,
+    220,
+    14
+   ]
+  },
+  "certainty": 2,
+  "certaintyWhy": "guess; one big ball with two smaller ones, stout trunk",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 14
+ },
+ {
+  "id": "tree4",
+  "role": "entity",
+  "name": "Strawberry Tree",
+  "sci": "Arbutus unedo",
+  "biome": "orchard",
+  "size": 0.8,
+  "leaf": "evergreen",
+  "native": "Mediterranean",
+  "blurb": "It carries flowers and ripe fruit at the same time, because the fruit takes a whole year to turn red.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 112.1,
+    "eyeSpan": 125.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.17
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   28,
+   0,
+   484,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "tree4",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -12,
+   40
+  ],
+  "fruit": "Strawberry tree fruit",
+  "mist": [
+   113,
+   225,
+   78.3
+  ],
+  "certainty": 3,
+  "certaintyWhy": "guess; the smooth red trunk is the only real clue",
+  "eco": "pioneer",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 7
+ },
+ {
+  "id": "tree5",
+  "role": "entity",
+  "name": "Southern Magnolia",
+  "sci": "Magnolia grandiflora",
+  "biome": "swamp",
+  "size": 0.95,
+  "leaf": "evergreen",
+  "native": "Southeastern United States",
+  "blurb": "Magnolias are older than bees. Their tough flowers were built for beetles to crawl around in.",
+  "faces": [
+   {
+    "cx": 259,
+    "cy": 415,
+    "eyeSpan": 78
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0,
+     2.7
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   53,
+   0,
+   459,
+   512
+  ],
+  "baseX": 253.0,
+  "src": "tree5",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -15,
+   40
+  ],
+  "mist": [
+   258,
+   138,
+   132.3
+  ],
+  "certainty": 4,
+  "certaintyWhy": "guess; big overlapping glossy leaves and bare side twigs",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 3
+ },
+ {
+  "id": "tree6",
+  "role": "entity",
+  "name": "Camphor Tree",
+  "sci": "Cinnamomum camphora",
+  "biome": "zen",
+  "size": 1.15,
+  "leaf": "evergreen",
+  "native": "China and Japan",
+  "blurb": "Giant camphor trees stand beside many Japanese shrines, and some are well over a thousand years old. The wood smells so strong that moths stay away.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 373.4,
+    "eyeSpan": 143.1
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.85
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "tree6",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -6,
+   38
+  ],
+  "mist": [
+   184,
+   149,
+   138.2
+  ],
+  "certainty": 3,
+  "certaintyWhy": "guess; enormous trunk under a billowing crown, like the shrine trees of Japan",
+  "eco": "alone",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 11
+ },
+ {
+  "id": "tree7",
+  "role": "entity",
+  "name": "Black Mulberry",
+  "sci": "Morus nigra",
+  "biome": "orchard",
+  "size": 0.85,
+  "leaf": "deciduous",
+  "native": "Western Asia",
+  "blurb": "The berries stain everything they touch. Its cousin, the white mulberry, feeds the caterpillars that spin silk.",
+  "faces": [
+   {
+    "cx": 258.4,
+    "cy": 116.0,
+    "eyeSpan": 125.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.06
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 205.0,
+  "src": "tree7",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -20,
+   38
+  ],
+  "fruit": "Mulberry",
+  "mist": [
+   383,
+   240,
+   76.0
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 437.0,
+     "eyeSpan": 86.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     1.96
+    ]
+   ],
+   "mist": [
+    195,
+    261,
+    14
+   ]
+  },
+  "certainty": 1,
+  "certaintyWhy": "pure guess; generic round crown on a reddish trunk",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 8
  },
  {
   "id": "reforestation_6968217",
@@ -7644,22 +8084,6 @@
   "role": "wanted",
   "name": "Holly",
   "sci": "Ilex aquifolium",
-  "biome": "forest",
-  "art": false
- },
- {
-  "id": "want:magnolia",
-  "role": "wanted",
-  "name": "Magnolia",
-  "sci": "Magnolia \u00d7 soulangeana",
-  "biome": "forest",
-  "art": false
- },
- {
-  "id": "want:english-elm",
-  "role": "wanted",
-  "name": "English Elm",
-  "sci": "Ulmus minor",
   "biome": "forest",
   "art": false
  },

@@ -6,10 +6,10 @@ import { makeTree, tickAll, loadFaces, EXPRESSIONS } from './engine/tree.js'
 import { beatNow } from './engine/beat.js'
 import { BIOMES, BIOME_IDS } from './engine/biomes.js'
 import { SEASONS } from './engine/seasons.js'
-import { play, startMusic, setMusicVolume, settings, MUSIC } from './engine/audio.js'
+import { play, playMusic, stopMusic, setMusicVolume, settings, musicCredits } from './engine/audio.js'
 
 await loadFaces()
-const originals = import.meta.glob(['/assets/trees/*.png', '/assets/icons/*.png', '/assets/weeds/*.png'], { eager: true, query: '?url', import: 'default' })
+const originals = import.meta.glob(['/assets/trees/*.png', '/assets/icons/*.png', '/assets/weeds/*.png', '/assets/unsorted/*.png'], { eager: true, query: '?url', import: 'default' })
 const origUrl = (e) => originals[`/assets/${e.dir ?? 'trees'}/${e.src}.png`]
 
 const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty', dead: 'tree.die', sleepy: 'ui.click' }
@@ -36,13 +36,17 @@ seasonSel.onchange = () => { filt.season = seasonSel.value; trees.forEach((t) =>
 document.getElementById('night').onchange = (ev) => { filt.night = ev.target.checked; trees.forEach((t) => { t.setExpr(filt.night ? 'sleepy' : 'neutral'); t.setStatus(filt.night ? ['sleep'] : []) }) }
 document.getElementById('idle').onchange = (ev) => { filt.idle = ev.target.checked }
 document.getElementById('orig').onchange = (ev) => { filt.orig = ev.target.checked; grid.classList.toggle('show-orig', filt.orig) }
+// review: least certain names first, optionally only the doubtful ones
+const sortSel = document.getElementById('sort'), certSel = document.getElementById('cert')
+sortSel.onchange = () => { const by = sortSel.value === 'cert' ? (a, z) => (a._e.certainty ?? 99) - (z._e.certainty ?? 99) || a._i - z._i : (a, z) => a._i - z._i; grid.append(...[...grid.children].sort(by)) }
+certSel.onchange = () => { filt.cert = +certSel.value; apply() }
 document.getElementById('q').oninput = (ev) => { filt.q = ev.target.value.toLowerCase(); apply() }
 const musicBtn = document.getElementById('music')
 musicBtn.onclick = () => {
-  const m = startMusic()
-  if (!m.paused && musicBtn.classList.contains('on')) { m.pause(); musicBtn.classList.remove('on'); return }
+  const on = musicBtn.classList.toggle('on')
+  if (!on) return stopMusic(0.3)
   if (settings.music === 0) setMusicVolume(0.5)
-  m.play(); musicBtn.classList.add('on')
+  playMusic('biome.forest', { fade: 0.3 })
 }
 
 // ---------- grid ----------
@@ -50,7 +54,7 @@ const grid = document.getElementById('grid')
 const trees = []
 const ordered = [...catalog].sort((a, z) => ROLE_ORDER.indexOf(a.role) - ROLE_ORDER.indexOf(z.role) || BIOME_IDS.indexOf(a.biome) - BIOME_IDS.indexOf(z.biome) || a.size - z.size)
 for (const e of ordered) {
-  const card = document.createElement('div'); card.className = 'card' + (e.art ? '' : ' noart'); card._e = e
+  const card = document.createElement('div'); card.className = 'card' + (e.art ? '' : ' noart'); card._e = e; card._i = grid.children.length
   const wrap = document.createElement('div'); wrap.className = 'stage'
   let t = null
   if (e.art) {
@@ -82,7 +86,8 @@ function apply() {
     const okB = !filt.biomes.size || filt.biomes.has(BIOMES[e.biome] ? e.biome : 'other')
     const okR = filt.role === 'all' || e.role === filt.role
     const okQ = !filt.q || (e.name + ' ' + e.sci + ' ' + e.id).toLowerCase().includes(filt.q)
-    c.style.display = okB && okR && okQ ? '' : 'none'
+    const okC = !filt.cert || (e.certainty != null && e.certainty <= filt.cert)
+    c.style.display = okB && okR && okQ && okC ? '' : 'none'
   }
   const shown = [...grid.children].filter((c) => c.style.display !== 'none').length
   document.getElementById('count').textContent = `${shown} shown`
@@ -118,4 +123,4 @@ for (const [ev, s] of Object.entries(sfx)) {
   row.append(b); row.insertAdjacentHTML('beforeend', `<div><b>${ev}</b> <small>${s.note}</small><small>${s.source}</small></div>`)
   list.append(row)
 }
-document.getElementById('credit').textContent = MUSIC.credit
+document.getElementById('credit').textContent = musicCredits()

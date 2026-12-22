@@ -239,3 +239,19 @@ WANT={
 }
 WINTER_SKIP|={'oak','ashtree'}
 FACE_TWEAK['ashtree']=dict(dy=6,scale=0.72); FACE_TWEAK['poplar']=dict(dy=2,scale=0.8); FACE_TWEAK['oak']=dict(dy=0,scale=0.8)
+# ---- round 9: the unnamed trees, by best guess ----
+NEW9={
+ 'tree1':('Chinese Banyan','Ficus microcarpa','tropical',1.05,'evergreen','Tropical Asia','Roots hang from its branches like a beard. When one reaches the ground it thickens into a new trunk.','shade',5,'guess; wide layered crown with strands hanging down on both sides',(3,40)),
+ 'tree2':('White Poplar','Populus alba','forest',0.95,'deciduous','Europe and Central Asia','The leaves are white and woolly underneath, so the whole tree flickers silver in the wind.','common',2,'guess; the cool silvery green crown is the only clue',(-34,38)),
+ 'tree3':('English Elm','Ulmus minor','forest',1.0,'deciduous','Europe','Elms once lined roads all over Europe. A fungus spread by beetles killed most of the big ones within a few decades.','common',2,'guess; one big ball with two smaller ones, stout trunk',(-30,38)),
+ 'tree4':('Strawberry Tree','Arbutus unedo','orchard',0.8,'evergreen','Mediterranean','It carries flowers and ripe fruit at the same time, because the fruit takes a whole year to turn red.','pioneer',3,'guess; the smooth red trunk is the only real clue',(-12,40)),
+ 'tree5':('Southern Magnolia','Magnolia grandiflora','swamp',0.95,'evergreen','Southeastern United States','Magnolias are older than bees. Their tough flowers were built for beetles to crawl around in.','common',4,'guess; big overlapping glossy leaves and bare side twigs',(-15,40)),
+ 'tree6':('Camphor Tree','Cinnamomum camphora','zen',1.15,'evergreen','China and Japan','Giant camphor trees stand beside many Japanese shrines, and some are well over a thousand years old. The wood smells so strong that moths stay away.','alone',3,'guess; enormous trunk under a billowing crown, like the shrine trees of Japan',(-6,38)),
+ 'tree7':('Black Mulberry','Morus nigra','orchard',0.85,'deciduous','Western Asia','The berries stain everything they touch. Its cousin, the white mulberry, feeds the caterpillars that spin silk.','common',1,'pure guess; generic round crown on a reddish trunk',(-20,38)),
+}
+for k,(name,sci,biome,size,leaf,native,blurb,eco,cert,why,temp) in NEW9.items():
+  S[k]=(E,name,sci,biome,size,leaf,native,blurb); ECO[k]=eco; rate(k,cert,why); TEMP[k]=temp
+WANT['forest']=[w for w in WANT['forest'] if w[0] not in ('English Elm','Magnolia')]
+FRUIT.update({'tree4':'Strawberry tree fruit','tree7':'Mulberry'})
+# this drawing has no face of its own, so it gets one on the trunk
+FACE_ADD={'tree5':dict(cx=259,cy=415,eyeSpan=78)}

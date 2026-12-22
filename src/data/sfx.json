@@ -133,35 +133,29 @@
   "note": "Rare idle ambience / wind",
   "vol": 1
  },
- "pest.warning": {
-  "file": "sfx/negative-tension-builder-hover-02.ogg",
-  "source": "NEGATIVE - FAILURE - TENSION - (73)/NEGATIVE Tension Builder Hover 02.ogg",
-  "note": "Pest wave incoming",
-  "vol": 1
- },
  "pest.bonk": {
   "file": "sfx/swipe-whoosh-impact-smack-punch-02.ogg",
   "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh Impact Smack Punch 02.ogg",
-  "note": "Mallet hit",
-  "vol": 1
+  "note": "Glove hits a pest",
+  "vol": 0.45
  },
  "pest.boing": {
   "file": "sfx/bounce-twang-spring-short-03.ogg",
   "source": "BOUNCES - SPRINGS - TWANGS - (47)/BOUNCE Twang Spring Short 03.ogg",
-  "note": "Layer with bonk for comedy",
-  "vol": 1
+  "note": "Pest jumps off a dead tree",
+  "vol": 0.4
  },
  "pest.squish": {
   "file": "sfx/splat-squelch-05.ogg",
   "source": "SPLATS - SQUELCHES - (36)/SPLAT Squelch 05.ogg",
   "note": "Pest defeated",
-  "vol": 1
+  "vol": 0.4
  },
  "pest.spray": {
   "file": "sfx/water-bubbles-02.ogg",
   "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Bubbles 02.ogg",
-  "note": "Spray bottle (no hiss in pack)",
-  "vol": 1
+  "note": "Spray gun puff",
+  "vol": 0.5
  },
  "helper.hire": {
   "file": "sfx/vocal-cute-call-excited-yeha-02.ogg",
@@ -359,5 +353,65 @@
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Pop 02.ogg",
   "note": "A first time tip slides in",
   "vol": 0.3
+ },
+ "plague.alarm": {
+  "file": "sfx/alarm-alert-ringer-buzzer-08.ogg",
+  "source": "ALARMS - BUZZERS - RINGERS - (44)/ALARM Alert Ringer Buzzer 08.ogg",
+  "note": "A plague is coming, rings three times",
+  "vol": 0.8
+ },
+ "plague.over": {
+  "file": "sfx/success-tune-win-complete-short-03.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete Short 03.ogg",
+  "note": "Last pest is gone",
+  "vol": 0.5
+ },
+ "goal.reached": {
+  "file": "sfx/success-cheers-win-claps-cute-vocal-chime-02.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS CHEERS Win Claps Cute Vocal Chime 02.ogg",
+  "note": "Sap goal reached, the biome is finished",
+  "vol": 0.6
+ },
+ "pest.bite": {
+  "file": "sfx/footsteps-walk-single-step-crunch-wood-03.ogg",
+  "source": "FOOTSTEPS - WALKING - RUNNING - (93)/FOOTSTEPS Walk Single Step Crunch Wood 03.ogg",
+  "note": "A pest bites a tree",
+  "vol": 0.3
+ },
+ "pest.miss": {
+  "file": "sfx/swipe-whoosh-02.ogg",
+  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 02.ogg",
+  "note": "Glove swings at nothing",
+  "vol": 0.4
+ },
+ "pest.breed": {
+  "file": "sfx/vocal-cute-pop-02.ogg",
+  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Pop 02.ogg",
+  "note": "A new aphid appears",
+  "vol": 0.25
+ },
+ "friend.web": {
+  "file": "sfx/splat-short-05.ogg",
+  "source": "SPLATS - SQUELCHES - (36)/SPLAT Short 05.ogg",
+  "note": "A pest gets stuck in Arachne's web",
+  "vol": 0.35
+ },
+ "friend.pollen": {
+  "file": "sfx/success-chime-ascending-sparkle-01.ogg",
+  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Ascending Sparkle 01.ogg",
+  "note": "Butters visits a tree",
+  "vol": 0.25
+ },
+ "snow.shake": {
+  "file": "sfx/shaker-pieces-shuffle-01.ogg",
+  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Shuffle 01.ogg",
+  "note": "Snow is shaken off a tree",
+  "vol": 0.5
+ },
+ "snow.snap": {
+  "file": "sfx/footsteps-walk-single-step-crunch-wood-10.ogg",
+  "source": "FOOTSTEPS - WALKING - RUNNING - (93)/FOOTSTEPS Walk Single Step Crunch Wood 10.ogg",
+  "note": "A branch snaps under the snow",
+  "vol": 0.6
  }
 }

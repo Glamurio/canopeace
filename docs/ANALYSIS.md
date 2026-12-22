@@ -29,7 +29,7 @@ How it was measured: a bot played the real game code for 24 minutes per run (8 d
 - Against heat: shade, water and mulch.
 
 ## The bigger problems
-1. **Nothing to do with sap after about 5 minutes.** A careful player earns about 220 sap by minute 3, 1,600 by minute 6, then 2,000 to 2,500 every day. The five friends cost 950 together, about half a day of income. Suggestion: goals, see 2.
+1. **Nothing to do with sap after about 5 minutes.** A careful player earns about 220 sap by minute 3, 1,600 by minute 6, then around 2,500 every day. The five friends cost 950 together, less than half a day of income. Suggestion: goals, see 2.
 2. **There is no way to win, so nothing can be "beaten".** Suggestion: three simple goals per biome, for example grow 5 kinds of tree, grow one rare tree, have 3 friends. All three done means the biome is beaten, gives wood and opens Botanic Garden mode there.
 3. **Nothing threatens the garden.** Insaniquarium works because aliens interrupt you. The careful bot never lost a plant. Suggestion: one pest, caterpillars that nibble leaves until clicked. It gives Arachne her job.
 4. **Water does all the work.** 149 of the 161 careless deaths were thirst, 62 of them in the Desert. Fine as the core, but the Desert is much harsher than biomes that unlock later (Savannah 20, Tropical 8). Suggestion: cacti lose water at half speed, as they do in real life.

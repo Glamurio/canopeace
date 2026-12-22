@@ -291,3 +291,43 @@ body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
 #hint { position: absolute; left: 50%; top: calc(var(--hud, 200px) + 16px); translate: -50% 0; z-index: 6; display: flex; align-items: center; gap: 12px; max-width: min(640px, 60vw); background: var(--paper); border: 5px solid var(--ink); border-radius: 20px; box-shadow: 0 6px 0 var(--ink); padding: 8px 20px 8px 10px; font-size: 20px; font-weight: 700; line-height: 1.2; cursor: pointer; }
 #hint img { width: 54px; height: 54px; object-fit: contain; flex: none; }
 #lexbtn img { width: 36px; height: 36px; }
+
+/* --- round 9: goal bar, plagues, world map --- */
+#goal { position: absolute; left: 50%; top: calc(var(--hud, 200px) - 6px); translate: -50% 0; z-index: 5; display: flex; align-items: center; gap: 6px; background: var(--bark); border: 5px solid var(--ink); border-top-width: 6px; border-radius: 0 0 20px 20px; padding: 6px 14px 8px 8px; }
+#game.menu #goal { display: none; }
+#goal > img { width: 34px; height: 34px; }
+#goal .bar { position: relative; width: min(360px, 30vw); height: 28px; background: #4d3125; border: 4px solid var(--ink); border-radius: 12px; overflow: hidden; }
+#goal .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: #ffd56b; }
+#goal .bar span { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 700; font-size: 16px; color: #fff; -webkit-text-stroke: 4px #000; paint-order: stroke fill; }
+#hint { top: calc(var(--hud, 200px) + 66px); }
+#swarm, #dread { position: absolute; inset: 0; pointer-events: none; z-index: 2; } #swarm { width: 100%; height: 100%; z-index: 3; }
+#dread { background: radial-gradient(ellipse at center, transparent 35%, rgba(70, 10, 20, .55)); opacity: 0; transition: opacity .8s; }
+#game.plague #dread { opacity: 1; }
+#game.plague #shop, #game.plague #friends { filter: grayscale(.7); opacity: .6; }
+#plague { position: absolute; left: 0; right: 0; top: 40%; z-index: 7; text-align: center; font-weight: 700; font-size: min(6.2vw, 92px); line-height: 1.05; color: #fff; -webkit-text-stroke: 14px #000; paint-order: stroke fill; pointer-events: none; padding: 0 4vw; }
+#plague[hidden] { display: none; }
+#plague.title { font-size: min(9vw, 140px); color: #ff6a5a; -webkit-text-stroke-width: 18px; }
+#plague.show { animation: slam .32s steps(4); }
+@keyframes slam { 0% { transform: scale(1.7); opacity: 0 } 60% { transform: scale(.94); opacity: 1 } 100% { transform: scale(1) } }
+.flake { position: absolute; width: 11px; height: 11px; border-radius: 50%; background: #fff; border: 2px solid #3a2f2a; transition: transform .6s cubic-bezier(.5, 0, .9, .6), opacity .6s; }
+.friend .web { position: absolute; left: -62%; top: -50%; width: 224%; height: 200%; fill: none; stroke-linecap: round; opacity: .92; }
+.friend img { position: relative; }
+#friends { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 10px; right: 12px; } #friends .fhead { grid-column: 1 / -1; justify-self: end; margin-bottom: -8px; }
+#friends[hidden] { display: none; }
+@media (max-height: 800px) { #friends { gap: 17px 10px; } }
+#victory .big { font-size: 22px; text-align: center; margin: 4px 0 12px; }
+.prizes { display: flex; justify-content: center; gap: 26px; } .prizes div { display: grid; justify-items: center; gap: 4px; font-size: 19px; } .prizes img { width: 96px; height: 96px; object-fit: contain; }
+.newline { border-radius: 0; }
+.screen .panel.atlas { width: min(1300px, 97vw, calc((100vh - 170px) * 2)); padding: 16px 20px 20px; }
+#map { position: relative; border: 5px solid var(--ink); border-radius: 20px; overflow: hidden; background: #9fdcf0; aspect-ratio: 2 / 1; container-type: inline-size; }
+#map svg { display: block; width: 100%; height: 100%; }
+#map .coast { fill: none; stroke: #000; stroke-width: 5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#map .leg { fill: none; stroke: #fff; stroke-width: 5; stroke-dasharray: 3 13; stroke-linecap: round; opacity: .55; vector-effect: non-scaling-stroke; } #map .leg.on { stroke: #000; opacity: 1; }
+.screen .pin { position: absolute; translate: -50% -42%; display: grid; justify-items: center; background: none; border: 0; box-shadow: none !important; padding: 0; }
+.pin .disc { width: 7.4cqw; height: 7.4cqw; display: grid; place-items: center; background: #fff; border: 5px solid var(--ink); border-radius: 50%; box-shadow: 0 5px 0 var(--ink); overflow: hidden; }
+.pin .disc img { width: 78%; height: 78%; object-fit: contain; }
+.pin .lb { margin-top: -5px; z-index: 1; background: var(--paper); border: 4px solid var(--ink); border-radius: 12px; padding: 0 9px 1px; font-size: clamp(11px, 1.35cqw, 17px); line-height: 1.15; white-space: nowrap; }
+.pin small { display: flex; align-items: center; justify-content: center; font-size: .85em; } .pin small img { width: 1.3em; height: 1.3em; }
+.pin.done .disc { background: var(--leaf); } .pin.next .disc { background: #ffd56b; } .pin:hover { z-index: 3; }
+.pin.locked { cursor: default; } .pin.locked .disc { background: #cdd8d6; } .pin.locked img { filter: brightness(0); opacity: .35; } .pin.locked .lb { background: #dfe5e0; }
+.pin.up { translate: -50% -58%; } .pin.up .lb { order: -1; margin: 0 0 -6px; }

@@ -12,4 +12,5 @@ import json;a=json.load(open('out/face-anchors.json'))
 for k in ['cypress_7160172','cypress_7160172_b','pine_5415075','pine_5415075_a','pine_5415075_b','tree_1662743','tree_1662737','tree_1662726','tree_2880702','tree_2204385','tree_2204397','tree_4051426']: a.pop(k,None)
 json.dump(a,open('out/face-anchors.json','w'),indent=1)
 PY
+python3 patch7.py
 python3 idle.py
