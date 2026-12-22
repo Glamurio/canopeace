@@ -1,11 +1,13 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'node:path'
 import sfxEditor from './tools/sfx-plugin.js'
+import artSaver from './tools/art-plugin.js'
 
 export default defineConfig({
-  plugins: [sfxEditor()],
+  plugins: [sfxEditor(), artSaver()],
   server: {
     open: '/play.html',
+    watch: { ignored: ['**/src/data/normalized.json', '**/assets/svg/**'] },
   },
   build: {
     rollupOptions: {

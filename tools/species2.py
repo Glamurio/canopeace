@@ -160,3 +160,82 @@ for D in (S,ECO,CERT,WHY,TEMP,FRUIT):
 for k,v in list(ECO.items()):
   if v=='near:apple-tree_9466852': ECO[k]='near:lemon'
 ECO['tree_1628740']='common'  # swamp needs one species that grows anywhere
+# ---- round 7 ----
+def ren(k,name,sci,biome=None,leaf=None,native=None,blurb=None,size=None):
+  v=list(S[k]); v[1]=name; v[2]=sci
+  if biome: v[3]=biome
+  if size: v[4]=size
+  if leaf: v[5]=leaf
+  if native: v[6]=native
+  if blurb: v[7]=blurb
+  S[k]=tuple(v)
+def rate(k,c,why): CERT[k]=c; WHY[k]=why
+for k in ['apple_7160198','tree_7803795']:
+  for D in (S,ECO,CERT,WHY,TEMP,FRUIT): D.pop(k,None)
+NEW7={
+ 'oak':('English Oak','Quercus robur','forest',1.05,'deciduous','Europe','A single oak can support over 2000 other species, from beetles to birds. No other native tree in Britain feeds so many.','common',8,'named oak; broad crown, stout hollow trunk',(-30,38)),
+ 'ashtree':('Common Ash','Fraxinus excelsior','forest',1.0,'deciduous','Europe','Ash wood bends without breaking, so it became tool handles, oars and hockey sticks. A fungus called ash dieback is now killing ash trees across Europe.','pioneer',6,'named ash; nothing in the drawing contradicts it',(-28,35)),
+ 'birch':('Silver Birch','Betula pendula','forest',0.9,'deciduous','Europe and Asia','Birch is one of the first trees to move onto bare land. Its white bark reflects the sun, which keeps the trunk from cracking in winter.','pioneer',9,'named birch, and it has the pale trunk',(-40,32)),
+ 'poplar':('Black Poplar','Populus nigra','forest',1.0,'deciduous','Europe','One of the fastest growing trees in Europe. Its fluffy seeds only sprout on bare, wet mud, so wild black poplars have become rare.','pioneer',5,'named poplar; the open crown fits black poplar better than the column of a Lombardy poplar',(-30,38)),
+ 'linden':('Linden','Tilia cordata','forest',1.0,'deciduous','Europe','Bees love linden flowers so much that whole trees hum in early summer. Some lindens are over a thousand years old.','shade',7,'named linden; the tidy dome with fanned branches suits it',(-34,35)),
+ 'almond':('Almond','Prunus dulcis','orchard',0.75,'deciduous','Middle East','Almonds bloom before their leaves appear, often as early as February. Almost every almond needs a bee visit from a different almond tree.','common',8,'named almond; pink blossom on bare branches',(-15,42)),
+ 'eucalyptus':('Eucalyptus','Eucalyptus camaldulensis','savannah',1.1,'evergreen','Australia','River red gums can drop whole branches without warning to save water in a drought. Their smooth pale bark peels off in strips.','pioneer',8,'named eucalyptus; pale smooth trunk. The river red gum is my pick of species',(-5,46)),
+ 'tree_1662746':('Fever Tree','Vachellia xanthophloea','savannah',1.0,'deciduous','Eastern and southern Africa','Its yellow bark can photosynthesise. Settlers blamed the tree for their fevers, but the real cause was the mosquitoes living in the same wet places.','pioneer',7,'yellow trunk; your suggestion, and the bark colour backs it up',(-3,43)),
+ 'japaneselarch':('Japanese Larch','Larix kaempferi','zen',0.95,'deciduous','Japan','One of the few conifers that drops its needles. They turn golden in autumn, and the cones look like little roses.','pioneer',7,'named Japanese larch; reddish cones fit',(-30,30)),
+ 'bonsai':('Bonsai','Ulmus parvifolia','zen',0.42,'evergreen','China and Japan','Not a species but an art. Pruning and a small pot keep a normal tree tiny, and some bonsai have been cared for by one family for centuries.','shade',9,'a bonsai for sure; Chinese elm is my pick because it is the most common one',(-8,35)),
+ 'juniper':('Western Juniper','Juniperus occidentalis','alpine',0.85,'evergreen','Mountains of western North America','Wind and cold twist its trunk on bare high ridges, where some live for over a thousand years. Juniper berries are really tiny soft cones.','alone',7,'named juniper; the twisted trunk points to an old mountain juniper',(-35,33)),
+ 'pine':('Scots Pine','Pinus sylvestris','alpine',1.0,'evergreen','Europe and Asia','The most widespread pine in the world, growing from Spain to Siberia. The upper bark glows orange.','common',4,'named pine; the warm orange trunk suits Scots pine',(-45,33)),
+ 'pine2':('Eastern White Pine','Pinus strobus','alpine',1.0,'evergreen','Eastern North America','The soft blue-green needles always come in bundles of five. Tall, straight trunks once became the masts of sailing ships.','shade',3,'named pine; the blue-green colour is the only clue',(-40,31)),
+ 'pine3':('Bristlecone Pine','Pinus longaeva','alpine',0.8,'evergreen','Great Basin, USA','The longest-lived trees we know of. One in the Great Basin had 4844 rings, so it was already growing when the pyramids were built.','alone',2,'named pine; brown, squat and snow-capped, so I went for the high desert mountain pine',(-40,28)),
+ 'sequoia':('Giant Sequoia','Sequoiadendron giganteum','alpine',1.3,'evergreen','Sierra Nevada, California','The largest trees on Earth by volume. Their cones stay shut for up to 20 years until the heat of a fire opens them.','rare',8,'named sequoia; massive flared trunk with fire scars',(-20,34)),
+ 'moneytree':('Money Tree','Pachira aquatica','swamp',0.85,'evergreen','Central and South America','In the wild it grows in freshwater swamps. A tale of a poor man who got rich selling its nuts made it a lucky charm in feng shui.','rare',6,'drawn as a joke tree with coins; Pachira is the real plant called money tree',(5,38)),
+ 'banana':('Banana Plant','Musa acuminata','tropical',0.75,'evergreen','Southeast Asia','Not a tree but a giant herb. The trunk is made of tightly rolled leaves, and each one fruits once and then dies back.','common',10,'named banana, and bananas are drawn',(10,38)),
+}
+for k,(name,sci,biome,size,leaf,native,blurb,eco,cert,why,temp) in NEW7.items():
+  S[k]=(E,name,sci,biome,size,leaf,native,blurb); ECO[k]=eco; rate(k,cert,why); TEMP[k]=temp
+ren('tree_1662722','Plantain','Musa × paradisiaca',blurb='The starchy cousin of the banana. It is cooked rather than eaten raw, and feeds millions of people every day.')
+ECO['tree_1662722']='near:banana'; rate('tree_1662722',8,'your call; green stem and big bunch fit')
+# replaced sprites, looked at again
+ren('oak_8340432','Cork Oak','Quercus suber','orchard',leaf='evergreen',native='Western Mediterranean',blurb='Its bark is peeled off every nine years to make wine corks, and it simply grows back. The freshly peeled trunk is orange red.')
+ECO['oak_8340432']='common'; TEMP['oak_8340432']=(-10,42); rate('oak_8340432',5,'the original file says oak; the orange trunk looks like a freshly peeled cork oak')
+ECO['oak_7160149']='age:oak'; rate('oak_7160149',8,'the original file says oak; huge hollow trunk')
+ren('forest_9507676','Sycamore Maple','Acer pseudoplatanus',native='Central Europe',blurb='Its winged seeds spin down like tiny helicopters. Children in many countries split them and stick them on their noses.')
+rate('forest_9507676',2,'was Linden; a generic broad dome with a wide trunk')
+ren('pine-tree_3632765','White Fir','Abies concolor',native='Western North America',blurb='The bluish white needles smell of oranges when crushed. It is a popular Christmas tree.')
+ECO['pine-tree_3632765']='shade'; TEMP['pine-tree_3632765']=(-35,32); rate('pine-tree_3632765',2,'was Scots Pine; pale blue tips are the only clue')
+ren('pine_6248093','Swiss Stone Pine','Pinus cembra',native='Alps and Carpathians',blurb='It grows higher up than almost any other tree in the Alps. A bird called the nutcracker plants most of them by hiding the seeds.')
+ECO['pine_6248093']='pioneer'; TEMP['pine_6248093']=(-45,28); rate('pine_6248093',3,'was Common Juniper; dense and rounded like a young stone pine')
+# honest second look at everything that was only "named by the file" or changed my mind
+for k,c,w in [
+ ('bitternut-hickory_7160227',8,'the original file names it; golden autumn crown fits hickory'),
+ ('honey-locust_7160090',8,'the original file names it'),('sassafras_7160239',7,'the original file names it; the drawing itself is generic'),
+ ('apple-tree_8709776',10,'apples'),('cypress_7160172_a',9,'the original file names it, and the narrow flame shape is right'),
+ ('olive_7160078',8,'the original file names it; leaning trunk fits'),('cactus_7160075',9,'classic saguaro with raised arms'),
+ ('baobab_3974443',9,'the original file names it'),('boab-tree_3519698',9,'the original file names it; bottle-fat trunk'),
+ ('cherry-blossom_7160065',10,'cherry blossom'),('wisteria_7160176',9,'the original file names it; hanging purple flowers'),
+ ('balsam-fir_7160072',6,'the original file names it, but the drawing looks more like a cone'),
+ ('banyan_7160245',9,'the original file names it; hanging aerial roots'),('jacaranda_7160062',9,'the original file names it; purple crown'),
+ ('mango_7160095',10,'mangoes'),('peach',8,'your file name; same drawing as the old crabapple, which I removed'),
+ ('palm-tree_874939',5,'a palm with brown fruit; the ringed yellow trunk could also be a coconut palm'),
+ ('tree_7650988',2,'generic crown with fanned branches'),('tree_1662762',2,'yellow tiers; the pagoda shape is the only clue'),
+ ('tree_9113212',1,'snowy tree with an orange trunk, so birch is unlikely'),('tree_1662742',6,'leaning cloud-shaped crown, typical black pine'),
+ ('sakura_14950958',7,'sakura for sure; weeping is a guess'),('tree_3195838',4,'hanging roots and a wrapped trunk'),
+ ('savannah_5855077',9,'flat-topped savanna acacia'),('tree_1662753',7,'small red tree, almost certainly a Japanese maple'),
+]: rate(k,c,w)
+WINTER_SKIP|={'japaneselarch','bonsai','tree_1662746','pine3'}
+NO_MISTLETOE|={'banana','bonsai','moneytree'}
+FRUIT.update({'banana':'Banana','tree_1662722':'Plantain','almond':'Almond'})
+CONIFER_GENERA|={'Sequoiadendron'}
+WANT={
+ 'forest':[('Sugar Maple','Acer saccharum'),('Holly','Ilex aquifolium'),('Magnolia','Magnolia × soulangeana'),('English Elm','Ulmus minor')],
+ 'orchard':[('Pear','Pyrus communis'),('Plum','Prunus domestica'),('Fig','Ficus carica'),('Pomegranate','Punica granatum'),('Avocado','Persea americana')],
+ 'swamp':[('Bald Cypress','Taxodium distichum'),('Nipa Palm','Nypa fruticans'),('Cabbage Palm','Sabal palmetto'),('Red Maple','Acer rubrum'),('Cattail','Typha latifolia')],
+ 'desert':[("Dragon's Blood Tree",'Dracaena cinnabari'),('Palo Verde','Parkinsonia florida'),('Agave','Agave americana'),('Ocotillo','Fouquieria splendens'),('Desert Rose','Adenium obesum')],
+ 'savannah':[('Marula','Sclerocarya birrea'),('Whistling Thorn','Vachellia drepanolobium'),('African Tulip Tree','Spathodea campanulata')],
+ 'zen':[('Ginkgo','Ginkgo biloba'),('Japanese Cedar','Cryptomeria japonica'),('Plum Blossom','Prunus mume'),('Camellia','Camellia japonica'),('Azalea','Rhododendron indicum')],
+ 'alpine':[('Quaking Aspen','Populus tremuloides'),('Monkey Puzzle','Araucaria araucana'),('Alpine Rose','Rhododendron ferrugineum')],
+ 'tropical':[('Papaya','Carica papaya'),('Kapok','Ceiba pentandra'),('Rubber Tree','Hevea brasiliensis'),('Rainbow Eucalyptus','Eucalyptus deglupta'),("Traveller's Palm",'Ravenala madagascariensis'),('Durian','Durio zibethinus')],
+ 'shrubs':[('Fern','Pteridium aquilinum'),('Blackberry','Rubus fruticosus'),('Heather','Calluna vulgaris'),('Lavender','Lavandula angustifolia')],
+}
+WINTER_SKIP|={'oak','ashtree'}
+FACE_TWEAK['ashtree']=dict(dy=6,scale=0.72); FACE_TWEAK['poplar']=dict(dy=2,scale=0.8); FACE_TWEAK['oak']=dict(dy=0,scale=0.8)

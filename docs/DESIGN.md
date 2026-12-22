@@ -288,3 +288,12 @@ Weeds start tiny and grow to full size in about 15 s. A full-grown weed spreads 
 
 ### Fruit (art still needed)
 Apple, Crabapple, Lemon, Orange, Peach, Cherry, Olive, Walnut, Chestnut, Mango, Coconut, Banana, Cacao pod, Date, Persimmon, Prickly pear, Baobab fruit, Sausage fruit, Pine nut.
+
+---
+
+## Round 7 (implemented)
+- **Saved run:** plants, weeds, drops, weather, clock and resources are written every 4 seconds and when the tab closes. The main menu shows Continue. Starting a new run replaces the saved one.
+- **Mulch charges:** leaves fly into the mulch tool. Three leaves fill it once, and a number shows the uses left.
+- **Header:** 200 px tall, never scrolls. Cards use one row while there is room, then compact rows.
+- **Palette tab:** sprites are cut into flat colour regions, remapped, traced to SVG and saved into the game. Results live in `public/art/norm`, vectors in `assets/svg`, settings in `src/data/normalized.json`. Files in `assets` and `public/art/idle` stay untouched, and deleting an entry restores the original.
+- **Pets:** see PETS.md (proposal).

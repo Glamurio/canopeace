@@ -19,18 +19,17 @@
       <header id="hud">
         <div class="res">
           <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Starts at 100 every run."><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
-          <div class="minis">
-            <div class="pill small" id="wood" data-tip="Wood. Kept between runs, spent in the unlock menu."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
-            <div class="pill small" id="leaves" data-tip="Leaves. Pay for leaf mulch." hidden><img src="/art/icons/leaves.png" alt="Leaves" /><span>0</span></div>
-            <div class="pill small" id="cones" data-tip="Pine cones. Dropped by conifers." hidden><img src="/art/icons/pinecone.png" alt="Pine cones" /><span>0</span></div>
-          </div>
+            <div class="pill" id="wood" data-tip="Wood. Kept between runs, spent in the unlock menu."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
+            <div class="pill" id="cones" data-tip="Pine cones. Dropped by conifers." hidden><img src="/art/icons/pinecone.png" alt="Pine cones" /><span>0</span></div>
         </div>
         <div id="shop"></div>
         <div class="right">
           <div class="pill" id="clock"></div>
+          <div class="hstack">
           <button id="lexbtn" class="hbtn" data-tip="Lexicon. Every species you have found."><img src="/art/icons/trees_6418637.png" alt="" /><span>0/0</span></button>
           <button id="glossbtn" class="hbtn text" data-tip="Glossary. What faces, statuses, weather and tags mean.">Glossary</button>
-          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="/art/icons/tree-house_8229606.png" alt="Options" /></button>
+          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="/art/icons/tree-house_8229606.png" alt="" /><span>Options</span></button>
+          </div>
         </div>
       </header>
       <div id="tools"></div>
@@ -44,6 +43,7 @@
           <h1>Insanigrove</h1>
           <div id="mmtrees"></div>
           <div class="mmbtns">
+            <button id="mmcontinue" class="big" hidden>Continue</button>
             <button id="mmplay" class="big">Play</button>
             <button id="mmunlocks">Unlocks <span class="woodtag"><img src="/art/icons/wood.png" alt="" /><b id="mmwood">0</b></span></button>
             <button id="mmlex">Lexicon</button>
@@ -55,7 +55,7 @@
       <div id="biomesel" class="screen hidden">
         <div class="panel wide">
           <div class="lexhead"><h2>Choose a biome</h2><button class="back">Back</button></div>
-          <p class="lead">Every run starts with 100 sap and an empty plot. The trees you discover stay in your lexicon.</p>
+          <p class="lead" id="biomelead">Every run starts with 100 sap and an empty plot. The trees you discover stay in your lexicon.</p>
           <div id="biomegrid"></div>
         </div>
       </div>

@@ -42,8 +42,8 @@
  "plant.seedDrop": {
   "file": "sfx/shaker-pieces-drop-scatter-02.ogg",
   "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Drop Scatter 02.ogg",
-  "note": "Seed lands in soil",
-  "vol": 1
+  "note": "Seed lands in the soil (right after buying) or a plant is put down",
+  "vol": 0.25
  },
  "plant.stageUp": {
   "file": "sfx/pop-brust-07.ogg",
@@ -182,8 +182,8 @@
   "vol": 1
  },
  "seed.buy": {
-  "file": "sfx/coins-collect-chime-03.ogg",
-  "source": "COINS - MONEY - TREASURE - (26)/COINS Collect Chime 03.ogg",
+  "file": "sfx/pop-brust-01.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 01.ogg",
   "note": "Mystery seed bought",
   "vol": 1
  },

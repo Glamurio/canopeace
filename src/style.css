@@ -47,8 +47,13 @@ nav { display:flex; gap:10px; align-items:center; }
 .pal-views canvas { image-rendering: pixelated; display: block; }
 .pal-views figcaption { text-align: center; font-weight: 700; }
 .pal-swatches { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
-.pal-swatches .sw { display: flex; flex-direction: column; align-items: center; font-size: 12px; }
+.pal-swatches .sw { background: none; border: 0; padding: 4px; font: inherit; cursor: pointer; border-radius: 12px; display: flex; flex-direction: column; align-items: center; font-size: 12px; }
 .pal-swatches i { width: 44px; height: 44px; border: 3px solid #3a2f2a; border-radius: 10px; }
 .pal-table { border-collapse: collapse; margin-top: 10px; }
 .pal-table td, .pal-table th { padding: 3px 12px; border-bottom: 1px solid #d8cdb8; text-align: left; }
 .pal-table tr[data-id] { cursor: pointer; } .pal-table tr[data-id]:hover { background: #fff3c4; }
+.pal-swatches .sw.on { background: #ffe9a8; }
+.pal-views .v { min-width: 300px; } .pal-views .v > * { display: block; }
+.pal-map .gp { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 12px; }
+.pal-map .gp i { width: 26px; height: 26px; border: 2px solid #3a2f2a; border-radius: 7px; cursor: pointer; }
+button.primary { background: #9cda82 !important; }

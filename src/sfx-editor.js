@@ -14,6 +14,14 @@ const label = (src) => src ? src.split('/').pop().replace(/\.[^.]+$/, '') : 'No 
 function setDirty(v) { dirty = v; $('#save').disabled = !v; $('#status').textContent = v ? 'Unsaved changes' : '' }
 addEventListener('beforeunload', (e) => { if (dirty) e.preventDefault() })
 
+// ---- live list of what the game is playing (sent by play() in audio.js) ----
+const recent = []
+if ('BroadcastChannel' in window) new BroadcastChannel('insanigrove.sfx').onmessage = ({ data }) => {
+  recent.unshift(data); recent.length = Math.min(recent.length, 12)
+  $('#reclist').innerHTML = recent.map((r) => `<button data-ev="${r.event}"><b>${r.event}</b> ${label(r.source)}</button>`).join('')
+  document.querySelectorAll('#reclist button').forEach((b) => b.onclick = () => { sel = b.dataset.ev; $('#evq').value = ''; renderEvents(); renderLib(); document.querySelector('.ev.sel')?.scrollIntoView({ block: 'center' }) })
+}
+
 async function load() {
   const [m, l, ev] = await Promise.all([fetch('/__sfx/map').then((r) => r.json()), fetch('/__sfx/library').then((r) => r.json()), fetch('/__sfx/events').then((r) => r.json())])
   map = m; lib = l.items; used = ev

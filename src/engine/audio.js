@@ -42,8 +42,11 @@ let sfx = sfxDefault
 /** the sound editor swaps the map live */
 export function setSfxMap(m) { sfx = m; for (const k in pool) delete pool[k] }
 const pool = {}
+// in development the sound editor lists every sound the game plays, live, so any sound can be found by ear
+const log = import.meta.env.DEV && 'BroadcastChannel' in window ? new BroadcastChannel('insanigrove.sfx') : null
 export function play(event, vol = 1) {
-  const s = sfx[event]; if (!s || settings.sound <= 0) return
+  const s = sfx[event]; if (!s?.file || settings.sound <= 0) return
+  log?.postMessage({ event, source: s.source, t: Date.now() })
   const a = (pool[event] ??= new Audio('/' + s.file + (s.rev ? '?v=' + s.rev : ''))).cloneNode()
   a.volume = Math.min(1, vol * (s.vol ?? 1) * settings.sound); a.playbackRate = 0.94 + Math.random() * 0.12
   a.play().catch(() => {})

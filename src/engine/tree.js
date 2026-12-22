@@ -2,6 +2,10 @@
 // Geometry is in percentages of the idle frame, so the element can be any size.
 import { seasonSheet } from './seasons.js'
 import { grooveFrame } from './beat.js'
+import normalized from '../data/normalized.json'
+
+/** sprite sheet of an entry; the normalised one if it was saved from the Palette tab */
+export const sheetUrl = (id, winter) => normalized[id] ? `/art/norm/${id}${winter ? '.winter' : ''}.png?v=${normalized[id].rev}` : `/art/${winter ? 'idle-winter' : 'idle'}/${id}.png`
 
 export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead']
 const FACE = { w: 260, h: 140, ox: 130, oy: 70, span: 125 }
@@ -31,7 +35,7 @@ export function alphaMask(entry) {
     const d = ctx.getImageData(0, 0, w, w).data
     m.w = w; m.a = new Uint8Array(w * w); for (let i = 0; i < w * w; i++) m.a[i] = d[i * 4 + 3]; m.ready = true
   }
-  img.src = `/art/idle/${entry.id}.png`
+  img.src = sheetUrl(entry.id)
   return m
 }
 /** u,v in 0..1 of the sprite frame → is there paint? */
@@ -143,7 +147,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       setFaces(w ? entry.winter.faces : entry.faces, w ? entry.winter.faceOffsetB : entry.idle.faceOffsetB)
       const e = t.expr; t.expr = null; t.setExpr(e ?? 'neutral'); placeMist()
     }
-    const url = w ? `/art/idle-winter/${entry.id}.png` : await seasonSheet(`/art/idle/${entry.id}.png`, s, entry.leaf)
+    const url = w ? sheetUrl(entry.id, true) : await seasonSheet(sheetUrl(entry.id), s, entry.leaf)
     if (t.season === s) body.style.backgroundImage = `url(${url})`
   }
   t.setFrame = (k) => {

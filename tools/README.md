@@ -6,3 +6,6 @@ Run from `tools/` with Python 3 + `opencv-python` + `pillow` (+ `cairosvg` for c
 2. `python cut.py`: removes the faces (fill = nearest surrounding colour; outline anti-aliasing is re-darkened) and writes `out/bodies`, `out/faces`, `out/face-anchors.json`.
 3. `python idle.py`: builds the 2-frame idle sheets. Both frames go through the same 2× premultiplied-alpha resample, so they match in sharpness and get no fringes. The sway grows with height (h²) and the squash is anchored at the base.
 4. `python ui.py`: writes the expression-free UI and background SVGs.
+
+## Normalised sprites
+The Palette tab saves to `public/art/norm`, `assets/svg` and `src/data/normalized.json`. The Python pipeline never writes there, so re-running it cannot undo a saved palette. Re-save a sprite if its source art changed.
