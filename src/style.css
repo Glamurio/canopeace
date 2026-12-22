@@ -39,3 +39,16 @@ nav { display:flex; gap:10px; align-items:center; }
 .tag.wanted, .tag.wanted-shrub { background:#ffe1e5; } .tag.shrub { background:#e6f5d0; }
 .card .why { font-size:11.5px; font-style:italic; opacity:.7; margin:4px 0 0; }
 #credit { white-space: pre-line; }
+
+.pal-stats { display: flex; gap: 18px; flex-wrap: wrap; margin: 8px 0; }
+.pal-stats b { font-size: 20px; }
+.pal-views { display: flex; gap: 16px; flex-wrap: wrap; }
+.pal-views figure { margin: 0; background: repeating-conic-gradient(#e9e2d4 0 25%, #f7f2e8 0 50%) 0 0 / 16px 16px; border: 4px solid #3a2f2a; border-radius: 14px; padding: 8px; }
+.pal-views canvas { image-rendering: pixelated; display: block; }
+.pal-views figcaption { text-align: center; font-weight: 700; }
+.pal-swatches { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.pal-swatches .sw { display: flex; flex-direction: column; align-items: center; font-size: 12px; }
+.pal-swatches i { width: 44px; height: 44px; border: 3px solid #3a2f2a; border-radius: 10px; }
+.pal-table { border-collapse: collapse; margin-top: 10px; }
+.pal-table td, .pal-table th { padding: 3px 12px; border-bottom: 1px solid #d8cdb8; text-align: left; }
+.pal-table tr[data-id] { cursor: pointer; } .pal-table tr[data-id]:hover { background: #fff3c4; }

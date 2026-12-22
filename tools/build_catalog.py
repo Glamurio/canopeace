@@ -23,7 +23,8 @@ def mist_anchor(k,faces):
   return [int(x),int(y),round(float(d[y,x]),1)]
 def nocolon(t):  # player-facing text: no colons
   return re.sub(r':\s+(\w)',lambda m:'. '+m.group(1).upper(),t)
-RAR={'common':'common','pioneer':'uncommon','shade':'uncommon','alone':'uncommon','host':'rare','rare':'legendary'}
+RAR={'common':'common','pioneer':'uncommon','shade':'uncommon','alone':'uncommon','host':'rare','water':'rare','rare':'legendary'}
+PRICE=dict(common=100,uncommon=200,rare=300,legendary=500)
 out=[]
 for k,v in list(S.items())+list(OTHER.items()):
   role,name,sci,biome,size,leaf,native,blurb=v
@@ -32,6 +33,12 @@ for k,v in list(S.items())+list(OTHER.items()):
     faces=[{kk:f[kk] for kk in ('cx','cy','eyeSpan')} for f in anch[k]],idle=idle[k],bbox=list(Image.open(f'out/bodies/{k}.png').getbbox()),baseX=base_x(k),
     src=k.rsplit('_',1)[0] if k.endswith(('_a','_b')) else k,dir='icons' if role in ICONDIR else 'trees',art=True)
   if k in TEMP: e['temp']=list(TEMP[k])
+  if role in ('entity','shrub'):
+    if sci.split()[0] in CONIFER_GENERA: e['cone']=True
+    if k in FRUIT: e['fruit']=FRUIT[k]
+  if k in FACE_TWEAK and e.get('faces'):
+    tw=FACE_TWEAK[k]
+    for f in e['faces']: f['cy']+=tw['dy']; f['eyeSpan']*=tw['scale']
   if role=='weed': e['dir']='weeds'
   if role in ('entity','shrub') and k not in NO_MISTLETOE: e['mist']=mist_anchor(k,e['faces'])
   if leaf=='deciduous' and k in wa and k in wmeta and k not in WINTER_SKIP:
@@ -47,7 +54,7 @@ for b,lst in WANT.items():
 mult=dict(forest=1,orchard=1.6,swamp=2,desert=2.2,savannah=2.6,zen=3.2,alpine=4,tropical=5)
 for b in B:
   es=sorted([e for e in out if e['role'] in('entity','shrub') and e['biome']==b],key=lambda e:(e['size'],e['name']))
-  for i,e in enumerate(es): e['price']=int(round(mult[b]*40*(1+i*0.6)/5)*5); e['rank']=i
+  for i,e in enumerate(es): e['price']=PRICE[e.get('rarity','common')]; e['rank']=i
 json.dump(out,open('catalog.json','w'),indent=1)
 from collections import Counter
 print(len(out),Counter(e.get('rarity') for e in out if e.get('rarity')))

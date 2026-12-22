@@ -253,3 +253,38 @@ Dandelion, Spear Thistle, White Clover, Mugwort and Stinging Nettle turn up ever
 
 ### Winter
 Deciduous trees in seasonal biomes switch to leafless art in winter: the trunk is kept, foliage removed, a fresh outline drawn, and bare twigs added in the same style. The face moves down onto the trunk. Six species whose cut did not come out clean (Ancient Oak, Linden, Lombardy Poplar, Copper Beech, Wisteria, Larch) keep the frosted tint for now.
+
+---
+
+## Round 6 (implemented)
+
+### Runs and metaprogression
+- The game opens on a **main menu**: Play, Unlocks, Lexicon, Glossary, Options.
+- **Play** leads to biome selection. Every run starts with 100 sap and an empty plot; discoveries stay in the lexicon.
+- **Wood** is the metaprogression currency. It is kept between runs and spent in the **unlock menu**:
+  - biomes (Orchard 20, Swamp 30, Desert 40, Savannah 50, Zen Garden 60, Alpine 75, Tropical 90)
+  - Chainsaw, an upgrade of the axe (40)
+  - Leaf mulch (25), which makes deciduous trees drop leaves and adds the mulch tool
+- Options in a run has a Main menu button that ends the run.
+
+### Tools
+1 Watering can, 2 Axe (or Chainsaw once upgraded), 3 Glove (plucks weeds, pulls mistletoe), 4 Trowel (moves young trees and weeds; meant for redecorating and the planned sandbox mode), 5 Leaf mulch (if unlocked).
+
+### Discovery is gated, not lucky
+A species only sprouts where its need is met (Pioneer, Shade, Loner, Climber, Companion, Water). There is no lucky fallback any more. Every biome has at least one species that grows anywhere. A sprout where nothing can grow dies.
+
+### Prices and drops by rarity
+| Rarity | Sapling price | Sap drop roughly every |
+|---|---|---|
+| Common | 100 | 14 s |
+| Uncommon | 200 | 11 s |
+| Rare | 300 | 8.5 s |
+| Legendary | 500 | 6.5 s |
+
+Mystery Seeds cost 50 everywhere. Deciduous trees drop leaves (with leaf mulch unlocked), conifers drop pine cones.
+
+### Weeds
+Weeds start tiny and grow to full size in about 15 s. A full-grown weed spreads a copy of itself nearby every 24 to 36 s (14 at most). Wild weeds only appear once the first tree of the run has been found.
+
+### Fruit (art still needed)
+Apple, Crabapple, Lemon, Orange, Peach, Cherry, Olive, Walnut, Chestnut, Mango, Coconut, Banana, Cacao pod, Date, Persimmon, Prickly pear, Baobab fruit, Sausage fruit, Pine nut.

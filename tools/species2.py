@@ -111,3 +111,52 @@ TEMP={
 # leafless winter art that didn't come out clean keeps the summer art (tinted) in winter
 WINTER_SKIP={'oak_7160149','forest_9507676','tree_1662764','tree_1662720','wisteria_7160176','pine_2069275'}
 NO_MISTLETOE={'cactus_7160075','palm-tree_874939','palm-tree_1861749','aloe','bamboo','tree_1662722'}
+# ---- round 6 ----
+for k in ['weeping-fig_6609039','tree_1662746']:
+  S.pop(k,None); ECO.pop(k,None); CERT.pop(k,None); TEMP.pop(k,None)
+v=list(S['apple-tree_9466852']); v[1]='Lemon Tree'; v[2]='Citrus limon'; v[5]='evergreen'; v[6]='South Asia'
+v[7]='Lemon trees flower and fruit at the same time, all year round. A single tree can carry blossoms, green fruit and ripe lemons at once.'
+S['apple-tree_9466852']=tuple(v); ECO['apple-tree_9466852']='common'; CERT['apple-tree_9466852']=7; WHY['apple-tree_9466852']='yellow fruit on a glossy evergreen crown'
+v=list(S['tree_7650988']); v[1]='Sweet Chestnut'; v[2]='Castanea sativa'; v[6]='Southern Europe'
+v[7]='Romans planted sweet chestnuts across Europe for their nuts, which were ground into flour. Some trees are over 2000 years old.'
+S['tree_7650988']=tuple(v); ECO['tree_7650988']='common'; CERT['tree_7650988']=2; WHY['tree_7650988']='generic broad crown; the new walnut art took the walnut name'
+TEMP['tree_7650988']=(-20,36)
+NEW={
+ 'london':(E,'London Plane','Platanus × acerifolia','forest',1.0,'deciduous','Europe (a hybrid)','Its bark flakes off in patches, so the trunk sheds city soot. That is why it lines so many London streets.','common',9,'patchy camouflage bark',(-20,40)),
+ 'walnut':(E,'Walnut','Juglans regia','orchard',0.95,'deciduous','Central Asia','Walnut roots release juglone, a chemical that stunts many plants nearby. Walnuts like to stand alone.','alone',8,'drawn as a walnut, nuts in the crown',(-25,38)),
+ 'orange':(E,'Orange Tree','Citrus × sinensis','orchard',0.7,'evergreen','Southeast Asia','The sweet orange is an ancient cross between a pomelo and a mandarin. It never existed in the wild.','common',9,'round orange fruit',(-4,40)),
+ 'peach':(E,'Peach Tree','Prunus persica','orchard',0.75,'deciduous','China','Despite the name Persica, peaches come from China, where they have been grown for over 4000 years.','pioneer',7,'pink-red fruit on a small tree',(-25,38)),
+ 'cacao':(E,'Cacao','Theobroma cacao','tropical',0.7,'evergreen','Amazon rainforest','Cacao flowers and pods grow straight out of the trunk. It is an understory tree that needs the shade of taller trees.','shade',9,'pods growing from the trunk',(12,36)),
+ 'mangrove':(E,'Red Mangrove','Rhizophora mangle','swamp',0.9,'evergreen','Tropical coasts of the Americas','It stands in salt water on stilt roots. Its seeds sprout while still on the tree, then drop and float away.','water',9,'stilt roots, unmistakable',(2,40)),
+ 'cottonwood':(E,'Eastern Cottonwood','Populus deltoides','swamp',1.0,'deciduous','North America','In early summer it releases seeds wrapped in white fluff that drifts like snow along riverbanks.','pioneer',7,'white cotton tufts in the crown',(-35,40)),
+ 'joshua':(E,'Joshua Tree','Yucca brevifolia','desert',0.9,'evergreen','Mojave Desert','Not a true tree but a giant yucca. It depends on one tiny moth to pollinate its flowers.','alone',9,'spiky rosettes on forked arms',(-15,48)),
+ 'candelabra':(E,'Candelabra Tree','Euphorbia candelabrum','savannah',0.95,'none','East Africa','A tree-sized succulent. Its milky sap is toxic and burns the skin, so animals leave it alone.','pioneer',8,'upright cactus-like arms on a trunk',(0,44)),
+ 'cactus1':(E,'Organ Pipe Cactus','Stenocereus thurberi','desert',0.85,'none','Sonoran Desert','Its flowers open only at night and are pollinated by bats.','pioneer',4,'columns with raised arms; flowers drawn yellow',(-4,50)),
+ 'cactus2':('shrub','Barrel Cactus','Ferocactus wislizeni','desert',0.4,'none','Chihuahuan Desert','Barrel cacti lean towards the south as they grow, which gave them the nickname compass cactus.','common',7,'round ribbed barrel with flowers on top',(-10,50)),
+ 'cactus3':('shrub','Prickly Pear','Opuntia ficus-indica','desert',0.55,'none','Mexico','Both the flat pads and the fruit are eaten. The fruit is called tuna in Mexico.','common',9,'flat spiny pads',(-15,48)),
+ 'cactus4':('shrub','Easter Lily Cactus','Echinopsis oxygona','desert',0.5,'none','South America','Its huge flowers last only a day or two, then it goes back to looking plain.','shade',4,'ribbed column with offsets and a big pink flower',(-5,40)),
+}
+for k,(role,name,sci,biome,size,leaf,native,blurb,eco,cert,why,temp) in NEW.items():
+  S[k]=(role,name,sci,biome,size,leaf,native,blurb); ECO[k]=eco; CERT[k]=cert; WHY[k]=why; TEMP[k]=temp
+  if role=='shrub': SHRUB.add(k)
+NO_MISTLETOE|={'joshua','candelabra','cactus1','cactus2','cactus3','cactus4','mangrove'}
+drop=lambda b,names: [w for w in WANT.get(b,[]) if w[0] not in names]
+WANT['orchard']=drop('orchard',{'Peach','Walnut','Orange','Lemon'}); WANT['desert']=drop('desert',{'Joshua Tree','Organ Pipe Cactus'})
+WANT['savannah']=drop('savannah',{'Candelabra Tree'}); WANT['tropical']=drop('tropical',{'Cacao'})
+WANT['swamp']=drop('swamp',{'Red Mangrove'}); WANT['shrubs']=[w for w in WANT['shrubs'] if w[0] not in ('Prickly Pear','Barrel Cactus')]
+OTHER['pinecone']=('ui-icon','Pine cone','','-',1,'none','','Pine cones, dropped by conifers.')
+OTHER.pop('leaf_1447904',None)
+# conifers drop pine cones; fruit trees drop their fruit (fruit art still to come)
+CONIFER_GENERA={'Pinus','Abies','Picea','Cedrus','Larix','Juniperus','Cupressus','Pseudotsuga','Taxodium','Sequoia'}
+FRUIT={'apple-tree_8709776':'Apple','apple_7160198':'Crabapple','apple-tree_9466852':'Lemon','orange':'Orange','peach':'Peach',
+ 'fruit-tree_5892753':'Cherry','olive_7160078':'Olive','walnut':'Walnut','tree_7650988':'Chestnut','mango_7160095':'Mango',
+ 'palm-tree_1861749':'Coconut','tree_1662722':'Banana','cacao':'Cacao pod','palm-tree_874939':'Date','tree_5415090':'Persimmon',
+ 'cactus3':'Prickly pear','baobab_3974443':'Baobab fruit','baobab_7160131':'Baobab fruit','tree_9702660':'Sausage fruit',
+ 'tree_3974447':'Pine nut'}
+FACE_TWEAK={'sprout_1662728':dict(dy=-22,scale=0.85)}
+# file renamed to lemon.png
+for D in (S,ECO,CERT,WHY,TEMP,FRUIT):
+  if 'apple-tree_9466852' in D: D['lemon']=D.pop('apple-tree_9466852')
+for k,v in list(ECO.items()):
+  if v=='near:apple-tree_9466852': ECO[k]='near:lemon'
+ECO['tree_1628740']='common'  # swamp needs one species that grows anywhere

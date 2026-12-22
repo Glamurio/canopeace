@@ -1,7 +1,7 @@
 // Biomes: palette + backdrop shape. The backdrop is generated at the real screen size (no stretching),
 // so outline weight stays constant on any aspect ratio.
 export const BIOMES = {
-  forest:   { label: 'Forest',     icon: 'forest_789442',    hills: ['#c4e9b0', '#a9df92'], grass: '#9cda82', soil: ['#b37764', '#a16b5a'], pebble: '#d7aa8b', shape: 'rolling', seed: 50 },
+  forest:   { label: 'Temperate',     icon: 'forest_789442',    hills: ['#c4e9b0', '#a9df92'], grass: '#9cda82', soil: ['#b37764', '#a16b5a'], pebble: '#d7aa8b', shape: 'rolling', seed: 50 },
   orchard:  { label: 'Orchard',    icon: 'forest_11145567',  hills: ['#dcefb0', '#c3e39a'], grass: '#b5dd7a', soil: ['#c08a62', '#ad7a55'], pebble: '#e2bb93', shape: 'rows', seed: 80 },
   swamp:    { label: 'Swamp',      icon: 'swamp',            hills: ['#b9dcb4', '#9cca9a'], grass: '#7fbf86', soil: ['#7d6a52', '#6c5b46'], pebble: '#a8977b', shape: 'swamp', seed: 100 },
   desert:   { label: 'Desert',     icon: 'oasis_5808378',    hills: ['#f6dfa6', '#efcd86'], grass: '#e8c06e', soil: ['#e0a96a', '#d39a5c'], pebble: '#f3cf95', shape: 'dunes', seed: 110 },
@@ -40,6 +40,17 @@ export const BIOME_IDS = Object.keys(BIOMES)
 export const PLOT = { grass: 0.565, top: 0.63, bottom: 0.93 }
 
 const rnd = (seed) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
+
+/** Swamp pools in screen pixels, the same every time for a given screen size. sidePad keeps them clear of the UI columns. */
+export function swampPools(W, H, sidePad = 175) {
+  const r = rnd(4242), s = H / 900, n = Math.max(2, Math.round((W - 2 * sidePad) / (520 * s)))
+  const top = H * PLOT.top + 40 * s, bottom = H * PLOT.bottom - 40 * s
+  return Array.from({ length: n }, (_, i) => {
+    const rx = (95 + r() * 45) * s
+    return { x: sidePad + (i + 0.5 + (r() - 0.5) * 0.3) * (W - 2 * sidePad) / n, y: top + r() * (bottom - top), rx, ry: rx * 0.32 }
+  })
+}
+export const inPool = (pools, x, y) => pools.some((p) => ((x - p.x) / p.rx) ** 2 + ((y - p.y) / p.ry) ** 2 < 1)
 
 export function backdropSVG(id, W, H) {
   const P = BIOMES[id], r = rnd(id.length * 7919 + 13), s = H / 720
@@ -89,13 +100,10 @@ export function backdropSVG(id, W, H) {
     return `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${rr.toFixed(1)}" ry="${(rr * 0.66).toFixed(1)}" fill="${P.pebble}" ${OL}/>`
   }).join('')
   if (P.shape === 'swamp') {
-    // dark pools of standing water with a lily pad or two
-    const n = Math.max(3, Math.round(W / (380 * s)))
-    for (let i = 0; i < n; i++) {
-      const x = (i + 0.3 + r() * 0.4) * W / n, y = soilTop + (40 + r() * (H - soilTop - 90 * s) / s) * s, rx = (70 + r() * 60) * s, ry = rx * 0.28
-      extra += `<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${rx.toFixed(0)}" ry="${ry.toFixed(0)}" fill="#6fa9a0" ${OL}/>`
-      extra += `<ellipse cx="${(x - rx * 0.3).toFixed(0)}" cy="${(y - ry * 0.25).toFixed(0)}" rx="${(rx * 0.35).toFixed(0)}" ry="${(ry * 0.3).toFixed(0)}" fill="#8cc3b8"/>`
-      if (r() > 0.4) extra += `<ellipse cx="${(x + rx * 0.35).toFixed(0)}" cy="${(y + ry * 0.1).toFixed(0)}" rx="${(16 * s).toFixed(0)}" ry="${(7 * s).toFixed(0)}" fill="#7fbf86" ${OL}/>`
+    // pools of standing water: the only place mangroves can grow
+    for (const p of swampPools(W, H)) {
+      extra += `<ellipse cx="${p.x.toFixed(0)}" cy="${p.y.toFixed(0)}" rx="${p.rx.toFixed(0)}" ry="${p.ry.toFixed(0)}" fill="#6fa9a0" ${OL}/>`
+      extra += `<ellipse cx="${(p.x - p.rx * 0.3).toFixed(0)}" cy="${(p.y - p.ry * 0.25).toFixed(0)}" rx="${(p.rx * 0.35).toFixed(0)}" ry="${(p.ry * 0.3).toFixed(0)}" fill="#8cc3b8"/>`
     }
   }
   if (P.shape === 'zen') {
@@ -113,7 +121,7 @@ export function backdropSVG(id, W, H) {
 <path d="${soilEdge} V${H + 20} H-20Z" fill="${P.soil[0]}" ${OL}/>
 <path d="M-20 ${H * 0.8} Q${W * 0.3} ${H * 0.76} ${W * 0.62} ${H + 20} H-20Z" fill="${P.soil[1]}"/>
 <path d="${soilEdge}" fill="none" ${OL}/>
-${P.shape === 'zen' || P.shape === 'swamp' ? extra : ''}${tufts}${pebbles}
+${P.shape === 'zen' ? extra : ''}${tufts}${pebbles}${P.shape === 'swamp' ? extra : ''}
 </svg>`
 }
 

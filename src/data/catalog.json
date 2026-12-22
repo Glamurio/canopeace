@@ -70,7 +70,7 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 305,
+  "price": 100,
   "rank": 11
  },
  {
@@ -124,7 +124,7 @@
   "certaintyWhy": "named by the file",
   "eco": "age:oak_8340432",
   "rarity": "legendary",
-  "price": 450,
+  "price": 500,
   "rank": 17
  },
  {
@@ -198,7 +198,7 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 230,
+  "price": 100,
   "rank": 8
  },
  {
@@ -272,7 +272,7 @@
   "certaintyWhy": "named by the file",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 160,
+  "price": 200,
   "rank": 5
  },
  {
@@ -346,7 +346,7 @@
   "certaintyWhy": "named by the file",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 210,
+  "price": 200,
   "rank": 7
  },
  {
@@ -420,7 +420,7 @@
   "certaintyWhy": "generic round crown",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 185,
+  "price": 200,
   "rank": 6
  },
  {
@@ -474,8 +474,8 @@
   "certaintyWhy": "generic broadleaf",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 375,
-  "rank": 14
+  "price": 200,
+  "rank": 15
  },
  {
   "id": "tree_7239884",
@@ -548,7 +548,7 @@
   "certaintyWhy": "generic broadleaf with knot-hole",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 330,
+  "price": 200,
   "rank": 12
  },
  {
@@ -622,82 +622,8 @@
   "certaintyWhy": "multi-stem habit fits hazel",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 110,
+  "price": 200,
   "rank": 3
- },
- {
-  "id": "tree_1662746",
-  "role": "entity",
-  "name": "London Plane",
-  "sci": "Platanus \u00d7 acerifolia",
-  "biome": "forest",
-  "size": 1.05,
-  "leaf": "deciduous",
-  "native": "Garden hybrid (17th century)",
-  "blurb": "Sheds its bark in patches, leaving a camouflage pattern; it shrugs off city pollution, so it lines streets worldwide.",
-  "faces": [
-   {
-    "cx": 254.5,
-    "cy": 337.5,
-    "eyeSpan": 122.0
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     4.86
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   0,
-   2,
-   511,
-   512
-  ],
-  "baseX": 254.5,
-  "src": "tree_1662746",
-  "dir": "trees",
-  "art": true,
-  "temp": [
-   -20,
-   40
-  ],
-  "mist": [
-   392,
-   116,
-   109.7
-  ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 231.0,
-     "cy": 348.0,
-     "eyeSpan": 106.3690185546875
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     4.45
-    ]
-   ],
-   "mist": [
-    180,
-    127,
-    14
-   ]
-  },
-  "certainty": 6,
-  "certaintyWhy": "patchy, flaking bark is the plane tree hallmark",
-  "eco": "common",
-  "rarity": "common",
-  "price": 400,
-  "rank": 15
  },
  {
   "id": "tree_7803795",
@@ -770,7 +696,7 @@
   "certaintyWhy": "generic",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 255,
+  "price": 200,
   "rank": 9
  },
  {
@@ -844,7 +770,7 @@
   "certaintyWhy": "hand-like branches suggested palmate leaves",
   "eco": "common",
   "rarity": "common",
-  "price": 350,
+  "price": 100,
   "rank": 13
  },
  {
@@ -898,7 +824,7 @@
   "certaintyWhy": "red-purple crown",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 280,
+  "price": 500,
   "rank": 10
  },
  {
@@ -970,9 +896,9 @@
   },
   "certainty": 2,
   "certaintyWhy": "conical broadleaf",
-  "eco": "pioneer",
-  "rarity": "uncommon",
-  "price": 80,
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
   "rank": 0
  },
  {
@@ -1026,7 +952,7 @@
   "certaintyWhy": "narrow column is the Lombardy poplar shape",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 425,
+  "price": 200,
   "rank": 16
  },
  {
@@ -1100,7 +1026,7 @@
   "certaintyWhy": "generic young tree",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 135,
+  "price": 200,
   "rank": 4
  },
  {
@@ -1154,7 +1080,7 @@
   "certaintyWhy": "glossy dark shrub",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 65,
+  "price": 200,
   "rank": 1
  },
  {
@@ -1208,7 +1134,7 @@
   "certaintyWhy": "shrub with red berries",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 90,
+  "price": 200,
   "rank": 2
  },
  {
@@ -1262,7 +1188,7 @@
   "certaintyWhy": "low clipped hedge",
   "eco": "common",
   "rarity": "common",
-  "price": 40,
+  "price": 100,
   "rank": 0
  },
  {
@@ -1307,6 +1233,7 @@
    -30,
    35
   ],
+  "fruit": "Apple",
   "mist": [
    255,
    156,
@@ -1336,82 +1263,8 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 140,
-  "rank": 2
- },
- {
-  "id": "apple-tree_9466852",
-  "role": "entity",
-  "name": "Golden Apple",
-  "sci": "Malus domestica 'Golden Delicious'",
-  "biome": "orchard",
-  "size": 0.85,
-  "leaf": "deciduous",
-  "native": "West Virginia, USA (1890s)",
-  "blurb": "A chance seedling found on one farm, now one of the most widely grown apples on Earth.",
-  "faces": [
-   {
-    "cx": 251.7,
-    "cy": 96.6,
-    "eyeSpan": 123.1
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     11.6
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   15,
-   0,
-   497,
-   512
-  ],
-  "baseX": 256.5,
-  "src": "apple-tree_9466852",
-  "dir": "trees",
-  "art": true,
-  "temp": [
-   -30,
-   35
-  ],
-  "mist": [
-   379,
-   229,
-   86.3
-  ],
-  "winter": {
-   "faces": [
-    {
-     "cx": 254.0,
-     "cy": 421.0,
-     "eyeSpan": 69.119384765625
-    }
-   ],
-   "faceOffsetB": [
-    [
-     0.0,
-     2.52
-    ]
-   ],
-   "mist": [
-    221,
-    134,
-    14
-   ]
-  },
-  "certainty": 6,
-  "certaintyWhy": "apple file name; yellow fruit could also be quince or lemon",
-  "eco": "near:apple-tree_8709776",
-  "rarity": "rare",
-  "price": 255,
-  "rank": 5
+  "price": 100,
+  "rank": 4
  },
  {
   "id": "apple_7160198",
@@ -1455,6 +1308,7 @@
    -35,
    35
   ],
+  "fruit": "Crabapple",
   "mist": [
    420,
    202,
@@ -1484,8 +1338,8 @@
   "certaintyWhy": "apple for sure; \"crab\" is my pick to tell it apart",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 180,
-  "rank": 3
+  "price": 200,
+  "rank": 5
  },
  {
   "id": "fruit-tree_5892753",
@@ -1529,6 +1383,7 @@
    -25,
    34
   ],
+  "fruit": "Cherry",
   "mist": [
    254,
    54,
@@ -1558,8 +1413,8 @@
   "certaintyWhy": "generic red-fruited tree",
   "eco": "common",
   "rarity": "common",
-  "price": 295,
-  "rank": 6
+  "price": 100,
+  "rank": 8
  },
  {
   "id": "olive_7160078",
@@ -1612,6 +1467,7 @@
    -9,
    42
   ],
+  "fruit": "Olive",
   "mist": [
    247,
    55,
@@ -1621,19 +1477,19 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 220,
-  "rank": 4
+  "price": 100,
+  "rank": 6
  },
  {
   "id": "tree_7650988",
   "role": "entity",
-  "name": "Walnut",
-  "sci": "Juglans regia",
+  "name": "Sweet Chestnut",
+  "sci": "Castanea sativa",
   "biome": "orchard",
   "size": 1.05,
   "leaf": "deciduous",
-  "native": "Central Asia to the Balkans",
-  "blurb": "Prized for its nuts since antiquity. Like all walnuts it releases juglone, a chemical that holds back some plants beneath it.",
+  "native": "Southern Europe",
+  "blurb": "Romans planted sweet chestnuts across Europe for their nuts, which were ground into flour. Some trees are over 2000 years old.",
   "faces": [
    {
     "cx": 255.0,
@@ -1663,9 +1519,10 @@
   "dir": "trees",
   "art": true,
   "temp": [
-   -25,
-   38
+   -20,
+   36
   ],
+  "fruit": "Chestnut",
   "mist": [
    408,
    240,
@@ -1692,11 +1549,11 @@
    ]
   },
   "certainty": 2,
-  "certaintyWhy": "no walnut-specific features",
-  "eco": "alone",
-  "rarity": "uncommon",
-  "price": 410,
-  "rank": 9
+  "certaintyWhy": "generic broad crown; the new walnut art took the walnut name",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 12
  },
  {
   "id": "tree_3974447",
@@ -1740,6 +1597,8 @@
    -12,
    40
   ],
+  "cone": true,
+  "fruit": "Pine nut",
   "mist": [
    95,
    165,
@@ -1749,8 +1608,8 @@
   "certaintyWhy": "flat umbrella crown fits stone pine (or an acacia)",
   "eco": "common",
   "rarity": "common",
-  "price": 335,
-  "rank": 7
+  "price": 100,
+  "rank": 9
  },
  {
   "id": "cypress_7160172_a",
@@ -1794,6 +1653,7 @@
    -15,
    42
   ],
+  "cone": true,
   "mist": [
    256,
    199,
@@ -1803,8 +1663,8 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 370,
-  "rank": 8
+  "price": 100,
+  "rank": 11
  },
  {
   "id": "tree_1662760",
@@ -1857,7 +1717,7 @@
   "certaintyWhy": "clearly a clipped box shape",
   "eco": "near:pine-tree_5892747",
   "rarity": "rare",
-  "price": 65,
+  "price": 300,
   "rank": 0
  },
  {
@@ -1960,8 +1820,8 @@
   "certaintyWhy": "named by the file",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 140,
-  "rank": 1
+  "price": 200,
+  "rank": 5
  },
  {
   "id": "palm-tree_874939",
@@ -2005,12 +1865,13 @@
    -8,
    48
   ],
+  "fruit": "Date",
   "certainty": 6,
   "certaintyWhy": "pineapple-like trunk fits Canary Island date palm",
   "eco": "common",
   "rarity": "common",
-  "price": 195,
-  "rank": 2
+  "price": 100,
+  "rank": 6
  },
  {
   "id": "bottle_2424259",
@@ -2063,7 +1924,7 @@
   "certaintyWhy": "file name + swollen trunk",
   "eco": "common",
   "rarity": "common",
-  "price": 105,
+  "price": 100,
   "rank": 0
  },
  {
@@ -2108,6 +1969,7 @@
    0,
    46
   ],
+  "fruit": "Baobab fruit",
   "mist": [
    294,
    122,
@@ -2117,8 +1979,8 @@
   "certaintyWhy": "named by the file",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 290,
-  "rank": 3
+  "price": 500,
+  "rank": 4
  },
  {
   "id": "baobab_7160131",
@@ -2162,6 +2024,7 @@
    2,
    46
   ],
+  "fruit": "Baobab fruit",
   "mist": [
    255,
    66,
@@ -2171,8 +2034,8 @@
   "certaintyWhy": "baobab for sure; species is a guess",
   "eco": "near:baobab_3974443",
   "rarity": "rare",
-  "price": 480,
-  "rank": 6
+  "price": 300,
+  "rank": 7
  },
  {
   "id": "boab-tree_3519698",
@@ -2225,7 +2088,7 @@
   "certaintyWhy": "named by the file",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 230,
+  "price": 500,
   "rank": 2
  },
  {
@@ -2279,8 +2142,8 @@
   "certaintyWhy": "flat-topped savanna acacia silhouette",
   "eco": "common",
   "rarity": "common",
-  "price": 415,
-  "rank": 5
+  "price": 100,
+  "rank": 6
  },
  {
   "id": "flower_2595920",
@@ -2333,7 +2196,7 @@
   "certaintyWhy": "yellow pom-pom clusters suggest wattle",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 165,
+  "price": 200,
   "rank": 1
  },
  {
@@ -2407,8 +2270,8 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 590,
-  "rank": 6
+  "price": 100,
+  "rank": 5
  },
  {
   "id": "sakura_14950958",
@@ -2481,8 +2344,8 @@
   "certaintyWhy": "sakura for sure; \"weeping\" is a guess",
   "eco": "near:cherry-blossom_7160065",
   "rarity": "rare",
-  "price": 820,
-  "rank": 9
+  "price": 300,
+  "rank": 8
  },
  {
   "id": "tree_1662742",
@@ -2526,6 +2389,7 @@
    -20,
    38
   ],
+  "cone": true,
   "mist": [
    109,
    239,
@@ -2535,8 +2399,8 @@
   "certaintyWhy": "windswept bonsai-style pine",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 435,
-  "rank": 4
+  "price": 200,
+  "rank": 3
  },
  {
   "id": "tree_1662753",
@@ -2609,8 +2473,8 @@
   "certaintyWhy": "small red bonsai-style maple",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 205,
-  "rank": 1
+  "price": 200,
+  "rank": 0
  },
  {
   "id": "tree_2676978",
@@ -2654,6 +2518,7 @@
    -25,
    35
   ],
+  "cone": true,
   "mist": [
    255,
    105,
@@ -2663,8 +2528,8 @@
   "certaintyWhy": "cloud-pad pruning",
   "eco": "near:tree_1662742",
   "rarity": "rare",
-  "price": 360,
-  "rank": 3
+  "price": 300,
+  "rank": 2
  },
  {
   "id": "wisteria_7160176",
@@ -2717,62 +2582,8 @@
   "certaintyWhy": "named by the file",
   "eco": "host",
   "rarity": "rare",
-  "price": 510,
-  "rank": 5
- },
- {
-  "id": "weeping-fig_6609039",
-  "role": "entity",
-  "name": "Ficus Bonsai",
-  "sci": "Ficus benjamina",
-  "biome": "zen",
-  "size": 0.45,
-  "leaf": "evergreen",
-  "native": "South and Southeast Asia",
-  "blurb": "Bonsai means \"planted in a tray\". The tree stays tiny through careful root and branch pruning.",
-  "faces": [
-   {
-    "cx": 255.5,
-    "cy": 398.0,
-    "eyeSpan": 125.1
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     3.16
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   63,
-   0,
-   449,
-   512
-  ],
-  "baseX": 255.5,
-  "src": "weeping-fig_6609039",
-  "dir": "trees",
-  "art": true,
-  "temp": [
-   8,
-   38
-  ],
-  "mist": [
-   255,
-   143,
-   131.1
-  ],
-  "certainty": 8,
-  "certaintyWhy": "file says weeping fig; it sits in a bonsai tray",
-  "eco": "rare",
-  "rarity": "legendary",
-  "price": 130,
-  "rank": 0
+  "price": 300,
+  "rank": 4
  },
  {
   "id": "tree_877700",
@@ -2825,8 +2636,8 @@
   "certaintyWhy": "pom-pom pruning",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 280,
-  "rank": 2
+  "price": 200,
+  "rank": 1
  },
  {
   "id": "tree_5415090",
@@ -2870,6 +2681,7 @@
    -15,
    38
   ],
+  "fruit": "Persimmon",
   "mist": [
    84,
    234,
@@ -2899,8 +2711,8 @@
   "certaintyWhy": "orange crown and fruit",
   "eco": "common",
   "rarity": "common",
-  "price": 740,
-  "rank": 8
+  "price": 100,
+  "rank": 7
  },
  {
   "id": "balsam-fir_7160072",
@@ -2944,6 +2756,7 @@
    -40,
    28
   ],
+  "cone": true,
   "mist": [
    141,
    271,
@@ -2953,7 +2766,7 @@
   "certaintyWhy": "named by the file",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 830,
+  "price": 200,
   "rank": 7
  },
  {
@@ -2998,6 +2811,7 @@
    -25,
    38
   ],
+  "cone": true,
   "mist": [
    255,
    206,
@@ -3007,7 +2821,7 @@
   "certaintyWhy": "cedar for sure; Lebanon is a pick",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 1310,
+  "price": 500,
   "rank": 12
  },
  {
@@ -3052,6 +2866,7 @@
    -30,
    30
   ],
+  "cone": true,
   "mist": [
    183,
    240,
@@ -3061,7 +2876,7 @@
   "certaintyWhy": "decorated fir; species unknown",
   "eco": "common",
   "rarity": "common",
-  "price": 640,
+  "price": 100,
   "rank": 5
  },
  {
@@ -3106,6 +2921,7 @@
    -40,
    32
   ],
+  "cone": true,
   "mist": [
    248,
    90,
@@ -3115,7 +2931,7 @@
   "certaintyWhy": "snowy spruce; blue spruce is a pick",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 930,
+  "price": 500,
   "rank": 8
  },
  {
@@ -3160,6 +2976,7 @@
    -40,
    30
   ],
+  "cone": true,
   "mist": [
    256,
    61,
@@ -3169,7 +2986,7 @@
   "certaintyWhy": "generic pine",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 450,
+  "price": 200,
   "rank": 3
  },
  {
@@ -3214,6 +3031,7 @@
    -40,
    33
   ],
+  "cone": true,
   "mist": [
    261,
    106,
@@ -3223,7 +3041,7 @@
   "certaintyWhy": "generic snowy pine",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 1120,
+  "price": 200,
   "rank": 10
  },
  {
@@ -3268,6 +3086,7 @@
    -45,
    30
   ],
+  "cone": true,
   "mist": [
    255,
    62,
@@ -3277,7 +3096,7 @@
   "certaintyWhy": "golden conifer = larch in autumn",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 1025,
+  "price": 200,
   "rank": 9
  },
  {
@@ -3322,6 +3141,7 @@
    -40,
    34
   ],
+  "cone": true,
   "mist": [
    255,
    105,
@@ -3331,7 +3151,7 @@
   "certaintyWhy": "rounded small conifer",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 255,
+  "price": 200,
   "rank": 1
  },
  {
@@ -3376,6 +3196,7 @@
    -40,
    29
   ],
+  "cone": true,
   "mist": [
    260,
    92,
@@ -3385,7 +3206,7 @@
   "certaintyWhy": "generic spruce shape",
   "eco": "common",
   "rarity": "common",
-  "price": 1215,
+  "price": 100,
   "rank": 11
  },
  {
@@ -3430,6 +3251,7 @@
    -30,
    33
   ],
+  "cone": true,
   "mist": [
    253,
    71,
@@ -3439,7 +3261,7 @@
   "certaintyWhy": "generic fir shape",
   "eco": "common",
   "rarity": "common",
-  "price": 1410,
+  "price": 100,
   "rank": 13
  },
  {
@@ -3484,6 +3306,7 @@
    -45,
    27
   ],
+  "cone": true,
   "mist": [
    255,
    133,
@@ -3493,7 +3316,7 @@
   "certaintyWhy": "narrow snowy spire",
   "eco": "common",
   "rarity": "common",
-  "price": 735,
+  "price": 100,
   "rank": 6
  },
  {
@@ -3567,7 +3390,7 @@
   "certaintyWhy": "snowy broadleaf",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 350,
+  "price": 200,
   "rank": 2
  },
  {
@@ -3641,7 +3464,7 @@
   "certaintyWhy": "pure guess",
   "eco": "common",
   "rarity": "common",
-  "price": 545,
+  "price": 100,
   "rank": 4
  },
  {
@@ -3695,7 +3518,7 @@
   "certaintyWhy": "snowy shrub",
   "eco": "shade",
   "rarity": "uncommon",
-  "price": 160,
+  "price": 200,
   "rank": 0
  },
  {
@@ -3749,8 +3572,8 @@
   "certaintyWhy": "named by the file",
   "eco": "rare",
   "rarity": "legendary",
-  "price": 1160,
-  "rank": 8
+  "price": 500,
+  "rank": 9
  },
  {
   "id": "mango_7160095",
@@ -3794,6 +3617,7 @@
    1,
    44
   ],
+  "fruit": "Mango",
   "mist": [
    128,
    188,
@@ -3803,8 +3627,8 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 920,
-  "rank": 6
+  "price": 100,
+  "rank": 7
  },
  {
   "id": "palm-tree_1861749",
@@ -3848,12 +3672,13 @@
    8,
    40
   ],
+  "fruit": "Coconut",
   "certainty": 8,
   "certaintyWhy": "brown nuts at the crown",
   "eco": "common",
   "rarity": "common",
-  "price": 680,
-  "rank": 4
+  "price": 100,
+  "rank": 5
  },
  {
   "id": "tree_1662722",
@@ -3897,12 +3722,13 @@
    10,
    38
   ],
+  "fruit": "Banana",
   "certainty": 9,
   "certaintyWhy": "bananas are drawn",
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 200,
-  "rank": 0
+  "rank": 1
  },
  {
   "id": "jacaranda_7160062",
@@ -3955,8 +3781,8 @@
   "certaintyWhy": "named by the file",
   "eco": "common",
   "rarity": "common",
-  "price": 440,
-  "rank": 2
+  "price": 100,
+  "rank": 3
  },
  {
   "id": "peacock_7160193",
@@ -4009,8 +3835,8 @@
   "certaintyWhy": "\"peacock flower\" is a name used for both Delonix regia and Caesalpinia pulcherrima",
   "eco": "common",
   "rarity": "common",
-  "price": 800,
-  "rank": 5
+  "price": 100,
+  "rank": 6
  },
  {
   "id": "tree_3195838",
@@ -4063,8 +3889,8 @@
   "certaintyWhy": "hanging aerial roots",
   "eco": "host",
   "rarity": "rare",
-  "price": 1040,
-  "rank": 7
+  "price": 300,
+  "rank": 8
  },
  {
   "id": "tree_9702660",
@@ -4108,6 +3934,7 @@
    -2,
    43
   ],
+  "fruit": "Sausage fruit",
   "mist": [
    60,
    190,
@@ -4117,8 +3944,8 @@
   "certaintyWhy": "hanging fruit on long stalks",
   "eco": "common",
   "rarity": "common",
-  "price": 355,
-  "rank": 4
+  "price": 100,
+  "rank": 5
  },
  {
   "id": "tree_7284239",
@@ -4171,8 +3998,8 @@
   "certaintyWhy": "5-petal flowers with yellow centres",
   "eco": "common",
   "rarity": "common",
-  "price": 320,
-  "rank": 1
+  "price": 100,
+  "rank": 2
  },
  {
   "id": "tree_1662762",
@@ -4225,8 +4052,8 @@
   "certaintyWhy": "pagoda-like tiers",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 560,
-  "rank": 3
+  "price": 200,
+  "rank": 4
  },
  {
   "id": "willow",
@@ -4299,8 +4126,8 @@
   "certaintyWhy": "unmistakable weeping willow",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 130,
-  "rank": 1
+  "price": 200,
+  "rank": 3
  },
  {
   "id": "bamboo",
@@ -4314,9 +4141,9 @@
   "blurb": "Bamboo is a giant grass, not a tree. At its peak Moso bamboo can shoot up about a metre in a single day.",
   "faces": [
    {
-    "cx": 314.9,
-    "cy": 189.3,
-    "eyeSpan": 80.0
+    "cx": 255.4,
+    "cy": 382.7,
+    "eyeSpan": 54.0
    }
   ],
   "idle": {
@@ -4325,18 +4152,18 @@
    "faceOffsetB": [
     [
      0.0,
-     9.01
+     3.59
     ]
    ],
    "squash": 0.028
   },
   "bbox": [
-   35,
+   83,
    0,
-   477,
+   429,
    512
   ],
-  "baseX": 221.0,
+  "baseX": 255.5,
   "src": "bamboo",
   "dir": "trees",
   "art": true,
@@ -4348,8 +4175,8 @@
   "certaintyWhy": "clearly bamboo; Moso is the classic giant bamboo",
   "eco": "pioneer",
   "rarity": "uncommon",
-  "price": 665,
-  "rank": 7
+  "price": 200,
+  "rank": 6
  },
  {
   "id": "aloe",
@@ -4397,8 +4224,815 @@
   "certaintyWhy": "named and drawn as aloe",
   "eco": "common",
   "rarity": "common",
-  "price": 90,
+  "price": 100,
   "rank": 0
+ },
+ {
+  "id": "london",
+  "role": "entity",
+  "name": "London Plane",
+  "sci": "Platanus \u00d7 acerifolia",
+  "biome": "forest",
+  "size": 1.0,
+  "leaf": "deciduous",
+  "native": "Europe (a hybrid)",
+  "blurb": "Its bark flakes off in patches, so the trunk sheds city soot. That is why it lines so many London streets.",
+  "faces": [
+   {
+    "cx": 255.4,
+    "cy": 369.1,
+    "eyeSpan": 82.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     3.97
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   17,
+   0,
+   495,
+   512
+  ],
+  "baseX": 255.0,
+  "src": "london",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -20,
+   40
+  ],
+  "mist": [
+   255,
+   161,
+   152.3
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 262.0,
+     "cy": 374.0,
+     "eyeSpan": 82.4
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     3.72
+    ]
+   ],
+   "mist": [
+    204,
+    154,
+    14
+   ]
+  },
+  "certainty": 9,
+  "certaintyWhy": "patchy camouflage bark",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 14
+ },
+ {
+  "id": "walnut",
+  "role": "entity",
+  "name": "Walnut",
+  "sci": "Juglans regia",
+  "biome": "orchard",
+  "size": 0.95,
+  "leaf": "deciduous",
+  "native": "Central Asia",
+  "blurb": "Walnut roots release juglone, a chemical that stunts many plants nearby. Walnuts like to stand alone.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 94.0,
+    "eyeSpan": 132.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.68
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "walnut",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -25,
+   38
+  ],
+  "fruit": "Walnut",
+  "mist": [
+   387,
+   231,
+   85.0
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 256.0,
+     "cy": 429.0,
+     "eyeSpan": 66.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.18
+    ]
+   ],
+   "mist": [
+    202,
+    159,
+    14
+   ]
+  },
+  "certainty": 8,
+  "certaintyWhy": "drawn as a walnut, nuts in the crown",
+  "eco": "alone",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 10
+ },
+ {
+  "id": "orange",
+  "role": "entity",
+  "name": "Orange Tree",
+  "sci": "Citrus \u00d7 sinensis",
+  "biome": "orchard",
+  "size": 0.7,
+  "leaf": "evergreen",
+  "native": "Southeast Asia",
+  "blurb": "The sweet orange is an ancient cross between a pomelo and a mandarin. It never existed in the wild.",
+  "faces": [
+   {
+    "cx": 255.2,
+    "cy": 164.2,
+    "eyeSpan": 167.6
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     9.71
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   13,
+   0,
+   499,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "orange",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -4,
+   40
+  ],
+  "fruit": "Orange",
+  "mist": [
+   442,
+   246,
+   55.7
+  ],
+  "certainty": 9,
+  "certaintyWhy": "round orange fruit",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 2
+ },
+ {
+  "id": "peach",
+  "role": "entity",
+  "name": "Peach Tree",
+  "sci": "Prunus persica",
+  "biome": "orchard",
+  "size": 0.75,
+  "leaf": "deciduous",
+  "native": "China",
+  "blurb": "Despite the name Persica, peaches come from China, where they have been grown for over 4000 years.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 132.6,
+    "eyeSpan": 124.2
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.6
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "peach",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -25,
+   38
+  ],
+  "fruit": "Peach",
+  "mist": [
+   420,
+   202,
+   67.3
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 261.0,
+     "cy": 311.0,
+     "eyeSpan": 66.0
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     5.49
+    ]
+   ],
+   "mist": [
+    205,
+    151,
+    14
+   ]
+  },
+  "certainty": 7,
+  "certaintyWhy": "pink-red fruit on a small tree",
+  "eco": "pioneer",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 3
+ },
+ {
+  "id": "cacao",
+  "role": "entity",
+  "name": "Cacao",
+  "sci": "Theobroma cacao",
+  "biome": "tropical",
+  "size": 0.7,
+  "leaf": "evergreen",
+  "native": "Amazon rainforest",
+  "blurb": "Cacao flowers and pods grow straight out of the trunk. It is an understory tree that needs the shade of taller trees.",
+  "faces": [
+   {
+    "cx": 255.3,
+    "cy": 310.0,
+    "eyeSpan": 64.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     5.63
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   24,
+   0,
+   488,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "cacao",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   12,
+   36
+  ],
+  "fruit": "Cacao pod",
+  "mist": [
+   311,
+   135,
+   96.8
+  ],
+  "certainty": 9,
+  "certaintyWhy": "pods growing from the trunk",
+  "eco": "shade",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 0
+ },
+ {
+  "id": "mangrove",
+  "role": "entity",
+  "name": "Red Mangrove",
+  "sci": "Rhizophora mangle",
+  "biome": "swamp",
+  "size": 0.9,
+  "leaf": "evergreen",
+  "native": "Tropical coasts of the Americas",
+  "blurb": "It stands in salt water on stilt roots. Its seeds sprout while still on the tree, then drop and float away.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 342.2,
+    "eyeSpan": 85.1
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     4.73
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "mangrove",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   2,
+   40
+  ],
+  "certainty": 9,
+  "certaintyWhy": "stilt roots, unmistakable",
+  "eco": "water",
+  "rarity": "rare",
+  "price": 300,
+  "rank": 1
+ },
+ {
+  "id": "cottonwood",
+  "role": "entity",
+  "name": "Eastern Cottonwood",
+  "sci": "Populus deltoides",
+  "biome": "swamp",
+  "size": 1.0,
+  "leaf": "deciduous",
+  "native": "North America",
+  "blurb": "In early summer it releases seeds wrapped in white fluff that drifts like snow along riverbanks.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 153.0,
+    "eyeSpan": 124.9
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.02
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "cottonwood",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -35,
+   40
+  ],
+  "mist": [
+   426,
+   178,
+   57.0
+  ],
+  "winter": {
+   "faces": [
+    {
+     "cx": 257.0,
+     "cy": 410.0,
+     "eyeSpan": 67.51318359375
+    }
+   ],
+   "faceOffsetB": [
+    [
+     0.0,
+     2.72
+    ]
+   ],
+   "mist": [
+    99,
+    154,
+    14
+   ]
+  },
+  "certainty": 7,
+  "certaintyWhy": "white cotton tufts in the crown",
+  "eco": "pioneer",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 2
+ },
+ {
+  "id": "joshua",
+  "role": "entity",
+  "name": "Joshua Tree",
+  "sci": "Yucca brevifolia",
+  "biome": "desert",
+  "size": 0.9,
+  "leaf": "evergreen",
+  "native": "Mojave Desert",
+  "blurb": "Not a true tree but a giant yucca. It depends on one tiny moth to pollinate its flowers.",
+  "faces": [
+   {
+    "cx": 254.5,
+    "cy": 286.5,
+    "eyeSpan": 52.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     6.29
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "joshua",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -15,
+   48
+  ],
+  "certainty": 9,
+  "certaintyWhy": "spiky rosettes on forked arms",
+  "eco": "alone",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 7
+ },
+ {
+  "id": "candelabra",
+  "role": "entity",
+  "name": "Candelabra Tree",
+  "sci": "Euphorbia candelabrum",
+  "biome": "savannah",
+  "size": 0.95,
+  "leaf": "none",
+  "native": "East Africa",
+  "blurb": "A tree-sized succulent. Its milky sap is toxic and burns the skin, so animals leave it alone.",
+  "faces": [
+   {
+    "cx": 255.2,
+    "cy": 408.5,
+    "eyeSpan": 84.0
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     2.87
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "candelabra",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   0,
+   44
+  ],
+  "certainty": 8,
+  "certaintyWhy": "upright cactus-like arms on a trunk",
+  "eco": "pioneer",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 3
+ },
+ {
+  "id": "cactus1",
+  "role": "entity",
+  "name": "Organ Pipe Cactus",
+  "sci": "Stenocereus thurberi",
+  "biome": "desert",
+  "size": 0.85,
+  "leaf": "none",
+  "native": "Sonoran Desert",
+  "blurb": "Its flowers open only at night and are pollinated by bats.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 261.5,
+    "eyeSpan": 125.2
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     6.99
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 258.0,
+  "src": "cactus1",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -4,
+   50
+  ],
+  "certainty": 4,
+  "certaintyWhy": "columns with raised arms; flowers drawn yellow",
+  "eco": "pioneer",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 4
+ },
+ {
+  "id": "cactus2",
+  "role": "shrub",
+  "name": "Barrel Cactus",
+  "sci": "Ferocactus wislizeni",
+  "biome": "desert",
+  "size": 0.4,
+  "leaf": "none",
+  "native": "Chihuahuan Desert",
+  "blurb": "Barrel cacti lean towards the south as they grow, which gave them the nickname compass cactus.",
+  "faces": [
+   {
+    "cx": 255.5,
+    "cy": 223.6,
+    "eyeSpan": 108.8
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     8.05
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   22,
+   0,
+   490,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "cactus2",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -10,
+   50
+  ],
+  "certainty": 7,
+  "certaintyWhy": "round ribbed barrel with flowers on top",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 1
+ },
+ {
+  "id": "cactus3",
+  "role": "shrub",
+  "name": "Prickly Pear",
+  "sci": "Opuntia ficus-indica",
+  "biome": "desert",
+  "size": 0.55,
+  "leaf": "none",
+  "native": "Mexico",
+  "blurb": "Both the flat pads and the fruit are eaten. The fruit is called tuna in Mexico.",
+  "faces": [
+   {
+    "cx": 250.5,
+    "cy": 318.8,
+    "eyeSpan": 124.9
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     5.38
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   14,
+   0,
+   498,
+   512
+  ],
+  "baseX": 250.5,
+  "src": "cactus3",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -15,
+   48
+  ],
+  "fruit": "Prickly pear",
+  "certainty": 9,
+  "certaintyWhy": "flat spiny pads",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 3
+ },
+ {
+  "id": "cactus4",
+  "role": "shrub",
+  "name": "Easter Lily Cactus",
+  "sci": "Echinopsis oxygona",
+  "biome": "desert",
+  "size": 0.5,
+  "leaf": "none",
+  "native": "South America",
+  "blurb": "Its huge flowers last only a day or two, then it goes back to looking plain.",
+  "faces": [
+   {
+    "cx": 255.8,
+    "cy": 252.3,
+    "eyeSpan": 127.4
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     7.24
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 256.0,
+  "src": "cactus4",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -5,
+   40
+  ],
+  "certainty": 4,
+  "certaintyWhy": "ribbed column with offsets and a big pink flower",
+  "eco": "shade",
+  "rarity": "uncommon",
+  "price": 200,
+  "rank": 2
+ },
+ {
+  "id": "lemon",
+  "role": "entity",
+  "name": "Lemon Tree",
+  "sci": "Citrus limon",
+  "biome": "orchard",
+  "size": 0.85,
+  "leaf": "evergreen",
+  "native": "South Asia",
+  "blurb": "Lemon trees flower and fruit at the same time, all year round. A single tree can carry blossoms, green fruit and ripe lemons at once.",
+  "faces": [
+   {
+    "cx": 251.7,
+    "cy": 96.6,
+    "eyeSpan": 123.1
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.6
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   15,
+   0,
+   497,
+   512
+  ],
+  "baseX": 256.5,
+  "src": "lemon",
+  "dir": "trees",
+  "art": true,
+  "temp": [
+   -30,
+   35
+  ],
+  "fruit": "Lemon",
+  "mist": [
+   379,
+   229,
+   86.3
+  ],
+  "certainty": 7,
+  "certaintyWhy": "yellow fruit on a glossy evergreen crown",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 7
  },
  {
   "id": "reforestation_6968217",
@@ -5188,45 +5822,6 @@
   "art": true
  },
  {
-  "id": "leaf_1447904",
-  "role": "ui-icon",
-  "name": "Leaf",
-  "sci": "",
-  "biome": "-",
-  "size": 1,
-  "leaf": "none",
-  "native": "",
-  "blurb": "Species index / codex icon.",
-  "faces": [
-   {
-    "cx": 256.3,
-    "cy": 138.7,
-    "eyeSpan": 123.6
-   }
-  ],
-  "idle": {
-   "pad": 12,
-   "frame": 536,
-   "faceOffsetB": [
-    [
-     0.0,
-     10.4
-    ]
-   ],
-   "squash": 0.028
-  },
-  "bbox": [
-   55,
-   0,
-   459,
-   511
-  ],
-  "baseX": 256.0,
-  "src": "leaf_1447904",
-  "dir": "icons",
-  "art": true
- },
- {
   "id": "willow_7160207",
   "role": "unassigned",
   "name": "Unknown (old \"willow\")",
@@ -5278,8 +5873,8 @@
   "faces": [
    {
     "cx": 255.5,
-    "cy": 437.8,
-    "eyeSpan": 155.3
+    "cy": 415.8,
+    "eyeSpan": 132.005
    }
   ],
   "idle": {
@@ -6167,6 +6762,45 @@
   "art": true
  },
  {
+  "id": "pinecone",
+  "role": "ui-icon",
+  "name": "Pine cone",
+  "sci": "",
+  "biome": "-",
+  "size": 1,
+  "leaf": "none",
+  "native": "",
+  "blurb": "Pine cones, dropped by conifers.",
+  "faces": [
+   {
+    "cx": 255.7,
+    "cy": 143.9,
+    "eyeSpan": 142.9
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.28
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   72,
+   0,
+   441,
+   512
+  ],
+  "baseX": 256.0,
+  "src": "pinecone",
+  "dir": "icons",
+  "art": true
+ },
+ {
   "id": "want:silver-birch",
   "role": "wanted",
   "name": "Silver Birch",
@@ -6215,26 +6849,10 @@
   "art": false
  },
  {
-  "id": "want:peach",
-  "role": "wanted",
-  "name": "Peach",
-  "sci": "Prunus persica",
-  "biome": "orchard",
-  "art": false
- },
- {
   "id": "want:apricot",
   "role": "wanted",
   "name": "Apricot",
   "sci": "Prunus armeniaca",
-  "biome": "orchard",
-  "art": false
- },
- {
-  "id": "want:lemon",
-  "role": "wanted",
-  "name": "Lemon",
-  "sci": "Citrus \u00d7 limon",
   "biome": "orchard",
   "art": false
  },
@@ -6252,14 +6870,6 @@
   "name": "Almond",
   "sci": "Prunus dulcis",
   "biome": "orchard",
-  "art": false
- },
- {
-  "id": "want:joshua-tree",
-  "role": "wanted",
-  "name": "Joshua Tree",
-  "sci": "Yucca brevifolia",
-  "biome": "desert",
   "art": false
  },
  {
@@ -6283,14 +6893,6 @@
   "role": "wanted",
   "name": "Desert Ironwood",
   "sci": "Olneya tesota",
-  "biome": "desert",
-  "art": false
- },
- {
-  "id": "want:organ-pipe-cactus",
-  "role": "wanted",
-  "name": "Organ Pipe Cactus",
-  "sci": "Stenocereus thurberi",
   "biome": "desert",
   "art": false
  },
@@ -6355,14 +6957,6 @@
   "role": "wanted",
   "name": "Whistling Thorn",
   "sci": "Vachellia drepanolobium",
-  "biome": "savannah",
-  "art": false
- },
- {
-  "id": "want:candelabra-tree",
-  "role": "wanted",
-  "name": "Candelabra Tree",
-  "sci": "Euphorbia candelabrum",
   "biome": "savannah",
   "art": false
  },
@@ -6447,14 +7041,6 @@
   "art": false
  },
  {
-  "id": "want:cacao",
-  "role": "wanted",
-  "name": "Cacao",
-  "sci": "Theobroma cacao",
-  "biome": "tropical",
-  "art": false
- },
- {
   "id": "want:rainbow-eucalyptus",
   "role": "wanted",
   "name": "Rainbow Eucalyptus",
@@ -6511,35 +7097,11 @@
   "art": false
  },
  {
-  "id": "want:prickly-pear",
-  "role": "wanted-shrub",
-  "name": "Prickly Pear",
-  "sci": "Opuntia ficus-indica",
-  "biome": "any",
-  "art": false
- },
- {
-  "id": "want:barrel-cactus",
-  "role": "wanted-shrub",
-  "name": "Barrel Cactus",
-  "sci": "Ferocactus wislizeni",
-  "biome": "any",
-  "art": false
- },
- {
   "id": "want:moss",
   "role": "wanted-shrub",
   "name": "Moss",
   "sci": "Bryophyta",
   "biome": "any",
-  "art": false
- },
- {
-  "id": "want:red-mangrove",
-  "role": "wanted",
-  "name": "Red Mangrove",
-  "sci": "Rhizophora mangle",
-  "biome": "swamp",
   "art": false
  },
  {

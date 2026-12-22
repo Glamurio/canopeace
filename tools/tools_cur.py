@@ -58,7 +58,6 @@ def rot(im,deg):  # deg counter-clockwise, keep 512 canvas with margin
 out={
  'axe': Image.fromarray(cv2.cvtColor(rgba(T+'axe.png'),cv2.COLOR_BGRA2RGBA)).transpose(Image.FLIP_LEFT_RIGHT),
  'chainsaw': Image.fromarray(cv2.cvtColor(rgba(T+'chainsaw.png'),cv2.COLOR_BGRA2RGBA)).transpose(Image.FLIP_LEFT_RIGHT),
- 'trowel': rot(rgba(T+'trowel.png'),-90),
  'watering-can': rot(nocan,-45),
  'watering-can-pour': pour,
 }

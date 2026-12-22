@@ -105,9 +105,11 @@ function loop() { if (filt.idle) tickAll(beatNow()); else trees.forEach((t) => t
 requestAnimationFrame(loop)
 
 // ---------- tabs + sfx ----------
+let palMounted = false
 document.querySelectorAll('nav button[data-tab]').forEach((b) => b.onclick = () => {
   document.querySelectorAll('nav button[data-tab], .tab').forEach((x) => x.classList.remove('on'))
   b.classList.add('on'); document.getElementById(b.dataset.tab).classList.add('on'); play('ui.click')
+  if (b.dataset.tab === 'palette' && !palMounted) { palMounted = true; import('./palette.js').then((m) => m.mountPalette(document.getElementById('palette'))) }
 })
 const list = document.getElementById('sfxlist')
 for (const [ev, s] of Object.entries(sfx)) {

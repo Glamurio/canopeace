@@ -18,6 +18,6 @@ Faces are anchored by eye midpoint and eye span (`faces[]`). The 6 expressions i
 `assets/willow.webp` (your weeping willow) and `assets/sprout_1662728.png` (the Mystery Sprout) run through the same pipeline. `assets/mine/` (sprout, sapling) is postponed.
 
 Cut by design: `tree_1662743`, `tree_1662737`, `tree_1662726`, `tree_2880702` (plus its 3 season variants), the second cypress and both yews. Their source PNGs stay in `assets/`; `pipeline.sh` just drops them.
-## Provenance note
+## Credits
 
-The file names (`tree_1662766.png` and so on) follow Flaticon's download naming (`<keyword>_<icon id>.png`), and the style matches Freepik's "lineal color" kawaii family on Flaticon. If these were re-sold from Flaticon, the itch.io seller's licence can't grant more rights than they had. That matters for a commercial release, less for a free hobby project. Before selling the game, either confirm the icons on Flaticon by ID and license them there (Premium covers use without attribution), or replace them with your own or generated art. Not legal advice.
+Art credits are handled separately.

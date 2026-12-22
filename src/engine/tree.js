@@ -6,7 +6,7 @@ import { grooveFrame } from './beat.js'
 export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead']
 const FACE = { w: 260, h: 140, ox: 130, oy: 70, span: 125 }
 // unhappy faces sit a bit higher on these sprites (source pixels)
-const EXPR_SHIFT = { sprout_1662728: { sad: -14, dizzy: -14, dead: -14 } }
+const EXPR_SHIFT = {}
 
 const svgText = {}
 export async function loadFaces() {

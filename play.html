@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet" />
   </head>
   <body class="play">
-    <div id="game">
+    <div id="game" class="menu">
       <div id="sky"><div id="stars"></div><div id="sun"></div><div id="moon"></div></div>
       <div id="backdrop"></div>
       <div id="world"></div>
@@ -17,35 +17,56 @@
       <div id="flash"></div>
       <div id="fx"></div>
       <header id="hud">
-        <div class="stack">
-          <div class="pill" id="sap"><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
-          <div class="pill small" id="wood"><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
-          <div class="pill small" id="leaves"><img src="/art/icons/leaves.png" alt="Leaves" /><span>0</span></div>
-        </div>
-        <div id="shopwrap">
-          <div id="biomes"></div>
-          <div id="shop"></div>
-        </div>
-        <div class="stack right">
-          <div class="row">
-            <div class="pill" id="clock"></div>
-            <button id="menubtn" title="Options (Esc)"><img src="/art/icons/tree-house_8229606.png" alt="Options" /></button>
+        <div class="res">
+          <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Starts at 100 every run."><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
+          <div class="minis">
+            <div class="pill small" id="wood" data-tip="Wood. Kept between runs, spent in the unlock menu."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
+            <div class="pill small" id="leaves" data-tip="Leaves. Pay for leaf mulch." hidden><img src="/art/icons/leaves.png" alt="Leaves" /><span>0</span></div>
+            <div class="pill small" id="cones" data-tip="Pine cones. Dropped by conifers." hidden><img src="/art/icons/pinecone.png" alt="Pine cones" /><span>0</span></div>
           </div>
-          <button id="lexbtn" title="Lexicon"><img src="/art/icons/trees_6418637.png" alt="" /><span>0/0</span></button>
+        </div>
+        <div id="shop"></div>
+        <div class="right">
+          <div class="pill" id="clock"></div>
+          <button id="lexbtn" class="hbtn" data-tip="Lexicon. Every species you have found."><img src="/art/icons/trees_6418637.png" alt="" /><span>0/0</span></button>
+          <button id="glossbtn" class="hbtn text" data-tip="Glossary. What faces, statuses, weather and tags mean.">Glossary</button>
+          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="/art/icons/tree-house_8229606.png" alt="Options" /></button>
         </div>
       </header>
       <div id="tools"></div>
       <div id="lexicon" class="modal hidden"></div>
+      <div id="glossary" class="modal hidden"></div>
       <div id="codex" class="modal hidden"></div>
       <div id="menu" class="modal hidden"></div>
-      <div id="title" class="modal">
-        <div class="card">
+
+      <div id="mainmenu" class="screen">
+        <div class="panel mm">
           <h1>Insanigrove</h1>
-          <p>Buy a Mystery Seed and it drops into the garden. Water it once and it starts to grow. After its first growth step the sprout turns into a tree, and which species it becomes depends on luck and on where it stands, just like in a real forest.</p>
-          <p>Tools sit on the keys 1 to 5. Hold the watering can down and sweep over your trees. The axe takes three chops and prunes mistletoe, the trowel moves young trees and pulls weeds, the chainsaw fells in one go once unlocked, and leaf mulch keeps the soil moist. Move the cursor over sap, wood and leaves on the ground to collect them.</p>
-          <button id="start">Click to start</button>
+          <div id="mmtrees"></div>
+          <div class="mmbtns">
+            <button id="mmplay" class="big">Play</button>
+            <button id="mmunlocks">Unlocks <span class="woodtag"><img src="/art/icons/wood.png" alt="" /><b id="mmwood">0</b></span></button>
+            <button id="mmlex">Lexicon</button>
+            <button id="mmgloss">Glossary</button>
+            <button id="mmopts">Options</button>
+          </div>
         </div>
       </div>
+      <div id="biomesel" class="screen hidden">
+        <div class="panel wide">
+          <div class="lexhead"><h2>Choose a biome</h2><button class="back">Back</button></div>
+          <p class="lead">Every run starts with 100 sap and an empty plot. The trees you discover stay in your lexicon.</p>
+          <div id="biomegrid"></div>
+        </div>
+      </div>
+      <div id="unlocks" class="screen hidden">
+        <div class="panel wide">
+          <div class="lexhead"><h2>Unlocks</h2><span class="woodtag big"><img src="/art/icons/wood.png" alt="" /><b id="ulwood">0</b></span><button class="back">Back</button></div>
+          <p class="lead">Wood from felled trees is kept between runs. Spend it here on new biomes and better tools.</p>
+          <div id="unlockgrid"></div>
+        </div>
+      </div>
+      <div id="tip" hidden></div>
     </div>
     <script type="module" src="/src/play.js"></script>
   </body>

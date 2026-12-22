@@ -3,11 +3,9 @@
   "file": "sfx/pop-brust-08.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 08.ogg",
   "note": "Generic button press",
-  "vol": 0.45
+  "vol": 1
  },
  "ui.hover": {
-  "file": "sfx/pop-brust-09.ogg",
-  "source": "POPS - BURSTS - (26)/POP Brust 09.ogg",
   "note": "Very quiet (~0.25 vol) on hover",
   "vol": 0.2
  },
@@ -15,19 +13,19 @@
   "file": "sfx/pop-brust-04.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 04.ogg",
   "note": "Shop tray slides up",
-  "vol": 0.75
+  "vol": 1
  },
  "ui.panelClose": {
   "file": "sfx/pop-brust-03.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 03.ogg",
   "note": "Shop tray slides down",
-  "vol": 0.75
+  "vol": 1
  },
  "ui.buy": {
   "file": "sfx/pop-brust-01.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 01.ogg",
   "note": "Purchase confirmed",
-  "vol": 0.95
+  "vol": 1
  },
  "ui.denied": {
   "file": "sfx/pop-brust-06.ogg",
@@ -36,8 +34,8 @@
   "vol": 1
  },
  "ui.unlock": {
-  "file": "sfx/pop-sucker-01.ogg",
-  "source": "POPS - BURSTS - (26)/POP Sucker 01.ogg",
+  "file": "sfx/pop-brust-08.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 08.ogg",
   "note": "New species unlocked",
   "vol": 1
  },
@@ -60,16 +58,16 @@
   "vol": 1
  },
  "drop.spawn": {
-  "file": "sfx/pop-brust-02.ogg",
-  "source": "POPS - BURSTS - (26)/POP Brust 02.ogg",
+  "file": "sfx/pop-brust-08.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 08.ogg",
   "note": "Currency pops off a tree",
-  "vol": 1
+  "vol": 0.3
  },
  "drop.collectSap": {
   "file": "sfx/success-pickup-collect-beep-short-07.ogg",
   "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Beep Short 07.ogg",
   "note": "Randomise pitch +/-8%",
-  "vol": 0.4
+  "vol": 0.75
  },
  "drop.collectCoin": {
   "note": "Resin coin",
@@ -91,9 +89,11 @@
   "file": "sfx/water-splash-short-02.ogg",
   "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Splash Short 02.ogg",
   "note": "Watering can",
-  "vol": 1
+  "vol": 0.25
  },
  "tree.drink": {
+  "file": "sfx/water-bubbles-up-01.ogg",
+  "source": "WATER - BUBBLES - SPLASHES - (16)/WATER Bubbles Up 01.ogg",
   "note": "Soil absorbs water",
   "vol": 1
  },
@@ -113,7 +113,7 @@
   "file": "sfx/vocal-cute-call-attention-02.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Attention 02.ogg",
   "note": "Needs water",
-  "vol": 1
+  "vol": 0.2
  },
  "tree.hurt": {
   "file": "sfx/vocal-cute-distress-pain-short-04.ogg",
@@ -125,7 +125,7 @@
   "file": "sfx/success-tune-happy-sticks-downwards-02.ogg",
   "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Downwards 02.ogg",
   "note": "Face -> x_x",
-  "vol": 0.85
+  "vol": 0.3
  },
  "tree.creak": {
   "file": "sfx/squeak-creaking-01.ogg",
@@ -167,23 +167,17 @@
   "file": "sfx/vocal-cute-call-excited-yeha-02.ogg",
   "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Excited YeHa 02.ogg",
   "note": "Critter helper joins",
-  "vol": 1
+  "vol": 0.3
  },
  "meta.canopyFull": {
-  "file": "sfx/success-tune-win-complete-happy-flute-01.ogg",
-  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete Happy Flute 01.ogg",
   "note": "Canopy meter full",
   "vol": 1
  },
  "meta.biomeShift": {
-  "file": "sfx/success-chime-mystery-magic-mana-swell-02.ogg",
-  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Mystery Magic Mana Swell 02.ogg",
   "note": "Prestige / new plot",
   "vol": 1
  },
  "meta.milestone": {
-  "file": "sfx/success-cheers-win-claps-cute-vocal-chime-01.ogg",
-  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS CHEERS Win Claps Cute Vocal Chime 01.ogg",
   "note": "Species index milestone",
   "vol": 1
  },
@@ -197,17 +191,17 @@
   "file": "sfx/pop-brust-09.ogg",
   "source": "POPS - BURSTS - (26)/POP Brust 09.ogg",
   "note": "Switch watering can / axe",
-  "vol": 0.45
+  "vol": 1
  },
  "tool.chop": {
   "file": "sfx/swipe-whoosh-06.ogg",
   "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 06.ogg",
   "note": "Axe hits a tree",
-  "vol": 0.7
+  "vol": 1
  },
  "tree.fell": {
-  "file": "sfx/destruction-break-impact-wood-01.ogg",
-  "source": "EXPLOSIONS - DESTRUCTION - (80)/DESTRUCTION Break Impact Wood 01.ogg",
+  "file": "sfx/impact-thump-thud-02.ogg",
+  "source": "IMPACTS - HITS - (50)/IMPACT Thump Thud 02.ogg",
   "note": "Tree falls",
   "vol": 1
  },
@@ -224,105 +218,117 @@
   "vol": 1
  },
  "discover.new": {
-  "file": "sfx/success-tune-win-complete-happy-flute-01.ogg",
-  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete Happy Flute 01.ogg",
+  "file": "sfx/success-tune-win-complete-happy-flute-02.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete Happy Flute 02.ogg",
   "note": "New species discovered",
-  "vol": 0.9
+  "vol": 1
  },
  "lexicon.open": {
-  "file": "sfx/swipe-slider-zip-movement-07.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 07.ogg",
+  "file": "sfx/pop-brust-04.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 04.ogg",
   "note": "Lexicon opens",
-  "vol": 1
+  "vol": 0.65
  },
  "lexicon.close": {
-  "file": "sfx/swipe-slider-zip-movement-08.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement 08.ogg",
+  "file": "sfx/pop-brust-03.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 03.ogg",
   "note": "Lexicon closes",
-  "vol": 1
+  "vol": 0.6
  },
  "tool.chainsaw": {
   "file": "sfx/mech-servo-motor-rev-02.ogg",
   "source": "MECHS - MACHINES - SERVOS - (103)/MECH Servo Motor Rev 02.ogg",
   "note": "Chainsaw fells a tree",
-  "vol": 0.65
+  "vol": 0.2
  },
  "tool.trowel": {
   "file": "sfx/impact-digging-shovel-metal-clang-03.ogg",
   "source": "IMPACTS - HITS - (50)/IMPACT Digging Shovel Metal Clang 03.ogg",
   "note": "Trowel digs a young tree up",
-  "vol": 0.8
+  "vol": 0.4
  },
  "tool.unlock": {
-  "file": "sfx/success-pickup-collect-beep-short-02.ogg",
-  "source": "SUCCESS - PICKUPS - (109)/SUCCESS PICKUP Collect Beep Short 02.ogg",
+  "file": "sfx/pop-brust-08.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 08.ogg",
   "note": "A tool is unlocked",
   "vol": 0.75
  },
  "carry.cancel": {
-  "file": "sfx/swipe-whoosh-02.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 02.ogg",
   "note": "Put the carried seed or tree back",
-  "vol": 1
+  "vol": 0.05
  },
  "drop.collectWood": {
   "file": "sfx/footsteps-a-single-step-01.ogg",
   "source": "FOOTSTEPS - WALKING - RUNNING - (93)/FOOTSTEPS (A) Single Step 01.ogg",
   "note": "Wood flies to the counter",
+  "vol": 0.7
+ },
+ "clover.lucky": {
+  "file": "sfx/success-tune-win-complete-02.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Win Complete 02.ogg",
+  "note": "",
+  "vol": 0.3
+ },
+ "mistletoe.prune": {
+  "file": "sfx/pop-sucker-02.ogg",
+  "source": "POPS - BURSTS - (26)/POP Sucker 02.ogg",
+  "note": "",
   "vol": 0.75
  },
  "morph.start": {
-  "file": "sfx/success-chime-mystery-magic-mana-swell-04.ogg",
-  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Mystery Magic Mana Swell 04.ogg",
-  "note": "a sprout starts turning into its tree",
-  "vol": 0.7
- },
- "weed.spawn": {
-  "file": "sfx/swipe-slider-zip-movement-silly-02.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Slider Zip Movement Silly 02.ogg",
-  "note": "a weed pops up",
-  "vol": 0.35
- },
- "weed.pull": {
-  "file": "sfx/shaker-pieces-drop-scatter-01.ogg",
-  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Drop Scatter 01.ogg",
-  "note": "trowel pulls a weed",
-  "vol": 0.8
- },
- "clover.lucky": {
-  "file": "sfx/success-chime-bells-sparkle-tune-03.ogg",
-  "source": "SUCCESS - CHIMES - (55)/SUCCESS CHIME Bells Sparkle Tune 03.ogg",
-  "note": "four-leaf clover picked",
-  "vol": 0.8
- },
- "mistletoe.prune": {
-  "file": "sfx/swipe-snip-sissors-cut-01.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Snip Sissors Cut 01.ogg",
-  "note": "axe prunes mistletoe off a branch",
-  "vol": 0.8
- },
- "weather.change": {
-  "file": "sfx/swipe-whoosh-03.ogg",
-  "source": "SWIPES - SLASHES - WHOOSHES - (58)/SWIPE Whoosh 03.ogg",
-  "note": "the weather turns",
-  "vol": 0.4
- },
- "weather.lightning": {
-  "file": "sfx/electric-shock-arc-02.ogg",
-  "source": "ELECTRIC - ZAPS - SHOCKS - (21)/ELECTRIC Shock Arc 02.ogg",
-  "note": "lightning hits a tree",
-  "vol": 0.7
+  "note": "",
+  "vol": 1
  },
  "tree.mulch": {
-  "file": "sfx/shaker-pieces-shuffle-01.ogg",
-  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Shuffle 01.ogg",
-  "note": "leaf mulch spread at a tree base",
-  "vol": 0.8
+  "file": "sfx/footsteps-walk-single-step-crunch-wood-08.ogg",
+  "source": "FOOTSTEPS - WALKING - RUNNING - (93)/FOOTSTEPS Walk Single Step Crunch Wood 08.ogg",
+  "note": "",
+  "vol": 0.15
+ },
+ "weather.change": {
+  "note": "",
+  "vol": 1
+ },
+ "weather.lightning": {
+  "file": "sfx/explosion-bang-digital-08.ogg",
+  "source": "EXPLOSIONS - DESTRUCTION - (80)/EXPLOSION Bang Digital 08.ogg",
+  "note": "",
+  "vol": 0.6
+ },
+ "weed.pull": {
+  "file": "sfx/pop-sucker-03.ogg",
+  "source": "POPS - BURSTS - (26)/POP Sucker 03.ogg",
+  "note": "",
+  "vol": 0.85
+ },
+ "weed.spawn": {
+  "file": "sfx/pop-brust-11.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 11.ogg",
+  "note": "",
+  "vol": 0.7
  },
  "drop.collectLeaves": {
   "file": "sfx/shaker-pieces-shuffle-02.ogg",
   "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Shuffle 02.ogg",
   "note": "leaves collected",
   "vol": 0.55
+ },
+ "drop.collectCone": {
+  "file": "sfx/shaker-pieces-drop-roll-02.ogg",
+  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Drop Roll 02.ogg",
+  "note": "pine cone collected",
+  "vol": 0.6
+ },
+ "tool.glove": {
+  "file": "sfx/pop-brust-05.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 05.ogg",
+  "note": "glove plucks a weed or mistletoe",
+  "vol": 0.7
+ },
+ "meta.unlock": {
+  "file": "sfx/success-tune-happy-sticks-upwards-01.ogg",
+  "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Upwards 01.ogg",
+  "note": "something bought in the unlock menu",
+  "vol": 0.8
  }
 }
