@@ -48,6 +48,7 @@ export default function sfxEditor() {
             const incoming = JSON.parse(body), out = {}
             fs.mkdirSync(outDir, { recursive: true })
             for (const [ev, v] of Object.entries(incoming)) {
+              if (!v.source && v.file) { out[ev] = { file: v.file, note: v.note ?? '', vol: v.vol ?? 1 }; continue }   // made for the game, not from the library
               if (!v.source) { out[ev] = { note: v.note ?? '', vol: v.vol ?? 1 }; continue }
               const src = path.resolve(lib, v.source)
               const name = slug(path.basename(v.source).replace(/\.[^.]+$/, '')) + path.extname(v.source).toLowerCase()

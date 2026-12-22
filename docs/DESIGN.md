@@ -297,3 +297,12 @@ Apple, Crabapple, Lemon, Orange, Peach, Cherry, Olive, Walnut, Chestnut, Mango, 
 - **Header:** 200 px tall, never scrolls. Cards use one row while there is room, then compact rows.
 - **Palette tab:** sprites are cut into flat colour regions, remapped, traced to SVG and saved into the game. Results live in `public/art/norm`, vectors in `assets/svg`, settings in `src/data/normalized.json`. Files in `assets` and `public/art/idle` stay untouched, and deleting an entry restores the original.
 - **Pets:** see PETS.md (proposal).
+
+---
+
+## Round 8 (implemented)
+- **Friends:** see FRIENDS.md.
+- **Tips:** one short sentence the first time something matters (`src/tips.js`). Each shows once ever. Options has Show tips again.
+- **Sprites** are drawn at their exact screen size (`src/engine/raster.js`), so the browser never has to shrink them.
+- **The tool cursor** is drawn by the game so it can bop.
+- **Analysis and open decisions:** see ANALYSIS.md.

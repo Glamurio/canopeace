@@ -26,13 +26,15 @@
         <div class="right">
           <div class="pill" id="clock"></div>
           <div class="hstack">
-          <button id="lexbtn" class="hbtn" data-tip="Lexicon. Every species you have found."><img src="/art/icons/trees_6418637.png" alt="" /><span>0/0</span></button>
+          <button id="lexbtn" class="hbtn" data-tip="Lexicon. Every species you have found."><img src="/art/icons/tree-house_8229606.png" alt="" /><span>0/0</span></button>
           <button id="glossbtn" class="hbtn text" data-tip="Glossary. What faces, statuses, weather and tags mean.">Glossary</button>
-          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="/art/icons/tree-house_8229606.png" alt="" /><span>Options</span></button>
+          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="/art/icons/settings.png" alt="" /><span>Options</span></button>
           </div>
         </div>
       </header>
       <div id="tools"></div>
+      <div id="friends" hidden></div>
+      <div id="hint" hidden></div>
       <div id="lexicon" class="modal hidden"></div>
       <div id="glossary" class="modal hidden"></div>
       <div id="codex" class="modal hidden"></div>
@@ -66,6 +68,7 @@
           <div id="unlockgrid"></div>
         </div>
       </div>
+      <div id="cursor" hidden><img alt="" /></div>
       <div id="tip" hidden></div>
     </div>
     <script type="module" src="/src/play.js"></script>

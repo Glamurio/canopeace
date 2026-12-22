@@ -128,8 +128,6 @@ button:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink) !impo
 .lexcard .hint { font-size: 11px; opacity: .75; line-height: 1.2; margin-top: 2px; }
 
 /* --- round 5 --- */
-#game { cursor: var(--cursor, auto); }
-#game.pouring, #game.pouring * { cursor: var(--cursor-pour) !important; }
 #weather { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
 #game[data-weather="storm"] #night { background: #1d2340; opacity: .28 !important; }
 #game[data-weather="sun"] #weather { background: rgba(255, 180, 80, .10); }
@@ -258,3 +256,38 @@ body[data-beat] img[data-bop][data-base] { transform-origin: 50% 100%; }
 .runtag { display: inline-flex; align-items: center; gap: 6px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; padding: 0 10px 0 4px; font-size: 18px; }
 .runtag img { width: 34px; height: 34px; }
 .mmbtns [hidden] { display: none !important; }
+
+/* --- round 8 --- */
+#game { cursor: auto; } #game.tooling { cursor: none; }
+#cursor { position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; } #cursor[hidden] { display: none; } #cursor img { display: block; }
+/* everything marked data-bop squashes on the beat: around its middle, or onto its base if it stands on the ground */
+body[data-beat="1"] [data-bop="0"], body[data-beat="0"] [data-bop="1"] { transform: scaleY(.94); transform-origin: 50% 50%; }
+body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
+/* discovery window */
+.modal .card { align-self: center; max-height: 90vh; overflow-y: auto; }
+.newline { text-align: center; font-size: 30px; font-weight: 700; background: #ffd56b; border-bottom: 5px solid var(--ink); margin: -18px -24px 14px; padding: 8px 20px 9px; }
+/* glossary tags sit above their text */
+.gtags .grow { grid-template-columns: 1fr; gap: 4px; align-content: start; }
+.gtags .grow > .tag { grid-column: auto; font-size: 15px; padding: 1px 9px; }
+.gtags { gap: 14px 20px; }
+/* friends */
+.friend { position: absolute; left: 0; top: 0; pointer-events: none; }
+.friend img { width: 100%; height: 100%; display: block; }
+.friend.sing { animation: sing .16s steps(2) 14; }
+@keyframes sing { 0% { margin-left: -3px } 50% { margin-left: 3px } 100% { margin-left: -3px } }
+#friends { position: absolute; right: 16px; top: calc(var(--hud, 200px) + 16px); z-index: 5; display: flex; flex-direction: column; align-items: center; gap: 15px; }
+#friends[hidden], #hint[hidden] { display: none; }
+#friends .fhead { background: var(--bark); color: #fff; font-weight: 700; font-size: 17px; line-height: 1.1; text-align: center; border: 4px solid var(--ink); border-radius: 14px; padding: 4px 10px 5px; box-shadow: 0 4px 0 var(--ink); margin-bottom: -5px; }
+#friends .fhead b { display: block; font-size: 15px; color: #ffe27a; }
+#friends button { position: relative; width: 74px; height: 74px; padding: 3px 5px 10px; border: 5px solid var(--ink); border-radius: 20px; background: var(--paper); box-shadow: 0 6px 0 var(--ink); cursor: pointer; font: inherit; }
+#friends button > img { width: 100%; height: 100%; object-fit: contain; display: block; }
+#friends button.poor > img { opacity: .5; }
+#friends button.here { background: var(--leaf); cursor: default; }
+#friends .pr { position: absolute; left: 50%; bottom: -13px; translate: -50% 0; display: inline-flex; align-items: center; gap: 1px; background: var(--bark); color: #fff; font-weight: 700; font-size: 14px; border: 3px solid var(--ink); border-radius: 10px; padding: 0 7px 0 2px; white-space: nowrap; }
+#friends .here .pr { padding: 0 8px; background: #3f7d3a; } #friends .pr img { width: 17px; height: 17px; }
+#game.menu #friends, #game.menu #hint { display: none; }
+@media (max-height: 800px) { #friends { gap: 12px; } #friends button { width: 62px; height: 62px; border-radius: 17px; } }
+/* tips */
+#hint { position: absolute; left: 50%; top: calc(var(--hud, 200px) + 16px); translate: -50% 0; z-index: 6; display: flex; align-items: center; gap: 12px; max-width: min(640px, 60vw); background: var(--paper); border: 5px solid var(--ink); border-radius: 20px; box-shadow: 0 6px 0 var(--ink); padding: 8px 20px 8px 10px; font-size: 20px; font-weight: 700; line-height: 1.2; cursor: pointer; }
+#hint img { width: 54px; height: 54px; object-fit: contain; flex: none; }
+#lexbtn img { width: 36px; height: 36px; }

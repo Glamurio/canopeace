@@ -40,10 +40,10 @@
   "vol": 1
  },
  "plant.seedDrop": {
-  "file": "sfx/shaker-pieces-drop-scatter-02.ogg",
-  "source": "SHAKERS - SHUFFLES - ROLLS - (24)/SHAKER Pieces Drop Scatter 02.ogg",
+  "file": "sfx/pop-brust-02.ogg",
+  "source": "POPS - BURSTS - (26)/POP Brust 02.ogg",
   "note": "Seed lands in the soil (right after buying) or a plant is put down",
-  "vol": 0.25
+  "vol": 0.8
  },
  "plant.stageUp": {
   "file": "sfx/pop-brust-07.ogg",
@@ -330,5 +330,34 @@
   "source": "SUCCESS - TUNES - CHEERS - (64)/SUCCESS TUNE Happy Sticks Upwards 01.ogg",
   "note": "something bought in the unlock menu",
   "vol": 0.8
+ },
+ "friend.arrive": {
+  "file": "sfx/vocal-cute-call-excited-yeha-02.ogg",
+  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Call Excited YeHa 02.ogg",
+  "note": "A friend moves in",
+  "vol": 0.3
+ },
+ "friend.leave": {
+  "file": "sfx/vocal-cute-pop-01.ogg",
+  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Pop 01.ogg",
+  "note": "A friend leaves because its tree was felled",
+  "vol": 0.4
+ },
+ "friend.worm": {
+  "file": "sfx/splat-short-03.ogg",
+  "source": "SPLATS - SQUELCHES - (36)/SPLAT Short 03.ogg",
+  "note": "Wormy loosens the soil of a plant",
+  "vol": 0.2
+ },
+ "friend.sing": {
+  "file": "sfx/cicada-song.ogg",
+  "note": "Cady sings (made for the game, the library has no cicada)",
+  "vol": 0.35
+ },
+ "tip.show": {
+  "file": "sfx/vocal-cute-pop-02.ogg",
+  "source": "VOCAL CUTE - CHARACTERS - (113)/VOCAL CUTE Pop 02.ogg",
+  "note": "A first time tip slides in",
+  "vol": 0.3
  }
 }

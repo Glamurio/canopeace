@@ -1,4 +1,4 @@
-# Pets: proposal
+# Pets: first proposal (replaced by FRIENDS.md)
 
 One pet for each useful Insaniquarium role, picked for what the real animal does for trees. **Match** says how honest the link is. Not built yet.
 

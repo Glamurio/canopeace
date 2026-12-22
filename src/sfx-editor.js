@@ -41,14 +41,15 @@ function renderEvents() {
     const g = ev.split('.')[0]
     if (g !== group) { group = g; box.insertAdjacentHTML('beforeend', `<div class="group">${g}</div>`) }
     const v = map[ev], row = document.createElement('div')
-    row.className = 'ev' + (ev === sel ? ' sel' : '') + (v.source ? '' : ' unmapped')
-    row.innerHTML = `<button class="pl" title="play">Play</button><div><div class="name">${ev}${used.includes(ev) ? '' : ' <small title="not played anywhere in the code yet">(unused)</small>'}</div><div class="snd">${label(v.source)}</div><div class="note">${v.note ?? ''}</div></div>
+    row.className = 'ev' + (ev === sel ? ' sel' : '') + (v.source || v.file ? '' : ' unmapped')
+    row.innerHTML = `<button class="pl" title="play">Play</button><div><div class="name">${ev}${used.includes(ev) ? '' : ' <small title="not played anywhere in the code yet">(unused)</small>'}</div><div class="snd">${v.file && !v.source ? 'Made for the game' : label(v.source)}</div><div class="note">${v.note ?? ''}</div></div>
       <input type="range" min="0" max="1.5" step="0.05" value="${v.vol ?? 1}" title="volume"><button class="x" title="clear">Clear</button>`
     row.onclick = (e) => { if (e.target.closest('button, input')) return; sel = ev; renderEvents(); renderLib() }
-    row.querySelector('.pl').onclick = () => v.source && preview(libUrl(v.source), v.vol ?? 1)
+    const url = () => (v.source ? libUrl(v.source) : v.file ? '/' + v.file : null)
+    row.querySelector('.pl').onclick = () => url() && preview(url(), v.vol ?? 1)
     const vol = row.querySelector('input')
     vol.oninput = () => { v.vol = +vol.value; setDirty(true) }
-    vol.onchange = () => v.source && preview(libUrl(v.source), v.vol)
+    vol.onchange = () => url() && preview(url(), v.vol)
     row.querySelector('.x').onclick = () => { delete v.source; delete v.file; setDirty(true); renderEvents() }
     row.ondblclick = () => { const n = prompt('Note for ' + ev, v.note ?? ''); if (n !== null) { v.note = n; setDirty(true); renderEvents() } }
     box.append(row)

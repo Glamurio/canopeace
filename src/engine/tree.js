@@ -2,6 +2,7 @@
 // Geometry is in percentages of the idle frame, so the element can be any size.
 import { seasonSheet } from './seasons.js'
 import { grooveFrame } from './beat.js'
+import { loadSheet, paintFrame, watchPixels, unwatchPixels } from './raster.js'
 import normalized from '../data/normalized.json'
 
 /** sprite sheet of an entry; the normalised one if it was saved from the Palette tab */
@@ -22,10 +23,11 @@ export const STATUS_ICON = { thirsty: '/art/icons/water.png', cold: '/art/icons/
 
 // ---- alpha masks for pixel-accurate picking (frame A, 1/4 resolution) ----
 const masks = new Map()
-export function alphaMask(entry) {
-  if (masks.has(entry.id)) return masks.get(entry.id)
+export function alphaMask(entry, winter = false) {
+  const key = entry.id + (winter ? '|w' : '')
+  if (masks.has(key)) return masks.get(key)
   const m = { ready: false }
-  masks.set(entry.id, m)
+  masks.set(key, m)
   const img = new Image()
   img.onload = () => {
     const N = entry.idle.frame, S = 4, w = Math.ceil(N / S)
@@ -35,25 +37,26 @@ export function alphaMask(entry) {
     const d = ctx.getImageData(0, 0, w, w).data
     m.w = w; m.a = new Uint8Array(w * w); for (let i = 0; i < w * w; i++) m.a[i] = d[i * 4 + 3]; m.ready = true
   }
-  img.src = sheetUrl(entry.id)
+  img.src = sheetUrl(entry.id, winter)
   return m
 }
 /** u,v in 0..1 of the sprite frame → is there paint? */
-export function hitAlpha(entry, u, v) {
-  const m = alphaMask(entry); if (!m.ready) return u > 0.25 && u < 0.75 && v > 0.2 && v < 0.98
+export function hitAlpha(entry, u, v, winter = false) {
+  const m = alphaMask(entry, winter); if (!m.ready) return u > 0.25 && u < 0.75 && v > 0.2 && v < 0.98
   const x = Math.floor(u * m.w), y = Math.floor(v * m.w)
   return x >= 0 && y >= 0 && x < m.w && y < m.w && m.a[y * m.w + x] > 40
 }
 
 /**
- * The one layout rule for every sprite: an EVEN, whole-pixel width at a whole-pixel position.
+ * The one layout rule for every sprite: an EVEN, whole width at a whole position, counted in real screen pixels
+ * (so it also holds when Windows or the browser is zoomed to 125 percent).
  * Both idle frames then land on exactly the same pixel grid, so the bop is purely vertical.
  * (A CSS scale() leaves fractional widths, and the two frames resample differently: that is the sideways wobble.)
  */
 export function placeSprite(t, { width, left, top }) {
-  const w = Math.max(2, Math.round(width / 2) * 2)
+  const r = devicePixelRatio || 1, w = Math.max(2, Math.round(width * r / 2) * 2) / r
   const s = t.el.style
-  s.width = w + 'px'; s.left = Math.round(left) + 'px'; s.top = Math.round(top) + 'px'
+  s.width = w + 'px'; s.left = Math.round(left * r) / r + 'px'; s.top = Math.round(top * r) / r + 'px'
   return w
 }
 
@@ -69,7 +72,7 @@ export function fitToBox(t, box, { fill = 0.9, maxScale = 1.6 } = {}) {
     const BW = box.clientWidth, BH = box.clientHeight
     if (!BW || !BH) return
     const k = Math.min((BW * fill) / (b[2] - b[0]), (BH * fill) / (b[3] - b[1]), (BW * maxScale) / N)
-    const w = Math.max(2, Math.round((N * k) / 2) * 2), kk = w / N
+    const w = placeSprite(t, { width: N * k, left: 0, top: 0 }), kk = w / N
     placeSprite(t, { width: w, left: BW / 2 - ((b[0] + b[2]) / 2 + pad) * kk, top: BH * 0.96 - (b[3] + pad) * kk })
   }
   box._fit = fit; fitObserver.observe(box); fit()
@@ -85,6 +88,10 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
   const yAt = (y, k) => (k ? baseY - (baseY - y) * (1 - sq) : y)          // where a point sits in frame k
   const el = document.createElement('div'); el.className = 'sprite' + (silhouette ? ' silhouette' : '')
   const body = document.createElement('div'); body.className = 'body'
+  const frames = [0, 1].map(() => body.appendChild(document.createElement('canvas')))
+  let sheet = null, px = 0
+  const paint = () => { if (sheet && px > 0) frames.forEach((c, k) => paintFrame(c, sheet, k, px)) }
+  watchPixels(body, (v) => { if (v !== px) { px = v; paint() } })
   el.append(body)
 
   // faces (re-anchored for leafless winter art)
@@ -148,7 +155,10 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       const e = t.expr; t.expr = null; t.setExpr(e ?? 'neutral'); placeMist()
     }
     const url = w ? sheetUrl(entry.id, true) : await seasonSheet(sheetUrl(entry.id), s, entry.leaf)
-    if (t.season === s) body.style.backgroundImage = `url(${url})`
+    if (t.season !== s || t.url === url) return
+    t.url = url
+    const got = await loadSheet(url)
+    if (t.url === url) { sheet = got; paint() }
   }
   t.setFrame = (k) => {
     if (k === t.frame) return; t.frame = k
@@ -164,7 +174,7 @@ export function makeTree(entry, { expr = 'neutral', season = 'summer', phase = 0
       if (z !== t.zzFrame) { t.zzFrame = z; const i = status.querySelector('.sleep'); if (i) i.src = ZZ[z] }
     }
   }
-  t.destroy = () => { live.delete(t); el.remove() }
+  t.destroy = () => { unwatchPixels(body); live.delete(t); el.remove() }
   t.setSeason(season); t.setExpr(expr); t.setFrame(0)
   live.add(t)
   return t
