@@ -16,18 +16,20 @@ const EXPR_SFX = { happy: 'tree.happy', blush: 'tree.blush', sad: 'tree.thirsty'
 const ROLE_ORDER = ['entity', 'shrub', 'weed', 'wanted', 'wanted-shrub', 'seedling', 'sapling', 'unassigned', 'event-icon', 'state', 'enemy', 'decor', 'season-icon', 'weather-icon', 'status-icon', 'biome-icon', 'ui-icon']
 
 // ---------- filter bar ----------
-const filt = { biomes: new Set(), role: 'entity', season: 'summer', night: false, idle: true, orig: false, q: '' }
+const filt = { biomes: new Set(), role: 'plants', season: 'summer', night: false, idle: true, orig: false, q: '' }
+// trees and shrubs together are 'plants', so nothing that grows is hidden by default
+const roleOk = (e) => filt.role === 'all' || (filt.role === 'plants' ? e.role === 'entity' || e.role === 'shrub' : e.role === filt.role)
 const biomeBar = document.getElementById('biomefilter')
 for (const b of [...BIOME_IDS, 'other']) {
-  const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && (filt.role === 'all' || e.role === filt.role)).length
+  const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && roleOk(e)).length
   const btn = document.createElement('button'); btn.dataset.b = b
   btn.innerHTML = b === 'other' ? 'Other' : `<img src="/art/icons/${BIOMES[b].icon}.png" alt="">${BIOMES[b].label}`
   btn.onclick = () => { filt.biomes.has(b) ? filt.biomes.delete(b) : filt.biomes.add(b); btn.classList.toggle('on'); apply(); play('ui.click') }
   biomeBar.append(btn)
 }
 const roleSel = document.getElementById('role')
-roleSel.append(new Option('all roles', 'all'))
-ROLE_ORDER.forEach((r) => roleSel.append(new Option(r, r)))
+roleSel.append(new Option('all plants', 'plants'), new Option('everything', 'all'))
+ROLE_ORDER.forEach((r) => roleSel.append(new Option({ entity: 'trees only', shrub: 'shrubs only' }[r] ?? r, r)))
 roleSel.value = filt.role
 roleSel.onchange = () => { filt.role = roleSel.value; apply() }
 const seasonSel = document.getElementById('season')
@@ -84,7 +86,7 @@ function apply() {
   for (const c of grid.children) {
     const e = c._e
     const okB = !filt.biomes.size || filt.biomes.has(BIOMES[e.biome] ? e.biome : 'other')
-    const okR = filt.role === 'all' || e.role === filt.role
+    const okR = roleOk(e)
     const okQ = !filt.q || (e.name + ' ' + e.sci + ' ' + e.id).toLowerCase().includes(filt.q)
     const okC = !filt.cert || (e.certainty != null && e.certainty <= filt.cert)
     c.style.display = okB && okR && okQ && okC ? '' : 'none'
@@ -93,7 +95,7 @@ function apply() {
   document.getElementById('count').textContent = `${shown} shown`
   for (const btn of biomeBar.children) {
     const b = btn.dataset.b
-    const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && (filt.role === 'all' || e.role === filt.role)).length
+    const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && roleOk(e)).length
     btn.dataset.n = n
   }
 }
