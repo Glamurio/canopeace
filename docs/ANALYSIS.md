@@ -1,5 +1,7 @@
 # Game analysis (round 8)
 
+**Since then (round 9):** temperature is removed, every biome has a sap goal that pays wood, plagues threaten the garden, and succulents need half the water. The numbers below describe the game before that.
+
 How it was measured: a bot played the real game code for 24 minutes per run (8 days, one full year), two runs in each of the 8 biomes. The careful bot does one chore per second, the careless one does one every 6 seconds. Both pick up every drop, plant up to 14 trees, clear weeds, and never fell living trees. It is a rough guide, not a playtest with people.
 
 ## Temperature

@@ -19,7 +19,7 @@ Numbers live in `src/pests.js`. Sprites come from `assets/pests` through `tools/
 
 ## Bot results (18 minutes, not a playtest with people)
 - The first two or three plagues cost 0 trees. From the fourth on, a careful bot with the glove loses 1 to 7 trees a time, a sloppy one up to a whole garden.
-- Goals took 8 to 13 minutes in every biome tried except the Desert, which was not finished after 18 minutes with the glove alone.
+- Goals took 8 to 13 minutes in Temperate, Orchard, Tropical, Alpine and Swamp. Savannah and Zen Garden were not tried. The Desert missed its old goal of 9,000 (5,400 sap after 15 minutes), so the goal is now 6,000. That new number was not re-run.
 
 ## More pests, easiest art first
 | Pest | How it could play | Art |
@@ -39,7 +39,7 @@ Numbers live in `src/pests.js`. Sprites come from `assets/pests` through `tools/
 | Idea | What it does | Real thing |
 |---|---|---|
 | Duck pond | ducks snap up pests nearby | ducks were proposed against the 2020 locust outbreak |
-| Nesting box | a great tit picks off one pest every second | done in orchards |
+| Nesting box | a great tit picks off one pest every second | general knowledge |
 | Frog log | a frog catches pests in reach with its tongue | general knowledge |
 | Sticky band | wrapped around a trunk, stops the next 10 crawlers | general knowledge |
 | Net | covers one tree, locusts cannot land | netting gives some protection |

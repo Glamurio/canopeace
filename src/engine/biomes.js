@@ -18,7 +18,7 @@ export const ROUTE = [
   { id: 'tropical', goal: 6000, place: 'Indonesia' },
   { id: 'zen', goal: 7000, place: 'Japan' },
   { id: 'alpine', goal: 8000, place: 'Rocky Mountains' },
-  { id: 'desert', goal: 9000, place: 'Sonoran Desert' },
+  { id: 'desert', goal: 6000, place: 'Sonoran Desert' },
   { id: 'swamp', goal: 10000, place: 'Everglades' },
 ]
 export const NO_SEASONS = ['desert', 'savannah', 'tropical']

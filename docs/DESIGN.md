@@ -312,7 +312,7 @@ Apple, Crabapple, Lemon, Orange, Peach, Cherry, Olive, Walnut, Chestnut, Mango, 
 ## Round 9 (implemented)
 - **Plagues:** see PLAGUES.md.
 - **Goal:** collect a set amount of sap in one run. Spending it does not set you back. Finishing a place opens the next stop on the world map and pays wood.
-- **Route:** Temperate (Central Europe) 3,000, Orchard (Spain) 4,000, Savannah (East Africa) 5,000, Tropical (Indonesia) 6,000, Zen Garden (Japan) 7,000, Alpine (Rocky Mountains) 8,000, Desert (Sonora) 9,000, Swamp (Everglades) 10,000.
+- **Route:** Temperate (Central Europe) 3,000, Orchard (Spain) 4,000, Savannah (East Africa) 5,000, Tropical (Indonesia) 6,000, Zen Garden (Japan) 7,000, Alpine (Rocky Mountains) 8,000, Desert (Sonora) 6,000 (sap comes slower there), Swamp (Everglades) 10,000.
 - **Temperature is gone.** Heat dries the soil 1.8 times as fast. Succulents need half the water. Sandstorms only hurt plants that are not next to a grown tree and not mulched. In the Alpine biome snow piles up on trees, breaks a branch if ignored, and waters the roots when shaken off with the glove.
 - **Music:** one song per biome, menu and plague, set in the sound editor (`src/data/music.json`). Songs come from `/music` and are copied to `public/music` when Vite starts.
 - **Friends:** Butters makes grown trees drop double sap for 45 seconds. Arachne guards her tree.
