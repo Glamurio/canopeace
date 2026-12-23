@@ -29,7 +29,7 @@ Average trees lost per plague, no friends, glove only. The bot sees everything a
 | 10 trees, third plague, near perfect | 0 | 0 | 0 | 0 | 0 | 0 |
 | 16 trees, sixth plague, good player | 5.5 | 3.3 | 4 | 4.5 | 1.3 | 2.5 |
 
-With the spray gun the same bot lost nothing.
+With the spray gun the same bot lost nothing. The aphid column is from before they were slowed down in round 14, they are milder now.
 
 ## More pests, by biome (ideas)
 | Biome | Pest | How it could play |
