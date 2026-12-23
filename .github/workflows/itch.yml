@@ -2,7 +2,7 @@
 # Release with: npm version patch && git push --follow-tags
 # Needs, in the repository settings under Secrets and variables > Actions:
 #   Secrets   > BUTLER_API_KEY  an itch.io API key (itch.io > Settings > API keys)
-#   Variables > ITCH_GAME       the page to push to, as user/game (for example glamurio/canopals)
+#   Variables > ITCH_GAME       the page to push to, as user/game (for example glamurio/canopeace)
 name: Release to itch.io
 
 on:

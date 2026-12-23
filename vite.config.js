@@ -9,7 +9,7 @@ import artSaver from './tools/art-plugin.js'
 function gameOnly() {
   let root
   return {
-    name: 'canopals-game-only', apply: 'build',
+    name: 'canopeace-game-only', apply: 'build',
     configResolved(c) { root = c.root },
     closeBundle() {
       const dist = join(root, 'dist'), art = join(dist, 'art'); if (!fs.existsSync(join(dist, 'play.html'))) return

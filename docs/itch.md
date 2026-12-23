@@ -4,20 +4,20 @@ Works like DeadNet. There are two ways, use whichever you like.
 
 ## One-time setup
 
-1. On itch.io, create the game page and set **Kind of project** to HTML. This guide assumes `glamurio.itch.io/canopals`. If the address is different, change `itch.target` in `package.json`.
+1. On itch.io, create the game page and set **Kind of project** to HTML. This guide assumes `glamurio.itch.io/canopeace`. If the address is different, change `itch.target` in `package.json`.
 2. Get an API key at itch.io > Settings > API keys.
 
 **For releases through GitHub**
 
 3. Create a repository on GitHub and push this folder to it.
    ```
-   git remote add origin https://github.com/Glamurio/canopals.git
+   git remote add origin https://github.com/Glamurio/canopeace.git
    git push -u origin main
    ```
    In a public repository anyone can download the art, songs and sounds. Private is the safer choice until you have read those licences.
 4. In the repository, open Settings > Secrets and variables > Actions.
    - Secrets: `BUTLER_API_KEY`, your API key.
-   - Variables: `ITCH_GAME`, the page as user/game, for example `glamurio/canopals`.
+   - Variables: `ITCH_GAME`, the page as user/game, for example `glamurio/canopeace`.
 
 **For releases from your PC**
 

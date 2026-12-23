@@ -1,5 +1,5 @@
 {
-  "name": "canopals",
+  "name": "canopeace",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -13,6 +13,6 @@
     "vite": "^8.4.4"
   },
   "itch": {
-    "target": "glamurio/canopals:html5"
+    "target": "glamurio/canopeace:html5"
   }
 }

@@ -1,4 +1,4 @@
-# Canopals
+# Canopeace
 
 An Insaniquarium-style tree game for the browser, built with plain Vite and vanilla JS.
 
@@ -9,7 +9,7 @@ npm run dev      # opens the playable mock (play.html); the asset lab is at /
 
 - **Play mock** (`play.html`): buy Mystery Seeds; what sprouts depends on chance and real ecology. The Lexicon shows silhouettes until a species is discovered, and discovered trees can be bred. Also: step growth, watering can and axe (wood), pixel-accurate picking, neighbours bopping in opposite phases on the beat, day and night, 8 biomes, and a menu with music and sound sliders (Esc).
 - **Asset lab** (`index.html`): every sprite at its in-game size with its ID certainty, filterable by biome, role and night. The "wanted" role lists the real trees that still need art.
-- **Sound editor** (`sfx.html`, dev server only): search all 2000 sounds, preview them, and assign them to game events with a per-event volume. Saving writes `src/data/sfx.json` and copies the chosen files into `public/sfx/`. It expects the SFX collection next to this folder (`../2000_Game_SFX_Collection`); otherwise set `CANOPALS_SFX` to the OGG folder.
+- **Sound editor** (`sfx.html`, dev server only): search all 2000 sounds, preview them, and assign them to game events with a per-event volume. Saving writes `src/data/sfx.json` and copies the chosen files into `public/sfx/`. It expects the SFX collection next to this folder (`../2000_Game_SFX_Collection`); otherwise set `CANOPEACE_SFX` to the OGG folder.
 
 ## Layout
 

@@ -1,4 +1,4 @@
-# Canopals: design notes (draft 3)
+# Canopeace: design notes (draft 3)
 
 **Pitch:** a cosy Insaniquarium-style garden where every crisis is a real problem trees face, and every fix is the real-world fix, made simple. Each event ends with a one-line lesson card.
 
@@ -371,7 +371,7 @@ This replaces what older rounds say about seasons, winter art, backgrounds and l
 ---
 
 ## Round 14 (implemented)
-- **Name:** Canopals, for now. Saves from before the new name are carried over once, when the game starts.
+- **Name:** Canopals at first, replaced by Canopeace in round 16.
 - **File names:** every plant file and id is the plant's name (`english-oak`, `red-maple`). `src/data/renamed.json` maps the old ids, and the game uses it to read old saves.
 - **One plant list:** `src/data/catalog.json` is edited by hand. `ASSETS.md` has the steps for a new plant.
 - **Pictures:** all plant sources are 512 x 512 and carry no metadata.
@@ -398,3 +398,9 @@ This replaces what older rounds say about seasons, winter art, backgrounds and l
 - **Header:** the boxes for sap and wood keep their size, long numbers get a smaller font.
 - **Screen sizes:** checked at 1920 x 1080, 1366 x 650, 1280 x 720, 1024 x 768, 2560 x 1440, 844 x 390, 768 x 1024 and 390 x 844. `measure()` in `play.js` sets three lengths: `Z` for the garden, `UI` for header and tools, `PZ` for windows. Tall screens get a header with two rows.
 - **Release:** `docs/itch.md`. The build holds the game only, without asset lab and sound editor.
+
+---
+
+## Round 16 (implemented)
+- **Name:** Canopeace. Saves made under the older names move over once, when the game starts. The project folder keeps its old name.
+- **Music:** Zanzibar in the Savannah and Sauropod Spotting in the Tropics, both by Kevin MacLeod. They replace Arid Foothills and Space Jazz, which stay in your `music` folder.

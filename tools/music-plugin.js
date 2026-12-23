@@ -16,7 +16,7 @@ export default function musicEditor() {
     }
   }
   return {
-    name: 'canopals-music',
+    name: 'canopeace-music',
     configResolved(c) { root = c.root; dir = path.join(root, 'music'); file = path.join(root, 'src', 'data', 'music.json'); sync(read()) },
     configureServer(server) {
       server.middlewares.use('/__music', async (req, res) => {

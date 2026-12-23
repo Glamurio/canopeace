@@ -2,12 +2,16 @@ import sfxDefault from '../data/sfx.json'
 import musicMap from '../data/music.json'
 import { attachMusic } from './beat.js'
 
-try {                                                        // saves from when the game was called Insanigrove
-  for (const k of Object.keys(localStorage)) if (k.startsWith('insanigrove.')) { const n = 'canopals.' + k.slice(12); if (localStorage.getItem(n) === null) localStorage.setItem(n, localStorage.getItem(k)); localStorage.removeItem(k) }
+try {                                                        // saves from the older names of the game move over once, the newest name first
+  for (const old of ['canopals.', 'insanigrove.']) for (const k of Object.keys(localStorage)) if (k.startsWith(old)) {
+    const n = 'canopeace.' + k.slice(old.length)
+    if (localStorage.getItem(n) === null) localStorage.setItem(n, localStorage.getItem(k))
+    localStorage.removeItem(k)
+  }
 } catch { /* storage unavailable */ }
 const store = {
-  get(k, d) { try { const v = localStorage.getItem('canopals.' + k); return v === null ? d : JSON.parse(v) } catch { return d } },
-  set(k, v) { try { localStorage.setItem('canopals.' + k, JSON.stringify(v)) } catch { /* storage unavailable */ } },
+  get(k, d) { try { const v = localStorage.getItem('canopeace.' + k); return v === null ? d : JSON.parse(v) } catch { return d } },
+  set(k, v) { try { localStorage.setItem('canopeace.' + k, JSON.stringify(v)) } catch { /* storage unavailable */ } },
 }
 export const settings = {
   music: store.get('music', 0.5),
@@ -71,7 +75,7 @@ let sfx = sfxDefault
 export function setSfxMap(m) { sfx = m; for (const k in pool) delete pool[k] }
 const pool = {}, lastAt = {}
 // in development the sound editor lists every sound the game plays, live, so any sound can be found by ear
-const log = import.meta.env.DEV && 'BroadcastChannel' in window ? new BroadcastChannel('canopals.sfx') : null
+const log = import.meta.env.DEV && 'BroadcastChannel' in window ? new BroadcastChannel('canopeace.sfx') : null
 /** gap = shortest time in ms between two of the same sound (for swarms) */
 export function play(event, vol = 1, gap = 0) {
   const s = sfx[event]; if (!s?.file || settings.sound <= 0) return

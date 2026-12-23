@@ -16,13 +16,13 @@
    "note": "Mediterranean"
   },
   "biome.savannah": {
-   "track": "Arid Foothills.mp3",
-   "vol": 1,
+   "track": "Zanzibar.mp3",
+   "vol": 0.85,
    "note": "Savannah"
   },
   "biome.tropical": {
-   "track": "Space Jazz.mp3",
-   "vol": 1,
+   "track": "Sauropod Spotting.mp3",
+   "vol": 0.85,
    "note": "Tropical"
   },
   "biome.zen": {
@@ -251,6 +251,22 @@
    "file": "music/reformat.mp3",
    "bpm": 140,
    "offset": 0.061,
+   "start": 0
+  },
+  "Zanzibar.mp3": {
+   "title": "Zanzibar",
+   "artist": "Kevin MacLeod",
+   "file": "music/zanzibar.mp3",
+   "bpm": 105,
+   "offset": 0.309,
+   "start": 0
+  },
+  "Sauropod Spotting.mp3": {
+   "title": "Sauropod Spotting",
+   "artist": "Kevin MacLeod",
+   "file": "music/sauropod-spotting.mp3",
+   "bpm": 105,
+   "offset": 0.048,
    "start": 0
   }
  }

@@ -10,11 +10,11 @@ export default function sfxEditor() {
   let root, lib, mapFile, outDir
   const send = (res, code, body, type = 'application/json') => { res.statusCode = code; res.setHeader('Content-Type', type); res.end(typeof body === 'string' || Buffer.isBuffer(body) ? body : JSON.stringify(body)) }
   return {
-    name: 'canopals-sfx-editor',
+    name: 'canopeace-sfx-editor',
     apply: 'serve',
     configResolved(c) {
       root = c.root
-      lib = process.env.CANOPALS_SFX || path.resolve(root, '..', '2000_Game_SFX_Collection', '2000 Game Sound FX Collection (OGG)')
+      lib = process.env.CANOPEACE_SFX || path.resolve(root, '..', '2000_Game_SFX_Collection', '2000 Game Sound FX Collection (OGG)')
       mapFile = path.join(root, 'src', 'data', 'sfx.json'); outDir = path.join(root, 'public', 'sfx')
     },
     configureServer(server) {
