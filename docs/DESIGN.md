@@ -360,3 +360,10 @@ This replaces what older rounds say about seasons, winter art, backgrounds and l
 - **Backgrounds** are drawn by `src/engine/backdrop.js` as SVG at screen size. Mountains, houses, water and ground are drawn by the script, all plants are our own sprites without faces. A haze tints them, so only plants in the garden have black outlines. One landmark per place has a small face. Drawn after photos: Bieszczady, Alhama de Granada, Everglades, Picacho Peak, Ryoan-ji, Ergaki, Taman Negara. Kilimanjaro and Fuji are from memory.
 - **Tropical** is a Malayan rainforest with a tea-coloured river, and its stop on the map is Malaysia. The first version, a beach with a volcano island, is kept in the script as `beach` for a later coast biome.
 - **Decided:** the spray gun stays without a tank, friend picks stay one per grown tree, no resin.
+
+## Round 13 (implemented)
+- **New:** Camphor Bush and River Bushwillow (Savannah), Cinnamon and Rainbow Eucalyptus (Tropical).
+- **Renamed:** Southern Magnolia is Sweetbay Magnolia, Bitternut Hickory is Water Hickory.
+- **Art:** Frangipani is green, Thatching Grass has its face on the ground patch, Soaptree Yucca has a new drawing. No houses in the backgrounds.
+- **Suggested swaps** per biome are at the end of `SPECIES.md`.
+- **Name ideas**, checked 23 December 2026 against Steam search and the .com register, not against trademarks. Free on both: Canopeace, Canopals, Arbormony, Treequarium. Barkestra is not on Steam, but barkestra.com was registered in November 2025. Ruled out by the user: Treemble, Sap Happy, Rootine.

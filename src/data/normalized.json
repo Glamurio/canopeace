@@ -305,6 +305,15 @@
   "map": {},
   "rev": 1
  },
+ "camphorbush": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "candelabra": {
   "k": 16,
   "mode": "kmeans",
@@ -351,6 +360,15 @@
   "rev": 1
  },
  "christmas-tree_2387196": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "cinnamon": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -836,6 +854,15 @@
   "map": {},
   "rev": 1
  },
+ "rainbow_eucalyptus": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
  "raisinbush": {
   "k": 16,
   "mode": "kmeans",
@@ -846,6 +873,15 @@
   "rev": 1
  },
  "reforestation_6968217": {
+  "k": 16,
+  "mode": "kmeans",
+  "dE": 6,
+  "darkL": 38,
+  "snap": false,
+  "map": {},
+  "rev": 1
+ },
+ "riverbushwillow": {
   "k": 16,
   "mode": "kmeans",
   "dE": 6,
@@ -1203,7 +1239,7 @@
   "darkL": 38,
   "snap": false,
   "map": {},
-  "rev": 1
+  "rev": 2
  },
  "tree6": {
   "k": 16,
@@ -1302,6 +1338,6 @@
   "darkL": 38,
   "snap": false,
   "map": {},
-  "rev": 1
+  "rev": 2
  }
 }

@@ -83,18 +83,15 @@ export function backdropSVG(id, W, H) {
   const scenes = {
     forest() {
       const far = ridge(gy - 52 * s, 120, 1.3, '#a9d3cf', '#7fb3b4'), mid = ridge(gy - 26 * s, 74, 1.8, '#b5dd94', '#7fb26c'), near = ridge(gy - 2 * s, 40, 2.3, '#cdeb9f', '#8fbf6a')
-      const hx = W * 0.79, hy = mid.at(hx) + 16 * s
       return clouds(n(430), 0.27, 0.37, 130, 210) + far.svg + ((x) => face(x, far.at(x) + 30 * s, 48, '#6fa3a6', true))(crest(far, 0.2, 0.75))
         + haze('#a9d8cc', 0.72, stand(44, [['tree_1208508', 74], ['pine', 66], ['tree_4881633', 78], ['tree_7239884', 58]], mid.at, 14)) + mid.svg
-        + `<g ${line('#8c6a5c', 3)}><path d="M${f(hx - 30 * s)} ${f(hy)} v${f(-30 * s)} h${f(60 * s)} v${f(30 * s)}Z" fill="#fff3dc"/><path d="M${f(hx - 40 * s)} ${f(hy - 27 * s)} L${f(hx - 24 * s)} ${f(hy - 54 * s)} H${f(hx + 24 * s)} L${f(hx + 40 * s)} ${f(hy - 27 * s)}Z" fill="#e88f7a"/><path d="M${f(hx - 7 * s)} ${f(hy)} v${f(-17 * s)} h${f(14 * s)} v${f(17 * s)}Z" fill="#b98468"/></g>`
-        + haze('#c4e6b0', 0.59, stand(120, [['oak', 78], ['birch', 74], ['linden', 72], ['tree_2880298', 66], ['ashtree', 74]], mid.at, 20, (x) => Math.abs(x - hx) < 80 * s)) + near.svg + haze('#cdeaa8', 0.49, stand(230, [['tree_3195842', 58], ['bush_3974451', 34], ['bush_5892560', 36], ['tree_2036009', 66]], near.at, 16))
+        + haze('#c4e6b0', 0.59, stand(120, [['oak', 78], ['birch', 74], ['linden', 72], ['tree_2880298', 66], ['ashtree', 74]], mid.at, 20)) + near.svg + haze('#cdeaa8', 0.49, stand(230, [['tree_3195842', 58], ['bush_3974451', 34], ['bush_5892560', 36], ['tree_2036009', 66]], near.at, 16))
         + ground('#e3f0b4', '#c4e48f', '#83b25c') + patches('#d5e9a0') + scatter(210, tuft('#b2da7c', '#83b25c')) + scatter(260, flower(['#ffffff', '#ffc7d6', '#ffe48a', '#cbbcf2'], '#83b25c')) + scatter(520, stone('#d9d5c8', '#a39d90'))
     },
     orchard() {
       const far = ridge(gy - 66 * s, 104, 1.1, '#c3bfe2', '#9b95c4'), mid = ridge(gy - 24 * s, 92, 1.4, '#ecd08a', '#c49a56'), near = ridge(gy - 2 * s, 40, 2, '#f3dd9b', '#cfa65c')
-      const vx = W * 0.74, house = (x, w, h) => { const y = mid.at(x) + 18 * s; w *= s; h *= s; return `<g ${line('#a98468', 3)}><rect x="${f(x - w / 2)}" y="${f(y - h)}" width="${f(w)}" height="${f(h)}" fill="#fffaf0"/><path d="M${f(x - w / 2 - 5 * s)} ${f(y - h)} L${f(x)} ${f(y - h - 15 * s)} L${f(x + w / 2 + 5 * s)} ${f(y - h)}Z" fill="#e79a74"/></g><rect x="${f(x - 4 * s)}" y="${f(y - h * 0.62)}" width="${f(8 * s)}" height="${f(11 * s)}" rx="${f(3 * s)}" fill="#9fb8cf"/>` }
-      const groves = [0, 1, 2].map((q) => haze('#d3dab6', 0.64 - q * 0.04, row(66, (x) => Math.abs(x - vx) < 140 * s && q < 2 ? '' : plant(r() < 0.7 ? 'olive_7160078' : ['almond', 'orange', 'lemon'][Math.floor(r() * 3)], x + q * 20 * s, mid.at(x) + (26 + q * 22) * s, (32 + q * 7) * s)))).join('')
-      return clouds(n(620), 0.26, 0.34, 110, 170) + far.svg + ((x) => face(x, far.at(x) + 32 * s, 48, '#8d86b8'))(crest(far, 0.32, 0.61)) + mid.svg + house(vx - 84 * s, 38, 26) + house(vx + 78 * s, 40, 24) + house(vx - 42 * s, 42, 36) + house(vx + 38 * s, 44, 34) + house(vx, 34, 56)
+      const groves = [0, 1, 2].map((q) => haze('#d3dab6', 0.64 - q * 0.04, row(66, (x) => plant(r() < 0.7 ? 'olive_7160078' : ['almond', 'orange', 'lemon'][Math.floor(r() * 3)], x + q * 20 * s, mid.at(x) + (26 + q * 22) * s, (32 + q * 7) * s)))).join('')
+      return clouds(n(620), 0.26, 0.34, 110, 170) + far.svg + ((x) => face(x, far.at(x) + 32 * s, 48, '#8d86b8'))(crest(far, 0.32, 0.61)) + mid.svg
         + groves + haze('#cfdab4', 0.53, [0.13, 0.152, 0.47, 0.9, 0.922].map((q, i) => plant('cypress_7160172_a', W * q, mid.at(W * q) + 28 * s, (96 + (i % 3) * 16) * s)).join('') + plant('tree_3974447', W * 0.3, mid.at(W * 0.3) + 40 * s, 92 * s) + plant('tree_3974447', W * 0.6, mid.at(W * 0.6) + 44 * s, 82 * s)) + near.svg
         + ground('#f8e6b2', '#eccf80', '#c79c50') + patches('#f2dba0') + scatter(180, tuft('#e6c26a', '#c0954a')) + scatter(330, stone('#e9dcc6', '#bfa888')) + scatter(420, flower(['#c9b3f0', '#ff9a86'], '#b08d4a'))
     },

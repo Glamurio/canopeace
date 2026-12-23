@@ -357,3 +357,19 @@ NO_MISTLETOE|=(set(NEW12)-{'whitemangrove','aspen','butternuttree','ghostgum','k
 FRUIT.update({'papaya':'Papaya','pineappletree':'Pineapple','breadfruittree':'Breadfruit','butternuttree':'Butternut','raisinbush':'Raisin berry','Ficus_citrifolia':'Fig'})
 WANT={b:[w for w in l if w[0] not in ('Bald Cypress','Red Maple','Cattail','Agave','Quaking Aspen','Papaya','Kapok')] for b,l in WANT.items()}
 ALT={k:v for k,v in ALT.items() if v=='spring'}   # these wear their blossoms all year
+# ---- round 13 ----
+ren('tree5','Sweetbay Magnolia','Magnolia virginiana',native='Eastern United States',blurb='Also called swamp magnolia. Its white flowers smell of lemon. Settlers called it beaver tree, because they used its roots as bait for beavers.',size=0.85)
+ren('bitternut-hickory_7160227','Water Hickory','Carya aquatica',native='Southeastern United States',blurb='A hickory that does not mind when the river floods its feet. Its nuts are far too bitter for us, but ducks eat them.')
+rate('tree5',8,'your call'); rate('bitternut-hickory_7160227',8,'your call'); rate('hyparrhenia',9,'named by your file'); FACE_ADD.pop('tree5',None)
+NEW13={
+ 'camphorbush':('shrub','Camphor Bush','Tarchonanthus camphoratus','savannah',0.65,'evergreen','Africa and Arabia','Crush a leaf and it smells like cough drops. In fruit it looks covered in cotton balls, and birds line their nests with the fluff.','common','common',8,'your call',None),
+ 'riverbushwillow':(E,'River Bushwillow','Combretum erythrophyllum','savannah',0.9,'deciduous','Southern Africa','Its Latin name means red leaf. It lines the rivers and holds the banks together. Its seeds have four papery wings.','common','uncommon',8,'your call; the red leaves fit the name',None),
+ 'cinnamon':(E,'Cinnamon','Cinnamomum verum','tropical',0.8,'evergreen','Sri Lanka and India','The spice is the inner bark, which rolls itself into sticks as it dries. Young leaves are bright red and turn green later.','shade','uncommon',8,'your call; the young red leaves are true to life',None),
+ 'rainbow_eucalyptus':(E,'Rainbow Eucalyptus','Eucalyptus deglupta','tropical',1.2,'evergreen','Indonesia, New Guinea and the Philippines','Its bark peels off in strips. Fresh bark is bright green, then it slowly turns blue, purple, orange and red.','rare','legendary',10,'unmistakable',None),
+}
+for k,(role,name,sci,biome,size,leaf,native,blurb,eco,rar,cert,why,kind) in NEW13.items():
+  S[k]=(role,name,sci,biome,size,leaf,native,blurb); ECO[k]=eco; RARE_OVR[k]=rar; rate(k,cert,why)
+  if role=='shrub': SHRUB.add(k)
+NO_MISTLETOE|={'camphorbush','cinnamon'}
+ALT.pop('tree_7284239',None)      # frangipani is green
+WANT={b:[w for w in l if w[0]!='Rainbow Eucalyptus'] for b,l in WANT.items()}

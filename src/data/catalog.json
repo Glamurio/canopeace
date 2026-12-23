@@ -142,13 +142,13 @@
  {
   "id": "bitternut-hickory_7160227",
   "role": "entity",
-  "name": "Bitternut Hickory",
-  "sci": "Carya cordiformis",
+  "name": "Water Hickory",
+  "sci": "Carya aquatica",
   "biome": "swamp",
   "size": 1.0,
   "leaf": "deciduous",
-  "native": "Eastern North America",
-  "blurb": "Named for its nuts, which are so bitter that even squirrels usually leave them until last.",
+  "native": "Southeastern United States",
+  "blurb": "A hickory that does not mind when the river floods its feet. Its nuts are far too bitter for us, but ducks eat them.",
   "faces": [
    {
     "cx": 255.5,
@@ -187,11 +187,11 @@
    73.5
   ],
   "certainty": 8,
-  "certaintyWhy": "the original file names it; golden autumn crown fits hickory",
+  "certaintyWhy": "your call",
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 11,
+  "rank": 15,
   "perch": {
    "trunk": [
     259,
@@ -331,7 +331,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 8,
+  "rank": 9,
   "perch": {
    "trunk": [
     256,
@@ -735,7 +735,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 15,
+  "rank": 14,
   "perch": {
    "trunk": [
     256,
@@ -1853,7 +1853,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 2,
+  "rank": 3,
   "perch": {
    "trunk": [
     252,
@@ -1924,7 +1924,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 5,
+  "rank": 7,
   "perch": {
    "trunk": [
     248,
@@ -1995,7 +1995,7 @@
   "eco": "near:baobab_3974443",
   "rarity": "rare",
   "price": 600,
-  "rank": 11,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
@@ -2065,7 +2065,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 3,
+  "rank": 5,
   "perch": {
    "trunk": [
     292,
@@ -2135,7 +2135,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 9,
+  "rank": 11,
   "perch": {
    "trunk": [
     321,
@@ -3800,7 +3800,7 @@
   "eco": "rare",
   "rarity": "legendary",
   "price": 1000,
-  "rank": 15,
+  "rank": 16,
   "perch": {
    "trunk": [
     256,
@@ -3871,7 +3871,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 11,
+  "rank": 12,
   "perch": {
    "trunk": [
     256,
@@ -3937,7 +3937,7 @@
   "eco": "pioneer",
   "rarity": "common",
   "price": 100,
-  "rank": 9,
+  "rank": 10,
   "perch": {
    "trunk": [
     256,
@@ -4074,7 +4074,7 @@
   "rarity": "uncommon",
   "alt": "spring",
   "price": 300,
-  "rank": 8,
+  "rank": 9,
   "perch": {
    "trunk": [
     256,
@@ -4145,7 +4145,7 @@
   "rarity": "common",
   "alt": "spring",
   "price": 100,
-  "rank": 10,
+  "rank": 11,
   "perch": {
    "trunk": [
     256,
@@ -4215,7 +4215,7 @@
   "eco": "host",
   "rarity": "rare",
   "price": 600,
-  "rank": 12,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
@@ -4286,7 +4286,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 8,
+  "rank": 10,
   "perch": {
    "trunk": [
     256,
@@ -4355,7 +4355,6 @@
   "certaintyWhy": "5-petal flowers with yellow centres",
   "eco": "common",
   "rarity": "common",
-  "alt": "spring",
   "price": 100,
   "rank": 4,
   "perch": {
@@ -5048,7 +5047,7 @@
   "eco": "water",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 7,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
@@ -5118,7 +5117,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 14,
+  "rank": 13,
   "perch": {
    "trunk": [
     256,
@@ -5248,7 +5247,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 4,
+  "rank": 6,
   "perch": {
    "trunk": [
     256,
@@ -5811,7 +5810,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 13,
+  "rank": 12,
   "perch": {
    "trunk": [
     256,
@@ -6032,7 +6031,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 10,
+  "rank": 12,
   "perch": {
    "trunk": [
     256,
@@ -6102,7 +6101,7 @@
   "eco": "pioneer",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 6,
+  "rank": 8,
   "perch": {
    "trunk": [
     254,
@@ -6794,7 +6793,7 @@
   "eco": "shade",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 13,
+  "rank": 14,
   "perch": {
    "trunk": [
     256,
@@ -7010,18 +7009,18 @@
  {
   "id": "tree5",
   "role": "entity",
-  "name": "Southern Magnolia",
-  "sci": "Magnolia grandiflora",
+  "name": "Sweetbay Magnolia",
+  "sci": "Magnolia virginiana",
   "biome": "swamp",
-  "size": 0.95,
+  "size": 0.85,
   "leaf": "evergreen",
-  "native": "Southeastern United States",
-  "blurb": "Magnolias are older than bees. Their tough flowers were built for beetles to crawl around in.",
+  "native": "Eastern United States",
+  "blurb": "Also called swamp magnolia. Its white flowers smell of lemon. Settlers called it beaver tree, because they used its roots as bait for beavers.",
   "faces": [
    {
-    "cx": 259,
-    "cy": 415,
-    "eyeSpan": 78
+    "cx": 257,
+    "cy": 401,
+    "eyeSpan": 82
    }
   ],
   "idle": {
@@ -7029,8 +7028,8 @@
    "frame": 536,
    "faceOffsetB": [
     [
-     0,
-     2.7
+     0.0,
+     3.08
     ]
    ],
    "squash": 0.028
@@ -7054,16 +7053,16 @@
    138,
    132.3
   ],
-  "certainty": 4,
-  "certaintyWhy": "guess; big overlapping glossy leaves and bare side twigs",
+  "certainty": 8,
+  "certaintyWhy": "your call",
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 9,
+  "rank": 6,
   "perch": {
    "trunk": [
-    289,
-    318
+    290,
+    302
    ],
    "crown": [
     384,
@@ -7644,7 +7643,7 @@
   "eco": "bank",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 12,
+  "rank": 11,
   "perch": {
    "trunk": [
     256,
@@ -7710,7 +7709,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 6,
+  "rank": 7,
   "perch": {
    "trunk": [
     260,
@@ -8288,7 +8287,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7,
+  "rank": 9,
   "perch": {
    "trunk": [
     286,
@@ -8319,8 +8318,8 @@
   "faces": [
    {
     "cx": 256,
-    "cy": 337,
-    "eyeSpan": 84
+    "cy": 412,
+    "eyeSpan": 96
    }
   ],
   "idle": {
@@ -8329,7 +8328,7 @@
    "faceOffsetB": [
     [
      0.0,
-     3.56
+     1.46
     ]
    ],
    "squash": 0.028
@@ -8456,8 +8455,8 @@
   "faces": [
    {
     "cx": 256,
-    "cy": 392,
-    "eyeSpan": 66
+    "cy": 372,
+    "eyeSpan": 93
    }
   ],
   "idle": {
@@ -8466,18 +8465,18 @@
    "faceOffsetB": [
     [
      0.0,
-     3.33
+     3.89
     ]
    ],
    "squash": 0.028
   },
   "bbox": [
-   37,
+   11,
    0,
-   475,
+   501,
    512
   ],
-  "baseX": 257.0,
+  "baseX": 258.0,
   "src": "yuccatree",
   "dir": "trees",
   "art": true,
@@ -8490,16 +8489,16 @@
   "perch": {
    "trunk": [
     256,
-    298
+    264
    ],
    "crown": [
     390,
-    156
+    192
    ],
    "bark": [
-    190,
+    189,
     321,
-    233,
+    229,
     512
    ]
   }
@@ -8552,7 +8551,7 @@
   "eco": "alone",
   "rarity": "uncommon",
   "price": 300,
-  "rank": 16,
+  "rank": 18,
   "perch": {
    "trunk": [
     236,
@@ -8619,7 +8618,7 @@
   "eco": "common",
   "rarity": "common",
   "price": 100,
-  "rank": 7,
+  "rank": 8,
   "perch": {
    "trunk": [
     256,
@@ -8682,7 +8681,7 @@
   "rarity": "common",
   "kind": "Herb",
   "price": 100,
-  "rank": 6,
+  "rank": 7,
   "perch": {
    "trunk": [
     256,
@@ -8837,7 +8836,7 @@
   "eco": "host",
   "rarity": "rare",
   "price": 600,
-  "rank": 14,
+  "rank": 15,
   "perch": {
    "trunk": [
     256,
@@ -8852,6 +8851,244 @@
     329,
     299,
     510
+   ]
+  }
+ },
+ {
+  "id": "camphorbush",
+  "role": "shrub",
+  "name": "Camphor Bush",
+  "sci": "Tarchonanthus camphoratus",
+  "biome": "savannah",
+  "size": 0.65,
+  "leaf": "evergreen",
+  "native": "Africa and Arabia",
+  "blurb": "Crush a leaf and it smells like cough drops. In fruit it looks covered in cotton balls, and birds line their nests with the fluff.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 434,
+    "eyeSpan": 105
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     2.16
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "camphorbush",
+  "dir": "trees",
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "your call",
+  "eco": "common",
+  "rarity": "common",
+  "price": 100,
+  "rank": 2
+ },
+ {
+  "id": "riverbushwillow",
+  "role": "entity",
+  "name": "River Bushwillow",
+  "sci": "Combretum erythrophyllum",
+  "biome": "savannah",
+  "size": 0.9,
+  "leaf": "deciduous",
+  "native": "Southern Africa",
+  "blurb": "Its Latin name means red leaf. It lines the rivers and holds the banks together. Its seeds have four papery wings.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 91,
+    "eyeSpan": 120
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     11.76
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "riverbushwillow",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   87,
+   230,
+   73.7
+  ],
+  "certainty": 8,
+  "certaintyWhy": "your call; the red leaves fit the name",
+  "eco": "common",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 4,
+  "perch": {
+   "trunk": [
+    256,
+    358
+   ],
+   "crown": [
+    462,
+    228
+   ],
+   "bark": [
+    228,
+    283,
+    183,
+    512
+   ]
+  }
+ },
+ {
+  "id": "cinnamon",
+  "role": "entity",
+  "name": "Cinnamon",
+  "sci": "Cinnamomum verum",
+  "biome": "tropical",
+  "size": 0.8,
+  "leaf": "evergreen",
+  "native": "Sri Lanka and India",
+  "blurb": "The spice is the inner bark, which rolls itself into sticks as it dries. Young leaves are bright red and turn green later.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 446,
+    "eyeSpan": 62
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     1.82
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   24,
+   0,
+   489,
+   512
+  ],
+  "baseX": 256.0,
+  "src": "cinnamon",
+  "dir": "trees",
+  "art": true,
+  "certainty": 8,
+  "certaintyWhy": "your call; the young red leaves are true to life",
+  "eco": "shade",
+  "rarity": "uncommon",
+  "price": 300,
+  "rank": 6,
+  "perch": {
+   "trunk": [
+    256,
+    354
+   ],
+   "crown": [
+    384,
+    156
+   ],
+   "bark": [
+    206,
+    305,
+    102,
+    512
+   ]
+  }
+ },
+ {
+  "id": "rainbow_eucalyptus",
+  "role": "entity",
+  "name": "Rainbow Eucalyptus",
+  "sci": "Eucalyptus deglupta",
+  "biome": "tropical",
+  "size": 1.2,
+  "leaf": "evergreen",
+  "native": "Indonesia, New Guinea and the Philippines",
+  "blurb": "Its bark peels off in strips. Fresh bark is bright green, then it slowly turns blue, purple, orange and red.",
+  "faces": [
+   {
+    "cx": 256,
+    "cy": 128,
+    "eyeSpan": 128
+   }
+  ],
+  "idle": {
+   "pad": 12,
+   "frame": 536,
+   "faceOffsetB": [
+    [
+     0.0,
+     10.72
+    ]
+   ],
+   "squash": 0.028
+  },
+  "bbox": [
+   0,
+   0,
+   510,
+   512
+  ],
+  "baseX": 255.5,
+  "src": "rainbow_eucalyptus",
+  "dir": "trees",
+  "art": true,
+  "mist": [
+   400,
+   220,
+   61.9
+  ],
+  "certainty": 10,
+  "certaintyWhy": "unmistakable",
+  "eco": "rare",
+  "rarity": "legendary",
+  "price": 1000,
+  "rank": 17,
+  "perch": {
+   "trunk": [
+    242,
+    358
+   ],
+   "crown": [
+    426,
+    222
+   ],
+   "bark": [
+    240,
+    252,
+    245,
+    512
    ]
   }
  },
@@ -10862,14 +11099,6 @@
   "role": "wanted",
   "name": "Rubber Tree",
   "sci": "Hevea brasiliensis",
-  "biome": "tropical",
-  "art": false
- },
- {
-  "id": "want:rainbow-eucalyptus",
-  "role": "wanted",
-  "name": "Rainbow Eucalyptus",
-  "sci": "Eucalyptus deglupta",
   "biome": "tropical",
   "art": false
  },

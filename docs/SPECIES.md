@@ -66,11 +66,11 @@
 | Black Poplar | *Populus nigra* | uncommon | pioneer, always first | 5 | named poplar; the open crown fits black poplar better than the column of a Lombardy poplar | `poplar` |
 | Eastern Cottonwood | *Populus deltoides* | uncommon | pioneer, always first | 7 | white cotton tufts in the crown | `cottonwood` |
 | Honey Locust | *Gleditsia triacanthos* | uncommon | pioneer, always first | 8 | the original file names it | `honey-locust_7160090` |
-| Bitternut Hickory | *Carya cordiformis* | common | anywhere | 8 | the original file names it; golden autumn crown fits hickory | `bitternut-hickory_7160227` |
 | Cattail (shrub) | *Typha latifolia* | common | beside water | 10 | named by your file | `cattail` |
 | Red Maple | *Acer rubrum* | common | anywhere | 8 | your call | `tree_1662720` |
-| Southern Magnolia | *Magnolia grandiflora* | common | anywhere | 4 | guess; big overlapping glossy leaves and bare side twigs | `tree5` |
 | Sphagnum Moss (shrub) | *Sphagnum palustre* | common | anywhere | 8 | your call | `moss` |
+| Sweetbay Magnolia | *Magnolia virginiana* | common | anywhere | 8 | your call | `tree5` |
+| Water Hickory | *Carya aquatica* | common | anywhere | 8 | your call | `bitternut-hickory_7160227` |
 | Watercress (shrub) | *Nasturtium officinale* | common | beside water | 8 | your call | `watercress` |
 | White Mangrove | *Laguncularia racemosa* | common | anywhere | 9 | named by your file | `whitemangrove` |
 | Bald Cypress | *Taxodium distichum* | uncommon | in water | 9 | named by your file | `bald-cypress` |
@@ -100,7 +100,7 @@
 | Angel's Wings (shrub) | *Opuntia microdasys 'Albata'* | rare | next to Polka Dot Cactus | 9 | named by your file | `angelswings` |
 | Joseph's Coat Cactus (shrub) | *Opuntia monacantha* | rare | next to Prickly Pear | 8 | your call | `cactus3` |
 
-## Savannah (12)
+## Savannah (14)
 
 | Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
 |---|---|---|---|---|---|---|
@@ -111,8 +111,10 @@
 | Eucalyptus | *Eucalyptus camaldulensis* | uncommon | pioneer, always first | 8 | named eucalyptus; pale smooth trunk. The river red gum is my pick of species | `eucalyptus` |
 | Fever Tree | *Vachellia xanthophloea* | uncommon | pioneer, always first | 7 | yellow trunk; your suggestion, and the bark colour backs it up | `tree_1662746` |
 | Bottle Tree | *Brachychiton rupestris* | common | anywhere | 7 | file name + swollen trunk | `bottle_2424259` |
+| Camphor Bush (shrub) | *Tarchonanthus camphoratus* | common | anywhere | 8 | your call | `camphorbush` |
 | Ghost Gum | *Corymbia aparrerinja* | common | anywhere | 9 | named by your file; white trunk | `ghostgum` |
 | Sausage Tree | *Kigelia africana* | common | anywhere | 4 | hanging fruit on long stalks | `tree_9702660` |
+| River Bushwillow | *Combretum erythrophyllum* | uncommon | anywhere | 8 | your call; the red leaves fit the name | `riverbushwillow` |
 | Giant Baobab | *Adansonia grandidieri* | rare | next to Baobab | 4 | baobab for sure; species is a guess | `baobab_7160131` |
 | Baobab | *Adansonia digitata* | legendary | very rare | 9 | the original file names it | `baobab_3974443` |
 | Boab | *Adansonia gregorii* | legendary | very rare | 9 | the original file names it; bottle-fat trunk | `boab-tree_3519698` |
@@ -158,7 +160,7 @@
 | White Fir | *Abies concolor* | uncommon | under a big tree | 2 | was Scots Pine; pale blue tips are the only clue | `pine-tree_3632765` |
 | Blue Spruce | *Picea pungens* | legendary | very rare | 3 | snowy spruce; blue spruce is a pick | `christmas-tree_2387196` |
 
-## Tropical (17)
+## Tropical (19)
 
 | Plant | Latin | Rarity | Sprouts | Certainty | Why | File |
 |---|---|---|---|---|---|---|
@@ -174,17 +176,51 @@
 | Bromeliad (shrub) | *Guzmania lingulata* | uncommon | beside a host tree | 8 | named by your file; the species is my pick | `bromeliad` |
 | Cacao | *Theobroma cacao* | uncommon | under a big tree | 9 | pods growing from the trunk | `cacao` |
 | Chinese Banyan | *Ficus microcarpa* | uncommon | under a big tree | 5 | guess; wide layered crown with strands hanging down on both sides | `tree1` |
+| Cinnamon | *Cinnamomum verum* | uncommon | under a big tree | 8 | your call; the young red leaves are true to life | `cinnamon` |
 | Kapok | *Ceiba pentandra* | uncommon | lots of space | 9 | named by your file | `kapok` |
 | Plantain | *Musa × paradisiaca* | rare | next to Banana Plant | 8 | your call; green stem and big bunch fit | `tree_1662722` |
 | Shortleaf Fig | *Ficus citrifolia* | rare | beside a host tree | 9 | named by your file; hanging roots | `Ficus_citrifolia` |
 | Strangler Fig | *Ficus aurea* | rare | beside a host tree | 4 | hanging roots and a wrapped trunk | `tree_3195838` |
 | Banyan | *Ficus benghalensis* | legendary | very rare | 9 | the original file names it; hanging aerial roots | `banyan_7160245` |
+| Rainbow Eucalyptus | *Eucalyptus deglupta* | legendary | very rare | 10 | unmistakable | `rainbow_eucalyptus` |
 
-## Biome check (round 12)
-- **To Temperate:** Giant Sequoia (mountains of California), Nordmann Fir (Caucasus), Whitebeam (Central Europe). None of them grows in the far north.
-- **To Desert:** Western Juniper (dry high desert).
-- **To Mediterranean:** Mimosa (the one of the Riviera), Canary Island Date Palm.
-- **To Swamp:** Red Maple, was Sugar Maple.
-- **Borderline, left alone:** Douglas Fir, White Fir and Blue Spruce are cold mountain trees, not true taiga trees. Swiss Stone Pine is from the Alps, its close cousin is the Siberian Pine.
-- **Weed:** Tumbleweed, Desert and Savannah.
-- **Still without a low pioneer:** Zen Garden.
+## Outliers and suggested swaps (round 13, nothing changed yet)
+Same drawing, new name. Measured against the place on the map. From general knowledge, not looked up one by one.
+
+| Biome | Now | Problem | Swap | Drawing change |
+|---|---|---|---|---|
+| Temperate | Nordmann Fir | Caucasus | Silver Fir, *Abies alba* | none, it was an early Christmas tree |
+| Temperate | Butternut | North America | Norway Maple, *Acer platanoides* | none |
+| Temperate | Sassafras | North America | Field Maple, *Acer campestre* | none |
+| Mediterranean | Mimosa | Australia, though famous on the Riviera | Spanish Broom, *Spartium junceum* | none, yellow flowers fit |
+| Mediterranean | London Plane | garden hybrid | Oriental Plane, *Platanus orientalis* | none |
+| Savannah | Eucalyptus | Australia | Marula, *Sclerocarya birrea* | a few yellow fruits |
+| Savannah | Bottle Tree | Australia | Desert Rose, *Adenium obesum* | pink flowers |
+| Tropical | Kapok | America and West Africa | Tualang, *Koompassia excelsa* | none, Malaysia's giant that wild bees nest in |
+| Tropical | Jacaranda | South America | Queen's Flower, *Lagerstroemia speciosa* | none, purple flowers fit |
+| Tropical | Strangler Fig | Florida | Weeping Fig, *Ficus benjamina* | none |
+| Tropical | Shortleaf Fig | Florida and Caribbean | Council Tree, *Ficus altissima* | none |
+| Tropical | Bromeliad | America | Torch Ginger, *Etlingera elatior* | none, red torch fits |
+| Tropical | Chinese Banyan | same species, better name | Malayan Banyan, *Ficus microcarpa* | none |
+| Taiga | Blue Spruce | Rocky Mountains | Siberian Spruce, *Picea obovata* | none |
+| Taiga | Swiss Stone Pine | Alps | Siberian Pine, *Pinus sibirica* | none |
+| Taiga | Mountain Pine | Alps | Siberian Dwarf Pine, *Pinus pumila* | none |
+| Taiga | European Larch | Alps | Siberian Larch, *Larix sibirica* | none |
+| Taiga | Tamarack Larch | North America | Dahurian Larch, *Larix gmelinii* | none, the northernmost tree there is |
+| Taiga | Eastern White Pine | North America | Korean Pine, *Pinus koraiensis* | none |
+| Taiga | Snowberry | North America | Siberian Dogwood, *Cornus alba* | none, it has white berries |
+| Desert | Easter Lily Cactus | South America | Engelmann's Hedgehog, *Echinocereus engelmannii* | none, big pink flower fits |
+| Desert | Aloe Vera | Arabia | Desert Spoon, *Dasylirion wheeleri* | none |
+| Swamp | Weeping Willow | China | Coastal Plain Willow, *Salix caroliniana* | none, but the weeping shape is off |
+| Swamp | Honey Locust | drier ground | Water Locust, *Gleditsia aquatica* | none, its swamp cousin |
+| Swamp | Black Poplar | Europe | Water Tupelo, *Nyssa aquatica* | none |
+| Swamp | Watercress | Europe and Asia | Water Pennywort, *Hydrocotyle umbellata* | none, round leaf on a stalk |
+| Swamp | Money Tree | Central America | Pond Apple, *Annona glabra* | coins become yellow apples |
+
+**Outliers without an easy swap**
+- **Temperate:** Giant Sequoia (California).
+- **Savannah:** Ghost Gum and Boab (Australia), Giant Baobab (Madagascar). They fit if the biome means savannahs of the world.
+- **Tropical:** Cacao, Papaya, Pineapple and Frangipani come from America, but are grown all over Malaysia.
+- **Taiga:** Douglas Fir, White Fir, Subalpine Fir and Balsam Fir are North American. There are too many firs to rename them all.
+- **Desert:** Golden Tower and Joseph's Coat (South America), Joshua Tree (next desert over).
+- **Zen Garden:** no outliers. Ginkgo and Windmill Palm come from China but belong in Japanese gardens.
