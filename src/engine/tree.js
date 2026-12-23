@@ -67,13 +67,13 @@ export function placeSprite(t, { width, left, top }) {
  * standing on the box bottom. Re-fits whenever the box changes size, including when a hidden modal opens.
  */
 const fitObserver = new ResizeObserver((list) => { for (const r of list) r.target._fit?.() })
-export function fitToBox(t, box, { fill = 0.9, maxScale = 1.6 } = {}) {
+export function fitToBox(t, box, { fill = 0.9 } = {}) {
   t.el.classList.add('fitted')
   const e = t.entry, N = e.idle.frame, pad = e.idle.pad, b = e.bbox
   const fit = () => {
     const BW = box.clientWidth, BH = box.clientHeight
     if (!BW || !BH) return
-    const k = Math.min((BW * fill) / (b[2] - b[0]), (BH * fill) / (b[3] - b[1]), (BW * maxScale) / N)
+    const k = Math.min(BW, BH) * fill / Math.max(b[2] - b[0], b[3] - b[1])   // tall or wide, every plant fills the same square
     const w = placeSprite(t, { width: N * k, left: 0, top: 0 }), kk = w / N
     placeSprite(t, { width: w, left: BW / 2 - ((b[0] + b[2]) / 2 + pad) * kk, top: BH * 0.96 - (b[3] + pad) * kk })
   }

@@ -1,6 +1,6 @@
 // Tips: one short sentence with a picture, shown once ever, the first time something matters.
 const TIPS = {
-  seed: ['/art/icons/tree-house_8229606.png', 'Buy a Mystery Seed. It could become any tree.'],
+  seed: ['/art/icons/ladder-treehouse.png', 'Buy a Mystery Seed. It could become any tree.'],
   water: ['/art/tools/watering-can.png', 'Hold the watering can on your sprout. It only grows once it had a drink.'],
   sap: ['/art/ui/sap.png', 'Trees drop sap. Move over it to pick it up.'],
   thirsty: ['/art/icons/water.png', 'A water drop means thirsty. Give this plant some water.'],
@@ -13,7 +13,7 @@ const TIPS = {
   mistletoe: ['/art/weeds/mistletoe.png', 'Mistletoe steals from its tree. Pull it off with the glove.'],
   dead: ['/art/tools/axe.png', 'This plant died. Clear it with the glove to make room.'],
   wood: ['/art/icons/wood.png', 'Click your wood to build better tools for this run.'],
-  pioneer: ['/art/icons/tree-house_8229606.png', 'Pioneers always grow first. Once three plants stand, other trees can follow.'],
+  pioneer: ['/art/icons/ladder-treehouse.png', 'Pioneers always grow first. Once three plants stand, other trees can follow.'],
   mulch: ['/art/tools/mulch.png', 'The mulch tool is full. Use it on a tree to keep its soil wet.'],
   friend: ['/art/friends/goose.png', 'Right click a friend or a tree to read about it.'],
 }

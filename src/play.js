@@ -10,15 +10,17 @@ import { createFriends, FRIENDS, FRIEND_ENTRIES, newId } from './friends.js'
 import { createTips } from './tips.js'
 import { createPlagues, PESTS, PLAGUES } from './pests.js'
 import worldMap from './data/world.json'
+import renamed from './data/renamed.json'
 import hotspots from '../public/art/cursors/hotspots.json'
 
 await loadFaces()
 const $ = (s, r = document) => r.querySelector(s)
 const PEST_ENTRIES = PLAGUES.map((k) => ({ id: 'pest:' + k, role: 'pest', pest: PESTS[k], art: true, name: PESTS[k].name, sci: PESTS[k].sci, blurb: PESTS[k].blurb, img: `/art/bugs/${k}-icon.png` }))
 const byId = Object.fromEntries([...catalog, ...FRIEND_ENTRIES, ...PEST_ENTRIES].map((e) => [e.id, e]))
-const SPROUT = byId['sprout_1662728'], ROOTBALL = byId['reforestation_6968217']
+const SPROUT = byId['mystery-sprout'], ROOTBALL = byId['sapling']
 const plantable = (b) => catalog.filter((e) => (e.role === 'entity' || e.role === 'shrub') && e.biome === b && e.art)
 const WEEDS = catalog.filter((e) => e.role === 'weed')
+const plantId = (id) => (byId[id] ? id : renamed[id] ?? id)          // saves from before the plants got their real names
 const nameOf = (id) => byId[id]?.name ?? id
 
 // ---------------- rules ----------------
@@ -40,7 +42,8 @@ const WEED_STAGES = [0.28, 0.5, 0.75, 1.0], WEED_STEP = 5, MAX_WEEDS = 14
 const mulchCost = () => Math.max(1, 3 - friends.count('louse')), MULCH_SECONDS = DAY_SECONDS * 2
 const HUD_H = 200
 const SIDE = 175                                         // dead space on both sides, clear of the tool column
-const WEATHER_ICON = { sun: 'sun', rain: 'rain', storm: 'storm', snow: 'snow', sandstorm: 'sandstorm' }
+const WEATHER_ICON = { sun: 'heat', rain: 'rain', storm: 'storm', snow: 'snow', sandstorm: 'sandstorm' }
+const WEATHER_TIP = { sun: 'Soil dries almost twice as fast.', rain: 'Waters every plant.', storm: 'Rain, and lightning that can hit a tall tree.', snow: 'Piles up on the trees.', sandstorm: 'Wears down plants that stand in the open.' }
 const WEATHER_NAME = { clear: 'Clear', sun: 'Heat', rain: 'Rain', storm: 'Storm', snow: 'Snow', sandstorm: 'Sandstorm' }
 
 // ---------------- upgrades: bought with wood, for this run only ----------------
@@ -89,7 +92,7 @@ const TOOLS = () => [
 // ---------------- run state ----------------
 const state = {
   inRun: false, biome: 'forest', sap: START_SAP, leaves: 0, wood: 0, upgrades: new Set(), pool: new Set(), time: 0.1 * DAY_SECONDS, tool: 'watering-can',
-  timeMode: 'auto', discovered: new Set(store.get('discovered', []).map((id) => (id.startsWith('friend:') ? 'friend:' + newId(id.slice(7)) : id))),
+  timeMode: 'auto', discovered: new Set(store.get('discovered', []).map((id) => (id.startsWith('friend:') ? 'friend:' + newId(id.slice(7)) : plantId(id)))),
   garden: [], weeds: [], drops: [], falling: [], friends: [], ivyIn: 55, weather: { kind: 'clear', left: 30 }, weedIn: 30, mistIn: 80, lightningIn: 12, lucky: 0, earned: 0, won: false, plague: null, plagueIn: 40, plagues: 0, spraying: false,
   pauses: new Set(['mainmenu']), pouring: false, pools: [],
 }
@@ -732,7 +735,7 @@ function updateHud() {
   const goal = goalOf(state.biome), got = Math.min(goal, state.earned)
   $('#goal i').style.width = got / goal * 100 + '%'; $('#goal span').textContent = state.won ? 'Finished' : `${Math.floor(got).toLocaleString()} of ${goal.toLocaleString()}`
   const all = plantable(state.biome)
-  $('#lexbtn span').textContent = `${all.filter((e) => state.discovered.has(e.id)).length}/${all.length}`
+  $('#lexbtn').dataset.tip = `Lexicon. You have found ${all.filter((e) => state.discovered.has(e.id)).length} of ${all.length} species.`
   const mb = $('#tools [data-tool="mulch"]')
   if (mb) {
     const cost = mulchCost(), uses = Math.floor(state.leaves / cost), part = (state.leaves % cost) / cost
@@ -741,8 +744,8 @@ function updateHud() {
 }
 function updateClock() {
   const w = state.weather.kind
-  $('#clock').innerHTML = `<div><span>${isNight() ? 'Night' : 'Day'} ${dayNo()}</span></div>`
-    + `<div>${WEATHER_ICON[w] ? `<img src="/art/icons/${WEATHER_ICON[w]}.png" alt="" data-tip="${WEATHER_NAME[w]}">` : ''}<span class="temp">${WEATHER_NAME[w]}</span></div>`
+  $('#clock').textContent = `${isNight() ? 'Night' : 'Day'} ${dayNo()}`
+  $('#wx').innerHTML = WEATHER_ICON[w] ? `<img src="/art/icons/${WEATHER_ICON[w]}.png" alt="${WEATHER_NAME[w]}" data-tip="${WEATHER_NAME[w]}. ${WEATHER_TIP[w]}">` : ''
 }
 let shopTrees = []
 function card(entry, label, price, onBuy, phase, rarity) {
@@ -1008,7 +1011,7 @@ function openGlossary() {
     <h3>Status effects</h3><p class="lead">Shown at the top right of a plant.</p>
     <div class="ggrid">${row(img('/art/zz/zz2.svg'), 'Sleeping', 'Asleep at night when nothing is wrong. Sleep heals a damaged plant faster.')}${row(img(STATUS_ICON.thirsty), 'Thirsty', 'The soil is dry. Loses health fast. Water it.')}${row(img(STATUS_ICON.snow), 'Snowed under', 'Taiga only. Snow piles up on the branches and can snap one. Shake it off with the glove and it waters the roots.')}${row(img(STATUS_ICON.sand), 'Sandblasted', 'A sandstorm hits this plant. Grown trees next to it or mulch keep the sand out.')}${row(img('/art/weeds/mistletoe.png'), 'Mistletoe', 'Hangs in a grown tree and slowly drains it. Pull it off with the glove.')}${row(img('/art/weeds/ivy.png'), 'Ivy', 'Climbs up the bark. Big trees do not mind, but a young tree stops growing. Pull it off with the glove.')}</div>
     <h3>Weather</h3>
-    <div class="ggrid">${row(img('/art/icons/rain.png'), 'Rain', 'Waters every plant.')}${row(img('/art/icons/storm.png'), 'Storm', 'Rain plus lightning that can hit one of the tallest trees.')}${row(img('/art/icons/snow.png'), 'Snow', 'Taiga only. Piles up on the trees.')}${row(img('/art/icons/sun.png'), 'Heat', 'Dries the soil almost twice as fast. Water more often.')}${row(img('/art/icons/sandstorm.png'), 'Sandstorm', 'Desert only. Wears down plants that stand in the open. Grown trees and mulch keep it out.')}</div>
+    <div class="ggrid">${row(img('/art/icons/rain.png'), 'Rain', 'Waters every plant.')}${row(img('/art/icons/storm.png'), 'Storm', 'Rain plus lightning that can hit one of the tallest trees.')}${row(img('/art/icons/snow.png'), 'Snow', 'Taiga only. Piles up on the trees.')}${row(img('/art/icons/heat.png'), 'Heat', 'Dries the soil almost twice as fast. Water more often.')}${row(img('/art/icons/sandstorm.png'), 'Sandstorm', 'Desert only. Wears down plants that stand in the open. Grown trees and mulch keep it out.')}</div>
     <h3>Plagues</h3><p class="lead">The more trees you have, the bigger and the more often they come. Trees get scared and need nothing until it is over. Only the glove and the spray gun work. Most pests need three hits, slugs need six. Beat them all and the plague ends early.</p>
     <div class="ggrid">${PEST_ENTRIES.map((p) => row(img(p.img), p.name, p.pest.text)).join('')}</div>
     <h3>Friends</h3><p class="lead">Whenever a tree is fully grown, you pick one of three friends. The same friend can come more than once. More of them unlock as you play. Right click a friend or a tree to read about it.</p>
@@ -1056,7 +1059,7 @@ function openMenu() {
 function openCredits() {
   pause('glossary'); play('ui.panelOpen')
   const m = $('#glossary')
-  m.innerHTML = `<div class="panel creditsbox"><div class="lexhead"><h2>Credits</h2><button class="x">Close</button></div><h3>Music</h3><p class="music"></p><h3>Sounds</h3><p>2000 Game Sound FX Collection</p><p>Dark Choir 01 by freesound_community (Pixabay)</p></div>`
+  m.innerHTML = `<div class="panel creditsbox"><div class="lexhead"><h2>Credits</h2><button class="x">Close</button></div><h3>Art</h3><p>Sprites and icons from Magnific</p><h3>Music</h3><p class="music"></p><h3>Sounds</h3><p>2000 Game Sound FX Collection</p><p>Dark Choir 01 by freesound_community (Pixabay)</p></div>`
   $('.music', m).textContent = musicCredits(); m.classList.remove('hidden'); $('.x', m).onclick = closeGlossary
 }
 function closeMenu() { $('#menu').classList.add('hidden'); unpause('menu'); play('ui.panelClose') }
@@ -1089,10 +1092,15 @@ function showMain() {
   if (run) $('#mmcontinue').innerHTML = `Continue <span class="runtag"><img src="/art/icons/${BIOMES[run.biome].icon}.png" alt="">Day ${Math.floor(run.time / DAY_SECONDS) + 1}</span>`
   $('#mmplay').textContent = run ? 'New run' : 'Play'; $('#mmplay').classList.toggle('big', !run)
   const row = $('#mmtrees'); row.innerHTML = ''
-  for (const [i, id] of ['oak', 'cherry-blossom_7160065', 'cactus_7160075', 'tree_1208508', 'mango_7160095'].entries()) {
+  for (const [i, id] of ['english-oak', 'cherry-blossom', 'saguaro', 'siberian-fir', 'mango'].entries()) {
     const box = document.createElement('div'); box.className = 'pic'; row.append(box)
     const t = makeTree(byId[id], { expr: 'happy', phase: i % 2, ui: true }); menuTrees.push(t); box.append(t.el); fitToBox(t, box)
   }
+}
+/** places an icon in a round frame by what is drawn in it, so nothing sticks out and nothing sits off centre */
+function inCircle([x0, y0, x1, y1]) {
+  const w = x1 - x0, h = y1 - y0, k = 92 / Math.hypot(w, h)
+  return `width:${512 * k}%;height:${512 * k}%;left:${50 - (x0 + w / 2) * k}%;top:${50 - (y0 + h / 2) * k}%;--base:${y1 / 5.12}%`
 }
 function showBiomes() {
   showScreen('#biomesel')
@@ -1108,7 +1116,7 @@ function showBiomes() {
   for (const p of P) {
     const c = document.createElement('button'); c.className = 'pin' + (p.open ? '' : ' locked') + (p.done ? ' done' : '') + (p === next ? ' next' : '') + (p.id === 'alpine' ? ' up' : '')
     c.style.left = p.xy[0] / M.w * 100 + '%'; c.style.top = p.xy[1] / M.h * 100 + '%'
-    c.innerHTML = `<span class="disc"><img src="/art/icons/${BIOMES[p.id].icon}.png" alt=""></span><span class="lb">${p.open ? BIOMES[p.id].label : '???'}${p.done ? '<small>Finished</small>' : p.open ? `<small><img src="/art/ui/sap.png" alt="">${p.goal.toLocaleString()}</small>` : ''}</span>`
+    c.innerHTML = `<span class="disc"><img src="/art/icons/${BIOMES[p.id].icon}.png" alt="" style="${inCircle(BIOMES[p.id].box)}"></span><span class="lb">${p.open ? BIOMES[p.id].label : '???'}${p.done ? '<small>Finished</small>' : p.open ? `<small><img src="/art/ui/sap.png" alt="">${p.goal.toLocaleString()}</small>` : ''}</span>`
     c.dataset.tip = p.open ? `${BIOMES[p.id].label}, ${p.place}. Collect ${p.goal.toLocaleString()} sap in one run.` : 'Finish the place before it to travel here.'
     c.onclick = () => { if (p.open) startRun(p.id); else play('ui.denied') }
     $('#map').append(c)
@@ -1176,7 +1184,7 @@ function resumeRun() {
   Object.assign(state, { sap: r.sap, leaves: r.leaves, wood: r.wood ?? 0, time: r.time, weedIn: r.weedIn, mistIn: r.mistIn, ivyIn: r.ivyIn ?? 60, lucky: r.lucky, timeMode: r.timeMode, earned: r.earned ?? 0, won: !!r.won, plagueIn: r.plagueIn ?? 60, plagues: r.plagues ?? 0, lastPlague: r.lastPlague })
   const byIndex = []
   for (const [i, p] of r.garden.entries()) {
-    const target = byId[p.tg] ?? null, entry = byId[p.e]
+    const target = byId[plantId(p.tg)] ?? null, entry = byId[plantId(p.e)]
     if (p.k === 'tree' && !entry?.idle) continue           // species that no longer exists
     const g = newPlant(p.k, p.k === 'tree' ? entry : target, p.x, p.y)
     Object.assign(g, { target, stage: p.s, stageIn: p.si, water: p.w, watered: p.wd, hp: p.hp, mulchUntil: p.mu, dropIn: p.d[0], leafIn: p.d[1], coneIn: p.d[2], age: p.a, chops: p.ch, mist: p.mi, wormUntil: p.wu ?? 0, pollenUntil: p.pu ?? 0, ivy: p.iv ?? 0, ivyIn: 12, honey: !!p.ho })
@@ -1188,7 +1196,7 @@ function resumeRun() {
   }
   friends.restore(r.friends, byIndex); renderTools()
   for (const p of r.weeds) if (byId[p.e]) addWeed(byId[p.e], p, { stage: p.s, stageIn: p.si, spreadIn: p.sp })
-  for (const f of r.falling) newPlant(f.k, byId[f.tg] ?? null, f.x, f.y)
+  for (const f of r.falling) newPlant(f.k, byId[plantId(f.tg)] ?? null, f.x, f.y)
   for (const d of r.drops) spawnDrop(d.t, d.x * W, d.y * H - 2, d.y * H, d.v, true)
   state.weather = r.weather; $('#game').dataset.weather = r.weather.kind
   drawSky(); setTool(TOOLS().some((t) => t.id === r.tool) ? r.tool : 'watering-can'); updateHud(); updateClock()
@@ -1225,7 +1233,7 @@ function drawSky() {
   $('#night').style.opacity = sky.night * 0.42
   $('#stars').style.opacity = sky.night
   const arc = (t, el, show) => {
-    const r = H * 0.09; el.style.width = el.style.height = r + 'px'
+    const r = H * 0.12; el.style.width = el.style.height = r + 'px'
     el.style.left = (0.08 + 0.84 * t) * W - r / 2 + 'px'; el.style.top = 0.42 * H - Math.sin(Math.PI * t) * Math.max(0, 0.42 * H - HUD_H - 14) + 'px'
     el.style.display = show ? '' : 'none'
   }
@@ -1235,7 +1243,7 @@ function drawSky() {
 }
 
 // ---------------- every icon bops on the beat too (hard two-frame swap, neighbours alternate) ----------------
-const TREE_ICON = new RegExp(['trees_6418637', 'tree-house', 'art/weeds/', ...BIOME_IDS.map((b) => `icons/${BIOMES[b].icon}\\.`)].join('|'))
+const TREE_ICON = new RegExp(['meadow', 'tree-house', 'art/weeds/', ...BIOME_IDS.map((b) => `icons/${BIOMES[b].icon}\\.`)].join('|'))
 let bopN = 0, lastBeat = -1
 function bopIcons(beat) {
   const k = grooveFrame(beat, 0)

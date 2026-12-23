@@ -7,9 +7,7 @@ html, body.play { margin: 0; height: 100%; overflow: hidden; font-family: Fredok
 #sky { background: linear-gradient(#d6f0fa, #bfe6f6); }
 #stars { position: absolute; inset: 0; opacity: 0; }
 #stars i { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: #fff8c8; box-shadow: 0 0 6px #fff8c8; }
-#sun, #moon { position: absolute; border: 4px solid #3a2f2a; border-radius: 50%; }
-#sun { background: #fbeb7f; box-shadow: inset -14px -6px 0 #fff6b8; }
-#moon { background: #f4f1ff; box-shadow: inset -12px -4px 0 #d9d6f0; }
+#sun, #moon { position: absolute; }
 #backdrop svg { display: block; }
 #world .sprite { position: absolute; }
 #world .tree { position: absolute; }
@@ -252,7 +250,7 @@ img.flying, img.flying[data-bop] { transform: none !important; }
 #tools .uses { position: absolute; right: -8px; bottom: -8px; min-width: 26px; height: 26px; padding: 0 5px; box-sizing: border-box; display: grid; place-items: center; font-weight: 700; font-size: 16px; color: #fff; background: var(--bark); border: 3px solid var(--ink); border-radius: 13px; }
 /* icons squash around their middle, trees onto their base */
 body[data-beat="1"] img[data-bop="0"], body[data-beat="0"] img[data-bop="1"] { transform-origin: 50% 50%; }
-body[data-beat] img[data-bop][data-base] { transform-origin: 50% 100%; }
+body[data-beat] img[data-bop][data-base] { transform-origin: 50% var(--base, 100%); }
 .runtag { display: inline-flex; align-items: center; gap: 6px; background: var(--paper); border: 3px solid var(--ink); border-radius: 12px; padding: 0 10px 0 4px; font-size: 18px; }
 .runtag img { width: 34px; height: 34px; }
 .mmbtns [hidden] { display: none !important; }
@@ -262,7 +260,7 @@ body[data-beat] img[data-bop][data-base] { transform-origin: 50% 100%; }
 #cursor { position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; } #cursor[hidden] { display: none; } #cursor img { display: block; }
 /* everything marked data-bop squashes on the beat: around its middle, or onto its base if it stands on the ground */
 body[data-beat="1"] [data-bop="0"], body[data-beat="0"] [data-bop="1"] { transform: scaleY(.94); transform-origin: 50% 50%; }
-body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
+body[data-beat] [data-bop][data-base] { transform-origin: 50% var(--base, 100%); }
 /* discovery window */
 .modal .card { align-self: center; max-height: 90vh; overflow-y: auto; }
 .newline { text-align: center; font-size: 30px; font-weight: 700; background: #ffd56b; border-bottom: 5px solid var(--ink); margin: -18px -24px 14px; padding: 8px 20px 9px; }
@@ -324,8 +322,8 @@ body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
 #map .coast { fill: none; stroke: #000; stroke-width: 5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #map .leg { fill: none; stroke: #fff; stroke-width: 5; stroke-dasharray: 3 13; stroke-linecap: round; opacity: .55; vector-effect: non-scaling-stroke; } #map .leg.on { stroke: #000; opacity: 1; }
 .screen .pin { position: absolute; translate: -50% -42%; display: grid; justify-items: center; background: none; border: 0; box-shadow: none !important; padding: 0; }
-.pin .disc { width: 7.4cqw; height: 7.4cqw; display: grid; place-items: center; background: #fff; border: 5px solid var(--ink); border-radius: 50%; box-shadow: 0 5px 0 var(--ink); overflow: hidden; }
-.pin .disc img { width: 78%; height: 78%; object-fit: contain; }
+.pin .disc { width: 7.4cqw; height: 7.4cqw; position: relative; background: #fff; border: 5px solid var(--ink); border-radius: 50%; box-shadow: 0 5px 0 var(--ink); }
+.pin .disc img { position: absolute; max-width: none; }
 .pin .lb { margin-top: -5px; z-index: 1; background: var(--paper); border: 4px solid var(--ink); border-radius: 12px; padding: 0 9px 1px; font-size: clamp(11px, 1.35cqw, 17px); line-height: 1.15; white-space: nowrap; }
 .pin small { display: flex; align-items: center; justify-content: center; font-size: .85em; } .pin small img { width: 1.3em; height: 1.3em; }
 .pin.done .disc { background: var(--leaf); } .pin.next .disc { background: #ffd56b; } .pin:hover { z-index: 3; }
@@ -366,3 +364,12 @@ body[data-beat] [data-bop][data-base] { transform-origin: 50% 100%; }
 #toast { position: absolute; left: 50%; bottom: 26px; translate: -50% 0; z-index: 7; display: grid; gap: 8px; pointer-events: none; } #toast[hidden] { display: none; }
 #toast div { display: flex; align-items: center; gap: 12px; background: #fff3c4; border: 5px solid var(--ink); border-radius: 20px; padding: 6px 20px 6px 10px; font-size: 21px; } #toast img { width: 58px; height: 58px; object-fit: contain; }
 #workshop .woodtag { opacity: 1; background: var(--bark); color: #fff; }
+
+/* --- round 14: icon buttons, weather outside the header --- */
+#hud .right { flex-direction: column; justify-content: center; gap: 12px; }
+#clock { width: 100%; align-items: center; padding: 4px 14px 5px; font-size: 24px; }
+#hud .hstack { flex: none; display: flex; flex-direction: row; gap: 10px; align-self: auto; height: auto; }
+.hstack .hbtn { flex: none; width: 76px; min-width: 76px; height: 76px; padding: 0; }
+.hstack .hbtn img, #lexbtn img { width: 56px; height: 56px; }
+#wx { position: absolute; right: 18px; top: calc(var(--hud, 200px) + 18px); z-index: 5; } #game.menu #wx { display: none; }
+#wx img { display: block; width: 84px; height: 84px; }

@@ -1,4 +1,4 @@
-# Insanigrove: design notes (draft 3)
+# Canopals: design notes (draft 3)
 
 **Pitch:** a cosy Insaniquarium-style garden where every crisis is a real problem trees face, and every fix is the real-world fix, made simple. Each event ends with a one-line lesson card.
 
@@ -367,3 +367,20 @@ This replaces what older rounds say about seasons, winter art, backgrounds and l
 - **Art:** Frangipani is green, Thatching Grass has its face on the ground patch, Soaptree Yucca has a new drawing. No houses in the backgrounds.
 - **Suggested swaps** per biome are at the end of `SPECIES.md`.
 - **Name ideas**, checked 23 December 2026 against Steam search and the .com register, not against trademarks. Free on both: Canopeace, Canopals, Arbormony, Treequarium. Barkestra is not on Steam, but barkestra.com was registered in November 2025. Ruled out by the user: Treemble, Sap Happy, Rootine.
+
+---
+
+## Round 14 (implemented)
+- **Name:** Canopals, for now. The folder, the storage keys and the plugin names still say insanigrove, so old saves keep working.
+- **File names:** every plant file and id is the plant's name (`english-oak`, `red-maple`). `src/data/renamed.json` maps the old ids, and the game uses it to read old saves.
+- **One plant list:** `src/data/catalog.json` is edited by hand. `ASSETS.md` has the steps for a new plant.
+- **Pictures:** all plant sources are 512 x 512 and carry no metadata.
+- **Red Maple and Japanese Maple** are red again. All other deciduous trees stay green.
+- **Shop, lexicon and cards:** every plant fills the same square, tall or wide.
+- **Header:** Lexicon, Glossary and Options are icons with a tooltip. The weather icon sits below the header at the top right, and is gone in clear weather.
+- **Sun and moon** are icons that bop. The heat wave keeps its own sun (`icons/heat.png`).
+- **Map:** `box` in `biomes.js` says where the drawing sits inside its icon, so each one is centred and fits its circle.
+- **Backgrounds:** plants cast a soft shadow, the tall Mediterranean trees stand behind the near ridge, the Swamp treeline is lower so the sun and moon show. Rocks and grass (`assets/decor`) are traced to `src/data/decor.json` and coloured per biome.
+- **Biome icons:** new ones for Mediterranean and Tropical. The old ones are kept as `grove` and `beach`.
+- **Credits** name Magnific for the art.
+- **Aphids** double about every 2.3 seconds (was 1.3) and the swarm stops growing at a smaller size. Simulated beginner, first plague, 6 trees: about 2 lost, was 3 to 4. Skilled player, sixth plague, 16 trees: about 3 lost, was 5 to 6.

@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | Locusts | everywhere | 3 | fly to a tree in droves and nibble its crown | Killers |
 | Termites | Desert, Savannah, Tropical | 3 | crawl to a trunk and bite | Burn the World Waltz |
-| Aphids | Temperate, Mediterranean | 3 | hop on and double about every 1.3 seconds | Rhinoceros |
+| Aphids | Temperate, Mediterranean | 3 | hop on and double about every 2.3 seconds, up to a limit that grows with the garden | Rhinoceros |
 | Slugs | Temperate, Mediterranean | 6 | slow, eat every tree, seedling and weed they touch | Nano Hoedown |
 | Rats | everywhere else | 3 | four waves, spread over many trees, eat seedlings in one bite | Ready Aim Fire |
 | Desert rats | Desert, Savannah | 3 | the same, also called Plague of Rats | Ready Aim Fire |

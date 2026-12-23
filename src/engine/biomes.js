@@ -1,13 +1,14 @@
 // Biomes: names, route, weather and pools. The backgrounds are drawn in backdrop.js.
+// box = where the drawing sits inside the 512 px icon
 export const BIOMES = {
-  forest:   { label: 'Temperate',     icon: 'forest_789442',    shape: 'rolling', seed: 50 },
-  orchard:  { label: 'Mediterranean', icon: 'forest_11145567',  shape: 'rows', seed: 80 },
-  swamp:    { label: 'Swamp',      icon: 'swamp',            shape: 'swamp', seed: 100 },
-  desert:   { label: 'Desert',     icon: 'oasis_5808378',    shape: 'dunes', seed: 110 },
-  savannah: { label: 'Savannah',   icon: 'savannah',         shape: 'savanna', seed: 130 },
-  zen:      { label: 'Zen Garden', icon: 'fuji_4128307',     shape: 'zen', seed: 160 },
-  alpine:   { label: 'Taiga',      icon: 'forest_3105535',   shape: 'peaks', seed: 200 },
-  tropical: { label: 'Tropical',   icon: 'beach',            shape: 'rolling', seed: 250 },
+  forest:   { label: 'Temperate',     icon: 'temperate', box: [0, 132, 512, 512], shape: 'rolling', seed: 50 },
+  orchard:  { label: 'Mediterranean', icon: 'mediterranean', box: [0, 11, 512, 501], shape: 'rows', seed: 80 },
+  swamp:    { label: 'Swamp',      icon: 'swamp', box: [0, 0, 512, 512], shape: 'swamp', seed: 100 },
+  desert:   { label: 'Desert',     icon: 'desert', box: [0, 0, 512, 512], shape: 'dunes', seed: 110 },
+  savannah: { label: 'Savannah',   icon: 'savannah', box: [0, 18, 512, 512], shape: 'savanna', seed: 130 },
+  zen:      { label: 'Zen Garden', icon: 'zen-garden', box: [0, 0, 512, 512], shape: 'zen', seed: 160 },
+  alpine:   { label: 'Taiga',      icon: 'taiga', box: [0, 160, 512, 512], shape: 'peaks', seed: 200 },
+  tropical: { label: 'Tropical',   icon: 'tropical', box: [9, 0, 503, 512], shape: 'rolling', seed: 250 },
 }
 /** The journey: finish one place to open the next. goal = sap to collect in one run. */
 export const ROUTE = [

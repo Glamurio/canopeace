@@ -1,11 +1,11 @@
 """Where animals sit and ivy climbs. Finds the trunk of every tree by its colour at the ground, everything else is crown.
 Adds perch = {trunk: [x, y], crown: [x, y], bark: [x0, x1, top, base]} to src/data/catalog.json (source pixels).
-Also applies FACE_SET, faces placed by hand. usage: python3 tools/perches.py  (after build_catalog.py)"""
+Also applies FACE_SET, faces placed by hand. usage: python3 tools/perches.py  (after measure.py)"""
 import json, colorsys
 import cv2, numpy as np
 from PIL import Image
-FACE_SET = {'joshua': dict(cx=255.7, cy=233, eyeSpan=80), 'bamboo': dict(cx=255.6, cy=206, eyeSpan=62)}
-PERCH_SET = {'joshua': dict(trunk=[256, 340], bark=[228, 284, 260, 512]), 'tree7': dict(trunk=[262, 425])}
+FACE_SET = {'joshua-tree': dict(cx=255.7, cy=233, eyeSpan=80), 'moso-bamboo': dict(cx=255.6, cy=206, eyeSpan=62)}
+PERCH_SET = {'joshua-tree': dict(trunk=[256, 340], bark=[228, 284, 260, 512]), 'black-mulberry': dict(trunk=[262, 425])}
 C = json.load(open('src/data/catalog.json')); yy, xx = np.mgrid[0:512, 0:512]
 def analyse(e):
     a = np.array(Image.open(f"public/art/bodies/{e['id']}.png").convert('RGBA')); al = a[..., 3] > 200; rgb = a[..., :3].astype(np.float32); lum = rgb.mean(2)

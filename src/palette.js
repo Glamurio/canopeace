@@ -4,7 +4,7 @@ import saved0 from './data/normalized.json'
 import gamePalette from './data/palette.json'
 import { segment, toImageData, toSVG, histogram, hex, unhex } from './palette-core.js'
 
-const GENERATED = new Set(['nettle', 'cacao', 'london', 'mangrove', 'candelabra', 'bamboo'])
+const GENERATED = new Set(['nettle', 'cacao', 'london-plane', 'red-mangrove', 'candelabra-tree', 'moso-bamboo'])
 const DEFAULTS = { k: 16, mode: 'kmeans', dE: 6, darkL: 38, snap: false, map: {} }
 const MASTER = gamePalette.map(unhex)
 const $ = (s) => document.querySelector(s)

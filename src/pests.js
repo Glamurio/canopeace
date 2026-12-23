@@ -169,10 +169,10 @@ export function createPlagues(G) {
       else if (p.k === 'grub') { if ((p.tick -= dt) <= 0) { p.tick = BITE.grub[0]; bite(p, BITE.grub[1]) } }
       else {
         if ((p.tick -= dt) <= 0) { p.tick = BITE.aphid[0]; bite(p, BITE.aphid[1]) }
-        if (P.phase === 'swarm' && P.t - P.t0 < SPAWN_SECONDS && (p.breed = (p.breed ?? rand(0.7, 1.5)) - dt) <= 0) {
-          p.breed = rand(0.9, 1.7)
+        if (P.phase === 'swarm' && P.t - P.t0 < SPAWN_SECONDS && (p.breed = (p.breed ?? rand(1.6, 2.6)) - dt) <= 0) {
+          p.breed = rand(1.8, 2.8)
           const here = pests.filter((q) => q.tree === g && q.st === 'on').length
-          if (pests.length < Math.min(MAX_PESTS, (24 + 2.4 * strength()) * power())) { const c = spawn({ x: p.x, y: p.y }); c.tree = here < 14 ? g : null; if (c.tree) { const q = G.spot(g); c.ox = q[0] - g.x * W; c.oy = q[1] - b.y1 } G.play('pest.breed', 0.4, 120) }
+          if (pests.length < Math.min(MAX_PESTS, (20 + 2.3 * strength()) * power())) { const c = spawn({ x: p.x, y: p.y }); c.tree = here < 14 ? g : null; if (c.tree) { const q = G.spot(g); c.ox = q[0] - g.x * W; c.oy = q[1] - b.y1 } G.play('pest.breed', 0.4, 120) }
         }
       }
       return true
