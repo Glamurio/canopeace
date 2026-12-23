@@ -22,7 +22,7 @@ const biomeBar = document.getElementById('biomefilter')
 for (const b of [...BIOME_IDS, 'other']) {
   const n = catalog.filter((e) => (b === 'other' ? !BIOMES[e.biome] : e.biome === b) && roleOk(e)).length
   const btn = document.createElement('button'); btn.dataset.b = b
-  btn.innerHTML = b === 'other' ? 'Other' : `<img src="/art/icons/${BIOMES[b].icon}.png" alt="">${BIOMES[b].label}`
+  btn.innerHTML = b === 'other' ? 'Other' : `<img src="art/icons/${BIOMES[b].icon}.png" alt="">${BIOMES[b].label}`
   btn.onclick = () => { filt.biomes.has(b) ? filt.biomes.delete(b) : filt.biomes.add(b); btn.classList.toggle('on'); apply(); play('ui.click') }
   biomeBar.append(btn)
 }

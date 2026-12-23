@@ -41,7 +41,7 @@ const pick = (l) => l[Math.floor(Math.random() * l.length)]
 export function createPlagues(G) {
   const S = G.state, canvas = G.canvas, ctx = canvas.getContext('2d'), banner = G.banner
   let P = null, pests = [], puffs = [], sprites = {}, cooldown = 0
-  const sheets = Object.fromEntries(Object.keys(PESTS).map((k) => { const i = new Image(); i.src = `/art/bugs/${k}.png`; return [k, i] }))
+  const sheets = Object.fromEntries(Object.keys(PESTS).map((k) => { const i = new Image(); i.src = `art/bugs/${k}.png`; return [k, i] }))
   const trees = () => G.garden().filter((g) => g.kind === 'tree' && g.t.expr !== 'dead' && !g.morph)
   const strength = () => trees().reduce((a, g) => a + 0.4 + 0.12 * g.stage, 0)   // a grown tree counts 1
   const plan = (lost = 0) => { S.plagueIn = Math.max(75, 195 - 8 * strength()) + 20 * lost }
@@ -50,6 +50,7 @@ export function createPlagues(G) {
   // ---- timetable ----
   /** pests only come for a garden that can take it: the first time later, and never while it is still recovering */
   function ready() {
+    if (!S.plagues && !S.friends.length && S.biome !== 'tropical') return false      // no friend, no first plague. The Tropics are wilder
     const l = trees(), big = l.filter((g) => g.stage >= 4).length
     return S.plagues ? l.length >= 4 && big >= 2 : l.length >= 5 && big >= 3 && S.earned >= 250
   }
@@ -82,7 +83,7 @@ export function createPlagues(G) {
 
   // ---- pests ----
   function spawn(at) {
-    const { W, H } = G.size(), k = at?.k ?? P.type, side = Math.random(), top = G.top(), D = PESTS[k]
+    const { W, H, Z } = G.size(), k = at?.k ?? P.type, side = Math.random(), top = G.top(), D = PESTS[k]
     const p = { k, D, hp: D.hits, x: 0, y: 0, vx: 0, vy: 0, dir: 1, st: 'come', tree: null, age: Math.random() * 9, tick: rand(0, 0.4), hurt: 0, lift: 0, ox: 0, oy: 0, swap: 0, bites: 0 }
     if (at) Object.assign(p, at)
     else if (k === 'locust' || k === 'moth') { p.x = side < 0.4 ? -60 : side < 0.8 ? W + 60 : rand(0, W); p.y = side < 0.8 ? rand(top, H * 0.75) : top - 70 }
@@ -108,7 +109,7 @@ export function createPlagues(G) {
     return p.tree
   }
   const lives = (g) => g && g.t.expr !== 'dead' && G.garden().includes(g)
-  function bounce(p) { const { H } = G.size(); p.st = 'bounce'; p.vx = rand(-0.5, 0.5) * H; p.vy = -rand(0.5, 0.8) * H; p.floor = Math.min(H * 0.95, (p.tree?.box.y1 ?? p.y) + rand(0, 30)); G.play('pest.boing', 0.5, 150) }
+  function bounce(p) { const { H, Z } = G.size(); p.st = 'bounce'; p.vx = rand(-0.5, 0.5) * H; p.vy = -rand(0.5, 0.8) * H; p.floor = Math.min(H * 0.95, (p.tree?.box.y1 ?? p.y) + rand(0, 30)); G.play('pest.boing', 0.5, 150) }
   function bite(p, amount) {
     const g = p.tree; g.hp = Math.max(0, g.hp - amount); g.bitten = 0.12; G.play('pest.bite', 0.5, 110)
     if (g.hp <= 0) { P.lost++; G.kill(g) }
@@ -127,7 +128,7 @@ export function createPlagues(G) {
   function die(p) { p.st = 'die'; p.age = 0; p.vx = rand(-0.2, 0.2) * G.size().H; p.vy = -0.35 * G.size().H; G.play('pest.squish', 0.7, 70) }
 
   function move(p, dt) {
-    const { W, H } = G.size()
+    const { W, H, Z } = G.size()
     p.age += dt; p.hurt = Math.max(0, p.hurt - dt)
     if (p.st === 'die') { p.vy += H * 2.2 * dt; p.x += p.vx * dt; p.y += p.vy * dt; return p.age < 0.55 }
     if (p.st === 'web') return p.age < 0.7
@@ -151,7 +152,7 @@ export function createPlagues(G) {
       const cx = (b.x0 + b.x1) / 2, cy = b.y0 + (b.y1 - b.y0) * 0.36, rx = Math.max(30, (b.x1 - b.x0) * 0.6), ry = Math.max(26, (b.y1 - b.y0) * 0.4)
       if ((p.swap -= dt) <= 0) { p.swap = rand(0.22, 0.6); p.ox = rand(-1, 1) * rx; p.oy = rand(-1, 1) * ry }
       if ((p.stay = (p.stay ?? rand(4, 8)) - dt) <= 0) { p.stay = rand(4, 8); choose(p) }
-      const dx = cx + p.ox - p.x, dy = cy + p.oy - p.y, d = Math.hypot(dx, dy) || 1, top = Math.min(1.25 * H, d * 7)
+      const dx = cx + p.ox - p.x, dy = cy + p.oy - p.y, d = Math.hypot(dx, dy) || 1, top = Math.min(1.25 * Z, d * 7)
       p.vx += (dx / d * top - p.vx) * Math.min(1, 7 * dt); p.vy += (dy / d * top - p.vy) * Math.min(1, 7 * dt)
       p.x += p.vx * dt; p.y += p.vy * dt; if (Math.abs(p.vx) > 40) p.dir = p.vx > 0 ? -1 : 1
       if (Math.abs(p.x - cx) < rx * 1.2 && Math.abs(p.y - cy) < ry * 1.3 && (p.tick -= dt) <= 0) { p.tick = BITE.locust[0]; bite(p, BITE.locust[1]) }
@@ -179,30 +180,30 @@ export function createPlagues(G) {
     }
     if (p.k === 'slug') {
       slime(p, dt)
-      const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), s = H * 0.15 * dt * (0.4 + 1.2 * Math.abs(Math.sin(p.age * 5)))
+      const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), s = Z * 0.15 * dt * (0.4 + 1.2 * Math.abs(Math.sin(p.age * 5)))
       if (d <= s + 2) { p.st = 'on'; return true }
       p.x += dx / d * s; p.y += dy / d * s; if (Math.abs(dx) > 4) p.dir = dx > 0 ? -1 : 1
       return true
     }
     if (rodent(p)) {
-      const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), s = H * 0.72 * dt * (0.7 + 0.6 * Math.abs(Math.sin(p.age * 6)))
+      const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), s = Z * 0.72 * dt * (0.7 + 0.6 * Math.abs(Math.sin(p.age * 6)))
       if (d <= s + 2) { p.st = 'on'; p.tick = 0.1; return true }
       p.x += dx / d * s; p.y += dy / d * s + Math.sin(p.age * 13) * H * 0.05 * dt; if (Math.abs(dx) > 4) p.dir = dx > 0 ? 1 : -1
       return true
     }
     if (p.k === 'grub') {                                  // fell off, crawls to the next tree
-      const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), s = H * 0.2 * dt; if (d <= s + 2) { p.st = 'on'; return true }
+      const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), s = Z * 0.2 * dt; if (d <= s + 2) { p.st = 'on'; return true }
       p.x += dx / d * s; p.y += dy / d * s; if (Math.abs(dx) > 4) p.dir = dx > 0 ? 1 : -1; return true
     }
     if (p.k === 'termite') {
-      const dx = tx - p.x, gy = Math.abs(dx) < 26 ? ty : g.y * H, dy = gy - p.y, d = Math.hypot(dx, dy), s = H * 0.46 * dt * (0.55 + 0.9 * Math.abs(Math.sin(p.age * 11)))
+      const dx = tx - p.x, gy = Math.abs(dx) < 26 ? ty : g.y * H, dy = gy - p.y, d = Math.hypot(dx, dy), s = Z * 0.46 * dt * (0.55 + 0.9 * Math.abs(Math.sin(p.age * 11)))
       if (d <= s + 2 && gy === ty) { p.st = 'on'; return true }
       if (d > 0.5) { p.x += dx / d * Math.min(s, d); p.y += dy / d * Math.min(s, d) }
       if (Math.abs(dx) > 4) p.dir = dx > 0 ? -1 : 1
       return true
     }
     // aphid: short, quick hops
-    if (!p.hop) { const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), l = Math.min(d, H * rand(0.13, 0.2)); if (d < 3) { p.st = 'on'; p.lift = 0; return true } p.hop = 0.001; p.fx = p.x; p.fy = p.y; p.hx = p.x + dx / d * l; p.hy = p.y + dy / d * l }
+    if (!p.hop) { const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy), l = Math.min(d, Z * rand(0.13, 0.2)); if (d < 3) { p.st = 'on'; p.lift = 0; return true } p.hop = 0.001; p.fx = p.x; p.fy = p.y; p.hx = p.x + dx / d * l; p.hy = p.y + dy / d * l }
     p.hop = Math.min(1, p.hop + dt / 0.24); p.x = p.fx + (p.hx - p.fx) * p.hop; p.y = p.fy + (p.hy - p.fy) * p.hop; p.lift = Math.sin(Math.PI * p.hop) * H * 0.07
     if (p.hop >= 1) p.hop = 0
     return true
@@ -211,12 +212,12 @@ export function createPlagues(G) {
   /** slugs eat whatever they touch, weeds too */
   function slime(p, dt) {
     if ((p.tick -= dt) > 0) return
-    p.tick = BITE.slug[0]; const { W, H } = G.size(); let any = false
-    for (const g of G.garden()) if (lives(g) && !g.morph && Math.abs(g.x * W - p.x) < H * 0.06 && Math.abs(g.y * H - p.y) < H * 0.045) {
+    p.tick = BITE.slug[0]; const { W, H, Z } = G.size(); let any = false
+    for (const g of G.garden()) if (lives(g) && !g.morph && Math.abs(g.x * W - p.x) < Z * 0.06 && Math.abs(g.y * H - p.y) < Z * 0.045) {
       const t = p.tree; p.tree = g; any = true
       if (g.kind === 'seed') { G.gobble(g); p.tree = t === g ? null : t } else { bite(p, BITE.slug[1]); p.tree = t }
     }
-    for (const w of [...G.weeds()]) if (Math.abs(w.x * W - p.x) < H * 0.05 && Math.abs(w.y * H - p.y) < H * 0.04) { G.eatWeed(w); any = true }
+    for (const w of [...G.weeds()]) if (Math.abs(w.x * W - p.x) < Z * 0.05 && Math.abs(w.y * H - p.y) < Z * 0.04) { G.eatWeed(w); any = true }
     if (any) G.play('pest.slime', 0.5, 160)
   }
   /** moths land, leave a clutch of eggs and fly on */
@@ -229,17 +230,17 @@ export function createPlagues(G) {
       choose(p); return true
     }
     if ((p.swap -= dt) <= 0) { p.swap = rand(0.2, 0.5); p.wx = rand(-1, 1); p.wy = rand(-1, 1) }
-    const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy) || 1, v = Math.min(0.62 * H, d * 5 + H * 0.08), wob = Math.min(1, d / (H * 0.2)) * H * 0.42
+    const dx = tx - p.x, dy = ty - p.y, d = Math.hypot(dx, dy) || 1, v = Math.min(0.62 * Z, d * 5 + Z * 0.08), wob = Math.min(1, d / (Z * 0.2)) * Z * 0.42
     p.vx += (dx / d * v + p.wx * wob - p.vx) * Math.min(1, 7 * dt); p.vy += (dy / d * v + p.wy * wob - p.vy) * Math.min(1, 7 * dt)
     p.x += p.vx * dt; p.y += p.vy * dt; if (Math.abs(p.vx) > 40) p.dir = p.vx > 0 ? -1 : 1
-    if (d < H * 0.02) { p.st = 'on'; p.sit = rand(0.9, 1.5); p.vx = p.vy = 0 }
+    if (d < Z * 0.02) { p.st = 'on'; p.sit = rand(0.9, 1.5); p.vx = p.vy = 0 }
     return true
   }
 
   // ---- the player's hands ----
-  const under = (x, y, r) => pests.filter((p) => p.st !== 'die' && p.st !== 'web' && Math.hypot(p.x - x, p.y - p.lift - (p.D.ground && !(p.k === 'termite' && p.st === 'on') ? p.D.size * G.size().H * 0.38 : 0) - y) < r)
+  const under = (x, y, r) => pests.filter((p) => p.st !== 'die' && p.st !== 'web' && Math.hypot(p.x - x, p.y - p.lift - (p.D.ground && !(p.k === 'termite' && p.st === 'on') ? p.D.size * G.size().Z * 0.38 : 0) - y) < r)
   function swat(x, y) {
-    const { H } = G.size(), hit = under(x, y, GRIP * H + 8)
+    const { H, Z } = G.size(), hit = under(x, y, GRIP * Z + 8)
     puffs.push({ x, y, t: 0, k: 'swat', hit: hit.length > 0 })
     G.play(hit.length ? 'pest.bonk' : 'pest.miss', hit.length ? 0.7 : 0.35, 40)
     for (const p of hit) { p.hurt = 0.14; if ((p.hp -= G.grip()) <= 0) die(p); else if (p.k === 'locust' || p.k === 'moth') { if (p.st === 'on') p.sit = 0.6; p.vx += rand(-1, 1) * H * 0.7; p.vy -= H * 0.4 } }
@@ -247,8 +248,8 @@ export function createPlagues(G) {
   function strike(p, n) { p.hurt = 0.14; if ((p.hp -= n) <= 0 && p.st !== 'die') die(p) }
   function spray(x, y) {
     if (cooldown > 0) return
-    const { H } = G.size(); cooldown = PUFF_EVERY; puffs.push({ x, y, t: 0, k: 'spray', bits: Array.from({ length: 11 }, () => [rand(0, 6.28), rand(0.2, 1), rand(0.25, 0.5)]) })
-    G.play('pest.spray', 0.7); for (const p of under(x, y, PUFF * H)) strike(p, 3)
+    const { H, Z } = G.size(); cooldown = PUFF_EVERY; puffs.push({ x, y, t: 0, k: 'spray', bits: Array.from({ length: 11 }, () => [rand(0, 6.28), rand(0.2, 1), rand(0.25, 0.5)]) })
+    G.play('pest.spray', 0.7); for (const p of under(x, y, PUFF * Z)) strike(p, 3)
   }
 
   // ---- step and draw ----
@@ -282,12 +283,12 @@ export function createPlagues(G) {
   let blank = true
   function draw(dt) {
     cooldown = Math.max(0, cooldown - dt)
-    const { W, H } = G.size(), r = devicePixelRatio || 1
+    const { W, H, Z } = G.size(), r = devicePixelRatio || 1
     if (canvas.width !== Math.round(W * r) || canvas.height !== Math.round(H * r)) { canvas.width = Math.round(W * r); canvas.height = Math.round(H * r); sprites = {} }
     if (!pests.length && !puffs.length) { if (!blank) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); blank = true } return }
     blank = false; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height)
     for (const p of pests) {
-      const px = Math.round(p.D.size * H * r), sp = sprite(p.k, px); if (!sp) continue
+      const px = Math.round(p.D.size * Z * r), sp = sprite(p.k, px); if (!sp) continue
       const f = p.k === 'locust' ? Math.floor(p.age * 26) % 2 : p.k === 'moth' ? (p.st === 'on' ? 0 : Math.floor(p.age * 20) % 2) : p.k === 'egg' ? (p.hatch < 1.4 ? Math.floor(p.age * 14) % 2 : 0) : Math.floor(p.age * (p.k === 'slug' ? 4 : p.st === 'on' ? 16 : 12)) % 2, im = sp[f]
       let jx = 0, jy = 0, rot = 0, a = 1, sc = 1
       if (p.st === 'on' && p.k === 'aphid') { jx = Math.sin(p.age * 61) * 2; jy = Math.cos(p.age * 47) * 1.6 }
@@ -305,8 +306,8 @@ export function createPlagues(G) {
     ctx.globalAlpha = 1; ctx.lineCap = 'round'
     for (const q of puffs) {
       q.t += dt; ctx.setTransform(r, 0, 0, r, q.x * r, q.y * r)
-      if (q.k === 'swat') { const k = q.t / 0.18, R = GRIP * H; ctx.globalAlpha = 1 - k * 0.6; ctx.strokeStyle = '#000'; ctx.lineWidth = 7; const rays = () => { ctx.beginPath(); for (let i = 0; i < 7; i++) { const a = i / 7 * 6.283 + 0.4; ctx.moveTo(Math.cos(a) * R * (0.7 + k * 0.3), Math.sin(a) * R * (0.7 + k * 0.3)); ctx.lineTo(Math.cos(a) * R * (1 + k * 0.4), Math.sin(a) * R * (1 + k * 0.4)) } ctx.stroke() }; if (q.hit) { rays(); ctx.strokeStyle = '#ffd56b'; ctx.lineWidth = 3; rays() } }
-      else for (const [a, d, s] of q.bits) { const k = Math.min(1, q.t / 0.16), R = PUFF * H; ctx.globalAlpha = Math.max(0, 1 - Math.max(0, q.t - 0.18) * 5); ctx.beginPath(); ctx.arc(Math.cos(a) * R * d * k, Math.sin(a) * R * d * k, R * s * (0.4 + k * 0.6), 0, 6.283); ctx.fillStyle = '#d9f5ff'; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = '#000'; ctx.stroke() }
+      if (q.k === 'swat') { const k = q.t / 0.18, R = GRIP * Z; ctx.globalAlpha = 1 - k * 0.6; ctx.strokeStyle = '#000'; ctx.lineWidth = 7; const rays = () => { ctx.beginPath(); for (let i = 0; i < 7; i++) { const a = i / 7 * 6.283 + 0.4; ctx.moveTo(Math.cos(a) * R * (0.7 + k * 0.3), Math.sin(a) * R * (0.7 + k * 0.3)); ctx.lineTo(Math.cos(a) * R * (1 + k * 0.4), Math.sin(a) * R * (1 + k * 0.4)) } ctx.stroke() }; if (q.hit) { rays(); ctx.strokeStyle = '#ffd56b'; ctx.lineWidth = 3; rays() } }
+      else for (const [a, d, s] of q.bits) { const k = Math.min(1, q.t / 0.16), R = PUFF * Z; ctx.globalAlpha = Math.max(0, 1 - Math.max(0, q.t - 0.18) * 5); ctx.beginPath(); ctx.arc(Math.cos(a) * R * d * k, Math.sin(a) * R * d * k, R * s * (0.4 + k * 0.6), 0, 6.283); ctx.fillStyle = '#d9f5ff'; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = '#000'; ctx.stroke() }
     }
     ctx.globalAlpha = 1; puffs = puffs.filter((q) => q.t < (q.k === 'swat' ? 0.18 : 0.38))
   }

@@ -5,5 +5,6 @@ Thumbs.db
 *.log
 tools/out/
 __pycache__/
-music/
+# your full song collection. The songs the game uses are committed in public/music, the release needs them
+/music/
 Claude outputs/

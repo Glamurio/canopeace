@@ -371,7 +371,7 @@ This replaces what older rounds say about seasons, winter art, backgrounds and l
 ---
 
 ## Round 14 (implemented)
-- **Name:** Canopals, for now. The folder, the storage keys and the plugin names still say insanigrove, so old saves keep working.
+- **Name:** Canopals, for now. Saves from before the new name are carried over once, when the game starts.
 - **File names:** every plant file and id is the plant's name (`english-oak`, `red-maple`). `src/data/renamed.json` maps the old ids, and the game uses it to read old saves.
 - **One plant list:** `src/data/catalog.json` is edited by hand. `ASSETS.md` has the steps for a new plant.
 - **Pictures:** all plant sources are 512 x 512 and carry no metadata.
@@ -384,3 +384,17 @@ This replaces what older rounds say about seasons, winter art, backgrounds and l
 - **Biome icons:** new ones for Mediterranean and Tropical. The old ones are kept as `grove` and `beach`.
 - **Credits** name Magnific for the art.
 - **Aphids** double about every 2.3 seconds (was 1.3) and the swarm stops growing at a smaller size. Simulated beginner, first plague, 6 trees: about 2 lost, was 3 to 4. Skilled player, sixth plague, 16 trees: about 3 lost, was 5 to 6.
+
+---
+
+## Round 15 (implemented)
+- **Species and biomes stay as they are.** The lexicon says where each plant comes from.
+- **Decoration** is only your art now: `grass1`, `rocks1`, `rocks2` and `fern` (cut out of its pot), in pale colours per biome. Drawn grass tufts, stones, flowers, mushrooms, fallen leaves, lily pads and ferns are gone.
+- **Layers:** decoration stands between the plants, sorted by where it touches the ground. A rock in front of a tree is drawn in front of it.
+- **Watering** counts at once: at least 80 percent water, the icon goes, a splash is seen and heard. Kept under the can, a plant splashes again about every second. A heat wave does nothing for 25 seconds after watering.
+- **Experience** is counted when a run ends, with a summary. A run ends with Travel on, End run in the options, or when a new run replaces the saved one. Save and leave keeps it.
+- **First plague:** waits for the first friend. In the Tropics it can come without one.
+- **Fruit tag** just says Bears fruit.
+- **Header:** the boxes for sap and wood keep their size, long numbers get a smaller font.
+- **Screen sizes:** checked at 1920 x 1080, 1366 x 650, 1280 x 720, 1024 x 768, 2560 x 1440, 844 x 390, 768 x 1024 and 390 x 844. `measure()` in `play.js` sets three lengths: `Z` for the garden, `UI` for header and tools, `PZ` for windows. Tall screens get a header with two rows.
+- **Release:** `docs/itch.md`. The build holds the game only, without asset lab and sound editor.

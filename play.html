@@ -2,14 +2,14 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Canopals</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet" />
   </head>
   <body class="play">
     <div id="game" class="menu">
-      <div id="sky"><div id="stars"></div><img id="sun" src="/art/icons/sun.png" alt="" /><img id="moon" src="/art/icons/moon.png" alt="" /></div>
+      <div id="sky"><div id="stars"></div><img id="sun" src="art/icons/sun.png" alt="" /><img id="moon" src="art/icons/moon.png" alt="" /></div>
       <div id="backdrop"></div>
       <div id="world"></div>
       <div id="night"></div>
@@ -20,24 +20,23 @@
       <div id="fx"></div>
       <header id="hud">
         <div class="res">
-          <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Every further place starts you with 50 more."><img src="/art/ui/sap.png" alt="Sap" /><span>0</span></div>
-            <div class="pill" id="wood" role="button" data-tip="Wood from dead trees. Click to open the workshop."><img src="/art/icons/wood.png" alt="Wood" /><span>0</span></div>
+          <div class="pill" id="sap" data-tip="Sap. Buys seeds and saplings. Every further place starts you with 50 more."><img src="art/ui/sap.png" alt="Sap" /><span>0</span></div>
+            <div class="pill" id="wood" role="button" data-tip="Wood from dead trees. Click to open the workshop."><img src="art/icons/wood.png" alt="Wood" /><span>0</span></div>
         </div>
         <div id="shop"></div>
         <div class="right">
           <div class="pill" id="clock"></div>
           <div class="hstack">
-          <button id="lexbtn" class="hbtn" data-tip="Lexicon. Every species you have found."><img src="/art/icons/ladder-treehouse.png" alt="Lexicon" /></button>
-          <button id="glossbtn" class="hbtn" data-tip="Glossary. What faces, statuses, weather and tags mean."><img src="/art/icons/glossary.png" alt="Glossary" /></button>
-          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="/art/icons/settings.png" alt="Options" /></button>
+          <button id="lexbtn" class="hbtn" data-tip="Lexicon. Every species you have found."><img src="art/icons/ladder-treehouse.png" alt="Lexicon" /></button>
+          <button id="glossbtn" class="hbtn" data-tip="Glossary. What faces, statuses, weather and tags mean."><img src="art/icons/glossary.png" alt="Glossary" /></button>
+          <button id="menubtn" class="hbtn" data-tip="Options (Esc)"><img src="art/icons/settings.png" alt="Options" /></button>
           </div>
         </div>
       </header>
       <div id="wx"></div>
       <div id="tools"></div>
-      <div id="goal" data-tip="Collect this much sap to finish the biome. Spending it does not set you back."><img src="/art/ui/sap.png" alt="" /><div class="bar"><i></i><span></span></div></div>
+      <div id="goal" data-tip="Collect this much sap to finish the biome. Spending it does not set you back."><img src="art/ui/sap.png" alt="" /><div class="bar"><i></i><span></span></div></div>
       <div id="hint" hidden></div>
-      <div id="toast" hidden></div>
       <div id="plague" hidden></div>
       <div id="victory" class="modal hidden"></div>
       <div id="pick" class="modal hidden"></div>
@@ -73,7 +72,7 @@
         <div class="panel wide">
           <div class="lexhead"><h2>Friends</h2><button class="back">Back</button></div>
           <div id="xpbar"><b></b><div class="bar"><i></i><span></span></div></div>
-          <p class="lead">Collecting sap, finding new species and surviving plagues all count. New friends can show up from your next run on.</p>
+          <p class="lead">Sap, new species, survived plagues and finished places all count. You get the experience when a run ends.</p>
           <div id="unlockgrid"></div>
         </div>
       </div>

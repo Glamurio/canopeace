@@ -5,10 +5,10 @@ import { loadSheet, paintFrame, paintSnow, watchPixels, unwatchPixels } from './
 import normalized from '../data/normalized.json'
 
 /** sprite sheet of an entry; the normalised one if it was saved from the Palette tab */
-export const sheetUrl = (id) => normalized[id] ? `/art/norm/${id}.png?v=${normalized[id].rev}` : `/art/idle/${id}.png`
+export const sheetUrl = (id) => normalized[id] ? `art/norm/${id}.png?v=${normalized[id].rev}` : `art/idle/${id}.png`
 
 /** trees that are known for their flowers wear the sheet they were drawn with, in full bloom */
-export const altUrl = (id) => `/art/alt/${id}.png?v=${normalized[id]?.rev ?? 0}`
+export const altUrl = (id) => `art/alt/${id}.png?v=${normalized[id]?.rev ?? 0}`
 
 export const EXPRESSIONS = ['neutral', 'happy', 'blush', 'sad', 'dizzy', 'sleepy', 'dead', 'scared']
 const FACE = { w: 260, h: 140, ox: 130, oy: 70, span: 125 }
@@ -17,11 +17,11 @@ const EXPR_SHIFT = {}
 
 const svgText = {}
 export async function loadFaces() {
-  await Promise.all(EXPRESSIONS.map(async (e) => { svgText[e] = await (await fetch(`/art/expressions/${e}.svg`)).text() }))
+  await Promise.all(EXPRESSIONS.map(async (e) => { svgText[e] = await (await fetch(`art/expressions/${e}.svg`)).text() }))
 }
-const ZZ = ['/art/zz/zz0.svg', '/art/zz/zz1.svg', '/art/zz/zz2.svg']
-export const STATUS_ICON = { thirsty: '/art/icons/water.png', snow: '/art/icons/snow.png', sand: '/art/icons/sandstorm.png' }
-;[...ZZ, ...Object.values(STATUS_ICON), '/art/weeds/mistletoe.png'].forEach((u) => { const i = new Image(); i.src = u })
+const ZZ = ['art/zz/zz0.svg', 'art/zz/zz1.svg', 'art/zz/zz2.svg']
+export const STATUS_ICON = { thirsty: 'art/icons/water.png', snow: 'art/icons/snow.png', sand: 'art/icons/sandstorm.png' }
+;[...ZZ, ...Object.values(STATUS_ICON), 'art/weeds/mistletoe.png'].forEach((u) => { const i = new Image(); i.src = u })
 
 // ---- alpha masks for pixel-accurate picking (frame A, 1/4 resolution) ----
 const masks = new Map()
@@ -55,8 +55,8 @@ export function hitAlpha(entry, u, v) {
  * Both idle frames then land on exactly the same pixel grid, so the bop is purely vertical.
  * (A CSS scale() leaves fractional widths, and the two frames resample differently: that is the sideways wobble.)
  */
-export function placeSprite(t, { width, left, top }) {
-  const r = devicePixelRatio || 1, w = Math.max(2, Math.round(width * r / 2) * 2) / r
+export function placeSprite(t, { width, left, top }, zoom = 1) {
+  const r = (devicePixelRatio || 1) * zoom, w = Math.max(2, Math.round(width * r / 2) * 2) / r
   const s = t.el.style
   s.width = w + 'px'; s.left = Math.round(left * r) / r + 'px'; s.top = Math.round(top * r) / r + 'px'
   return w
@@ -74,8 +74,8 @@ export function fitToBox(t, box, { fill = 0.9 } = {}) {
     const BW = box.clientWidth, BH = box.clientHeight
     if (!BW || !BH) return
     const k = Math.min(BW, BH) * fill / Math.max(b[2] - b[0], b[3] - b[1])   // tall or wide, every plant fills the same square
-    const w = placeSprite(t, { width: N * k, left: 0, top: 0 }), kk = w / N
-    placeSprite(t, { width: w, left: BW / 2 - ((b[0] + b[2]) / 2 + pad) * kk, top: BH * 0.96 - (b[3] + pad) * kk })
+    const z = box.currentCSSZoom ?? 1, w = placeSprite(t, { width: N * k, left: 0, top: 0 }, z), kk = w / N
+    placeSprite(t, { width: w, left: BW / 2 - ((b[0] + b[2]) / 2 + pad) * kk, top: BH * 0.96 - (b[3] + pad) * kk }, z)
   }
   box._fit = fit; fitObserver.observe(box); fit()
   const destroy = t.destroy
@@ -122,7 +122,7 @@ export function makeTree(entry, { expr = 'neutral', phase = 0, silhouette = fals
   el.append(status)
 
   // mistletoe
-  const mist = document.createElement('img'); mist.className = 'mistletoe'; mist.alt = ''; mist.src = '/art/weeds/mistletoe.png'
+  const mist = document.createElement('img'); mist.className = 'mistletoe'; mist.alt = ''; mist.src = 'art/weeds/mistletoe.png'
   el.append(mist)
 
   const t = { entry, el, body, status, expr: null, frame: -1, zzFrame: -1, statuses: [], frozen: false, phase, ui, mistOn: false }

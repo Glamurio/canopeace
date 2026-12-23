@@ -2,9 +2,12 @@ import sfxDefault from '../data/sfx.json'
 import musicMap from '../data/music.json'
 import { attachMusic } from './beat.js'
 
+try {                                                        // saves from when the game was called Insanigrove
+  for (const k of Object.keys(localStorage)) if (k.startsWith('insanigrove.')) { const n = 'canopals.' + k.slice(12); if (localStorage.getItem(n) === null) localStorage.setItem(n, localStorage.getItem(k)); localStorage.removeItem(k) }
+} catch { /* storage unavailable */ }
 const store = {
-  get(k, d) { try { const v = localStorage.getItem('insanigrove.' + k); return v === null ? d : JSON.parse(v) } catch { return d } },
-  set(k, v) { try { localStorage.setItem('insanigrove.' + k, JSON.stringify(v)) } catch { /* storage unavailable */ } },
+  get(k, d) { try { const v = localStorage.getItem('canopals.' + k); return v === null ? d : JSON.parse(v) } catch { return d } },
+  set(k, v) { try { localStorage.setItem('canopals.' + k, JSON.stringify(v)) } catch { /* storage unavailable */ } },
 }
 export const settings = {
   music: store.get('music', 0.5),
@@ -26,7 +29,7 @@ let wanted = null, held = false
 function deck(slot) {
   const s = musicMap.slots[slot], t = s && musicMap.tracks[s.track]; if (!t) return null
   let d = decks.get(s.track)
-  if (!d) { const el = new Audio('/' + t.file); el.loop = true; el.preload = 'auto'; d = { el, gain: 0, goal: 0, rate: 1, t }; decks.set(s.track, d) }
+  if (!d) { const el = new Audio(t.file); el.loop = true; el.preload = 'auto'; d = { el, gain: 0, goal: 0, rate: 1, t }; decks.set(s.track, d) }
   d.vol = s.vol ?? 1
   return d
 }
@@ -68,13 +71,13 @@ let sfx = sfxDefault
 export function setSfxMap(m) { sfx = m; for (const k in pool) delete pool[k] }
 const pool = {}, lastAt = {}
 // in development the sound editor lists every sound the game plays, live, so any sound can be found by ear
-const log = import.meta.env.DEV && 'BroadcastChannel' in window ? new BroadcastChannel('insanigrove.sfx') : null
+const log = import.meta.env.DEV && 'BroadcastChannel' in window ? new BroadcastChannel('canopals.sfx') : null
 /** gap = shortest time in ms between two of the same sound (for swarms) */
 export function play(event, vol = 1, gap = 0) {
   const s = sfx[event]; if (!s?.file || settings.sound <= 0) return
   if (gap) { const n = performance.now(); if (n - (lastAt[event] ?? -1e9) < gap) return; lastAt[event] = n }
   log?.postMessage({ event, source: s.source, t: Date.now() })
-  const a = (pool[event] ??= new Audio('/' + s.file + (s.rev ? '?v=' + s.rev : ''))).cloneNode()
+  const a = (pool[event] ??= new Audio(s.file + (s.rev ? '?v=' + s.rev : ''))).cloneNode()
   a.volume = Math.min(1, vol * (s.vol ?? 1) * settings.sound); a.playbackRate = event.startsWith('plague.') ? 1 : 0.94 + Math.random() * 0.12
   a.play().catch(() => {})
 }

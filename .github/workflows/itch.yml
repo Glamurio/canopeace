@@ -1,0 +1,53 @@
+# Runs when a version tag (v0.1.1, v0.1.2, ...) is pushed, or by hand from the Actions tab.
+# Release with: npm version patch && git push --follow-tags
+# Needs, in the repository settings under Secrets and variables > Actions:
+#   Secrets   > BUTLER_API_KEY  an itch.io API key (itch.io > Settings > API keys)
+#   Variables > ITCH_GAME       the page to push to, as user/game (for example glamurio/canopals)
+name: Release to itch.io
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # builds, then checks songs, sounds, file count and size
+      - run: npm run itch -- --dry
+
+      - name: Version
+        id: version
+        run: |
+          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then v="${GITHUB_REF_NAME#v}"; else v="$(node -p 'require("./package.json").version')-${GITHUB_SHA::7}"; fi
+          echo "value=$v" >> "$GITHUB_OUTPUT"
+
+      - name: Install butler
+        run: |
+          curl -sSfL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d "$HOME/butler"
+          chmod +x "$HOME/butler/butler"
+          echo "$HOME/butler" >> "$GITHUB_PATH"
+
+      - name: Push to itch.io
+        env:
+          BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+          ITCH_GAME: ${{ vars.ITCH_GAME }}
+          VERSION: ${{ steps.version.outputs.value }}
+        run: |
+          test -n "$BUTLER_API_KEY" || { echo "The secret BUTLER_API_KEY is missing, see docs/itch.md"; exit 1; }
+          test -n "$ITCH_GAME" || { echo "The variable ITCH_GAME is missing, see docs/itch.md"; exit 1; }
+          butler push dist "$ITCH_GAME:html5" --userversion "$VERSION"

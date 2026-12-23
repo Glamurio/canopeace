@@ -25,7 +25,7 @@
 | Common Starling | ground | 9 | | hunts locusts and moths in the air |
 | Cat | ground | 7 | | hunts rats, slugs and termites |
 
-**Experience:** 1 for every 10 sap collected, 15 for a new species, 20 for a survived plague, 80 for a finished place. Levels at 80, 200, 360, 560, 800, 1,100, 1,450, 1,850 and 2,300.
+**Experience** is counted when a run ends: 1 for every 10 sap collected, 15 for a new species, 20 for a survived plague, 80 for a finished place. Levels at 80, 200, 360, 560, 800, 1,100, 1,450, 1,850 and 2,300.
 
 Numbers live in `src/friends.js`. Sprites come from `tools/friends.py`, `tools/bugs.py` and `tools/critters.py`. Trunk and crown spots of every tree come from `tools/perches.py`.
 

@@ -7,7 +7,7 @@ export default function artSaver() {
   let root
   const send = (res, code, body) => { res.statusCode = code; res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(body)) }
   return {
-    name: 'insanigrove-art-saver', apply: 'serve',
+    name: 'canopals-art-saver', apply: 'serve',
     configResolved(c) { root = c.root },
     configureServer(server) {
       server.middlewares.use('/__art', async (req, res) => {

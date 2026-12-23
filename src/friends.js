@@ -3,7 +3,7 @@
 //          or waits on the ground until there is one
 //   roam = lives on the ground, fly = flies around
 // Whenever a tree has grown up, the player picks one of three. Playing unlocks more animals for the next run.
-const A = (n) => `/art/friends/${n}.png`
+const A = (n) => `art/friends/${n}.png`
 export const FRIENDS = [
   { id: 'ant', name: 'Red Wood Ant', sci: 'Formica rufa', form: 'roam', w: 0.085, img: A('anton'),
     text: 'Skitters over the ground and picks up sap for you.', native: 'Europe and northern Asia',
@@ -99,7 +99,7 @@ export function createFriends(G) {
 
   /** where a sitting friend belongs on its tree, in screen pixels (its centre) */
   function seat(f, t = f.home) {
-    const e = t.entry, k = t.rect.w / e.idle.frame, pad = e.idle.pad, p = e.perch, w = f.def.w * G.size().H
+    const e = t.entry, k = t.rect.w / e.idle.frame, pad = e.idle.pad, p = e.perch, w = f.def.w * G.size().Z
     const at = (x, y) => [t.rect.x + (x + pad) * k, t.rect.y + (y + pad) * k]
     if (!p) return [t.x * G.size().W, (t.box.y0 + t.box.y1) / 2]
     if (f.def.spot === 'crown') return at(...p.crown)
@@ -107,12 +107,12 @@ export function createFriends(G) {
     return at(...p.trunk)
   }
   // ---- losing a home ----
-  function drop(f) { const { W, H } = G.size(), [cx, cy] = f.box ? centre(f) : [f.x * W, f.y * H]; f.home = null; f.lost = { cx, cy, vy: 0, floor: Math.min(H * 0.95, Math.max(cy, (f.y ?? 0.8) * H)), look: 0.5 } }
+  function drop(f) { const { W, H, Z } = G.size(), [cx, cy] = f.box ? centre(f) : [f.x * W, f.y * H]; f.home = null; f.lost = { cx, cy, vy: 0, floor: Math.min(H * 0.95, Math.max(cy, (f.y ?? 0.8) * H)), look: 0.5 } }
   function hopTo(f, t) { const c = f.lost ? [f.lost.cx, f.lost.cy] : centre(f); f.lost = null; f.home = t; f.x = t.x; f.y = t.y; f.hop = { t: 0, from: c }; f.img.dataset.bop = t.t.phase; G.play('friend.hop', 0.6, 60) }
   function settle(f, dt) {                                  // true while it is on its way
     if (f.hop) { f.hop.t += dt / 0.55; if (f.hop.t >= 1) f.hop = null; return true }
     if (f.lost) {
-      const l = f.lost, H = G.size().H
+      const l = f.lost, { H, Z } = G.size()
       if (l.cy < l.floor) { l.vy += H * 2.2 * dt; l.cy = Math.min(l.floor, l.cy + l.vy * dt) }
       else if ((l.look -= dt) <= 0) { l.look = 0.4; const t = free()[0]; if (t) hopTo(f, t) }
       return true
@@ -124,7 +124,7 @@ export function createFriends(G) {
   // ---- drawing ----
   function show(f, src) { if (f.src !== src) { f.src = src; f.img.src = src } }
   function place(f) {
-    const { W, H } = G.size(), wing = f.air && f.def.wings, w = Math.round(f.def.w * H * (wing ? 1.25 : 1)), h = Math.round(w * (f.ratio ?? 1)); let x, y, z, rot = 0
+    const { W, H, Z } = G.size(), wing = f.air && f.def.wings, w = Math.round(f.def.w * Z * (wing ? 1.25 : 1)), h = Math.round(w * (f.ratio ?? 1)); let x, y, z, rot = 0
     if (f.air) { x = f.air.x - w / 2; y = f.air.y - (f.def.ground ? h : h / 2); z = 3600 }
     else if (f.def.form === 'sit') {
       let c
@@ -140,7 +140,7 @@ export function createFriends(G) {
   }
   const wander = () => ({ x: rand(G.xMin(), G.xMax()), y: rand(G.plot.top, G.plot.bottom), idle: true })
   function walk(f, gx, gy, speed, dt) {
-    const { W, H } = G.size(), dx = (gx - f.x) * W, dy = (gy - f.y) * H, d = Math.hypot(dx, dy), s = speed * H * dt
+    const { W, H, Z } = G.size(), dx = (gx - f.x) * W, dy = (gy - f.y) * H, d = Math.hypot(dx, dy), s = speed * Z * dt
     if (d <= s) { f.x = gx; f.y = gy; return true }
     f.x += dx / d * s / W; f.y += dy / d * s / H
     if (Math.abs(dx) > 3) f.dir = dx > 0 ? 1 : -1
@@ -157,7 +157,7 @@ export function createFriends(G) {
   const growing = (t) => !t.morph && !t.carried && t.t.expr !== 'dead' && t.watered && (t.kind === 'seed' || t.stage < GROWN)
   const DO = {
     ant(f, dt) {
-      const { W, H } = G.size()
+      const { W, H, Z } = G.size()
       if ((f.wait -= dt) > 0) return
       if (f.drop && (f.drop.dead || !G.state.drops.includes(f.drop))) f.drop = null
       if (!f.drop) {
@@ -184,7 +184,7 @@ export function createFriends(G) {
       if ((f.wait -= dt) > 0) return
       if (f.plant && (!G.garden().includes(f.plant) || !grown(f.plant))) f.plant = null
       if (!f.plant) f.plant = trees().filter((t) => (t.pollenUntil ?? 0) < G.state.time + 12 && !list().some((q) => q !== f && q.plant === t)).sort((a, b) => (a.pollenUntil ?? 0) - (b.pollenUntil ?? 0) || G.dist(a, f) - G.dist(b, f))[0] ?? null
-      const H = G.size().H, up = f.plant ? (f.plant.box.y1 - f.plant.box.y0) / H * 0.75 : 0.14
+      const { H, Z } = G.size(), up = f.plant ? (f.plant.box.y1 - f.plant.box.y0) / H * 0.75 : 0.14
       f.lift += (up - f.lift) * Math.min(1, dt * 1.5)
       if (f.plant) { f.goal = null; if (walk(f, f.plant.x, f.plant.y, 0.2, dt)) { f.plant.pollenUntil = G.state.time + BOOST; f.plant.fxIn = 0; G.play('friend.pollen'); f.plant = null; f.wait = 3.5 } }
       else { f.goal ??= wander(); if (walk(f, f.goal.x, f.goal.y, 0.11, dt)) { f.goal = null; f.wait = rand(0.5, 1.5) } }
@@ -217,14 +217,14 @@ export function createFriends(G) {
     woodpecker(f) { show(f, f.t % 6 < 0.9 && Math.floor(f.t * 14) % 2 ? f.def.body2 : f.def.body) },
   }
   function stepBees(f, dt, calm) {
-    const { W, H } = G.size(), [hx, hy] = centre(f), w = Math.round(H * 0.042)
+    const { W, H, Z } = G.size(), [hx, hy] = centre(f), w = Math.round(Z * 0.042)
     for (const b of f.bees) {
       if (b.fresh) { b.x = hx; b.y = hy; b.fresh = false }
       b.t += dt; const src = A(Math.floor(b.t * 18) % 2 ? 'bee' : 'bee-2'); if (b.src !== src) { b.src = src; b.img.src = src }
       if (b.tree && (!grown(b.tree) || !G.garden().includes(b.tree))) b.tree = null
       if ((b.wait -= dt) <= 0) {
         if (!b.tree && !b.home && calm) { const l = trees().filter((t) => !t.honey && !list().some((q) => q.bees.some((o) => o.tree === t))); b.tree = l[Math.floor(Math.random() * l.length)] ?? null; if (!b.tree) b.wait = 1 }
-        const [gx, gy] = b.tree ? [b.tree.x * W, b.tree.box.y0 + (b.tree.box.y1 - b.tree.box.y0) * 0.25] : [hx, hy + H * 0.02], dx = gx - b.x, dy = gy - b.y, d = Math.hypot(dx, dy), s = H * 0.24 * dt
+        const [gx, gy] = b.tree ? [b.tree.x * W, b.tree.box.y0 + (b.tree.box.y1 - b.tree.box.y0) * 0.25] : [hx, hy + H * 0.02], dx = gx - b.x, dy = gy - b.y, d = Math.hypot(dx, dy), s = Z * 0.24 * dt
         if (d <= s + 1) { if (b.tree) { b.tree.honey = true; b.tree.fxIn = 0; G.play('friend.bee', 0.6, 200); b.tree = null; b.home = true; b.wait = 1.6 } else { b.home = false; b.wait = rand(2, 5) } }
         else { b.x += dx / d * s; b.y += dy / d * s; if (Math.abs(dx) > 4) b.dir = dx > 0 ? -1 : 1 }
       }
@@ -234,7 +234,7 @@ export function createFriends(G) {
 
   // ---- plagues: the hunters go to work, everyone else keeps their head down ----
   function hunt(f, dt) {
-    const { W, H } = G.size(), D = f.def
+    const { W, H, Z } = G.size(), D = f.def
     f.cool -= dt
     const ok = (p) => D.hunts.includes(p.k) && !['die', 'web', 'flee'].includes(p.st) && p.x > 0 && p.x < W && p.y > 0
     if (!f.prey || !ok(f.prey) || !G.pests().includes(f.prey)) {
@@ -244,15 +244,15 @@ export function createFriends(G) {
     if (!f.prey) return goHome(f, dt)
     f.air ??= D.ground ? { x: f.x * W, y: f.y * H } : { x: centre(f)[0], y: centre(f)[1] }
     show(f, D.wings ? D.wings[Math.floor(f.t * 11) % 2] : Math.floor(f.t * 12) % 2 ? D.img2 : D.img)
-    const dx = f.prey.x - f.air.x, dy = f.prey.y - f.air.y, d = Math.hypot(dx, dy), s = D.speed * H * dt
+    const dx = f.prey.x - f.air.x, dy = f.prey.y - f.air.y, d = Math.hypot(dx, dy), s = D.speed * Z * dt
     if (Math.abs(dx) > 4) f.dir = dx > 0 ? 1 : -1
     if (d > s + H * 0.03) { f.air.x += dx / d * s; f.air.y += dy / d * s }
     else if (f.cool <= 0) { f.cool = D.every; G.strike(f.prey, 3); G.play('friend.pounce', 0.5, 90) }
   }
   function goHome(f, dt) {                                  // back to the tree or down to the ground
     if (!f.air) return
-    const { W, H } = G.size(), D = f.def, [gx, gy] = D.form === 'sit' ? (f.home && !f.lost ? seat(f) : [f.air.x, f.air.y]) : [Math.min(G.xMax(), Math.max(G.xMin(), f.air.x / W)) * W, Math.min(G.plot.bottom, Math.max(G.plot.top, f.air.y / H)) * H]
-    const dx = gx - f.air.x, dy = gy - f.air.y, d = Math.hypot(dx, dy), s = D.speed * 0.6 * H * dt
+    const { W, H, Z } = G.size(), D = f.def, [gx, gy] = D.form === 'sit' ? (f.home && !f.lost ? seat(f) : [f.air.x, f.air.y]) : [Math.min(G.xMax(), Math.max(G.xMin(), f.air.x / W)) * W, Math.min(G.plot.bottom, Math.max(G.plot.top, f.air.y / H)) * H]
+    const dx = gx - f.air.x, dy = gy - f.air.y, d = Math.hypot(dx, dy), s = D.speed * 0.6 * Z * dt
     show(f, D.wings ? D.wings[Math.floor(f.t * 9) % 2] : D.img)
     if (d <= s) { f.x = gx / W; f.y = gy / H; f.air = null; f.goal = null; f.wait = 0.5; show(f, D.body ?? D.img); f.dir = 1 } else { f.air.x += dx / d * s; f.air.y += dy / d * s; if (Math.abs(dx) > 4) f.dir = dx > 0 ? 1 : -1 }
   }

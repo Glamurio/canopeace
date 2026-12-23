@@ -20,7 +20,7 @@ async function pixels(url, crop) {
   const i = await image(url), w = crop ? crop.w : i.width, h = crop ? crop.h : i.height, c = canvas(w, h), x = c.getContext('2d', { willReadFrequently: true })
   x.drawImage(i, crop ? -crop.x : 0, crop ? -crop.y : 0); return x.getImageData(0, 0, w, h)
 }
-const summerBody = (s) => pixels(`/art/bodies/${s.id}.png`)
+const summerBody = (s) => pixels(`art/bodies/${s.id}.png`)
 const svgImage = (svg) => image('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg))
 
 /** the two idle frames, drawn fresh from the vectors: frame B is squashed onto the same base line */
@@ -103,7 +103,7 @@ export function mountPalette(root) {
     cur = list.find((s) => s.id === id); $('#pSrc').value = id; sel = null
     const rec = saved[id]; R = rec ? { ...DEFAULTS, ...rec, map: { ...rec.map } } : { ...R, map: {} }; delete R.rev
     show(); img = await summerBody(cur)
-    $('#pA').innerHTML = `<img src="/art/bodies/${id}.png" alt="">`; size($('#pA').firstElementChild); run()
+    $('#pA').innerHTML = `<img src="art/bodies/${id}.png" alt="">`; size($('#pA').firstElementChild); run()
   }
   const step = (d) => pick(list[(list.indexOf(cur) + d + list.length) % list.length].id)
   const msg = (t) => { $('#pMsg').textContent = t }

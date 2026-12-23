@@ -37,11 +37,14 @@ export const BIOME_IDS = Object.keys(BIOMES)
 /** y-range (fractions of screen height) where tree bases may be planted */
 export const PLOT = { grass: 0.565, top: 0.63, bottom: 0.93 }
 
+/** the length everything in the garden is measured in: the height of the screen, less on tall and narrow ones */
+export const unit = (W, H) => Math.min(H, W * 0.72)
+
 const rnd = (seed) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
 
 /** Swamp pools in screen pixels, the same every time for a given screen size. sidePad keeps them clear of the UI columns. */
 export function swampPools(W, H, sidePad = 175) {
-  const r = rnd(4242), s = H / 900, n = Math.max(2, Math.round((W - 2 * sidePad) / (520 * s)))
+  const r = rnd(4242), s = unit(W, H) / 900, n = Math.max(2, Math.round((W - 2 * sidePad) / (520 * s)))
   const top = H * PLOT.top + 40 * s, bottom = H * PLOT.bottom - 40 * s
   return Array.from({ length: n }, (_, i) => {
     const rx = (95 + r() * 45) * s
@@ -50,7 +53,7 @@ export function swampPools(W, H, sidePad = 175) {
 }
 /** the Zen Garden has one pond, for the lotus */
 export const poolsFor = (id, W, H, sidePad) => BIOMES[id].shape === 'swamp' ? swampPools(W, H, sidePad)
-  : BIOMES[id].shape === 'zen' ? [{ x: W * 0.64, y: H * 0.79, rx: H * 0.19, ry: H * 0.062 }] : []
+  : BIOMES[id].shape === 'zen' ? [{ x: W * 0.64, y: H * 0.79, rx: unit(W, H) * 0.19, ry: unit(W, H) * 0.062 }] : []
 /** grow > 1 also counts the wet ground around a pool */
 export const inPool = (pools, x, y, grow = 1) => pools.some((p) => ((x - p.x) / p.rx) ** 2 + ((y - p.y) / p.ry) ** 2 < grow * grow)
 
